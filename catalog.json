@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-11-28T20:59:03.900Z",
+  "updated": "2026-11-29T02:11:08.103Z",
   "home": "NickGBar/VibeMarket",
   "rules": {
     "votesNeeded": 3,
@@ -13,72 +13,72 @@
     "reportsToHide": 3
   },
   "stars": {
-    "00-Evan/shattered-pixel-dungeon": 6888,
-    "ankitects/anki": 33090,
-    "Anuken/Mindustry": 30004,
-    "AppFlowy-IO/AppFlowy": 79709,
-    "audacity/audacity": 19208,
-    "AUTOMATIC1111/stable-diffusion-webui": 165399,
+    "00-Evan/shattered-pixel-dungeon": 6889,
+    "ankitects/anki": 33099,
+    "Anuken/Mindustry": 30005,
+    "AppFlowy-IO/AppFlowy": 79723,
+    "audacity/audacity": 19211,
+    "AUTOMATIC1111/stable-diffusion-webui": 165403,
     "bitwarden/clients": 14350,
-    "blender/blender": 22672,
-    "Comfy-Org/ComfyUI": 149036,
-    "dbeaver/dbeaver": 52564,
-    "ente/ente": 30605,
-    "excalidraw/excalidraw": 136457,
-    "FreeTubeApp/FreeTube": 22592,
-    "ggml-org/llama.cpp": 136492,
-    "ggml-org/whisper.cpp": 55613,
-    "GNOME/gimp": 6632,
-    "godotengine/godot": 121018,
-    "HandBrake/HandBrake": 25164,
-    "HeliBorg/HeliBoard": 6701,
-    "immich-app/immich": 120343,
-    "ImranR98/Obtainium": 22017,
+    "blender/blender": 22678,
+    "Comfy-Org/ComfyUI": 149076,
+    "dbeaver/dbeaver": 52567,
+    "ente/ente": 30611,
+    "excalidraw/excalidraw": 136469,
+    "FreeTubeApp/FreeTube": 22595,
+    "ggml-org/llama.cpp": 136517,
+    "ggml-org/whisper.cpp": 55622,
+    "GNOME/gimp": 6633,
+    "godotengine/godot": 121039,
+    "HandBrake/HandBrake": 25166,
+    "HeliBorg/HeliBoard": 6704,
+    "immich-app/immich": 120371,
+    "ImranR98/Obtainium": 22027,
     "inkscape/inkscape": 4170,
-    "janhq/jan": 46262,
-    "jellyfin/jellyfin": 59861,
-    "jesseduffield/lazygit": 84147,
-    "jgraph/drawio-desktop": 64193,
+    "janhq/jan": 46269,
+    "jellyfin/jellyfin": 59865,
+    "jesseduffield/lazygit": 84157,
+    "jgraph/drawio-desktop": 64196,
     "jitsi/jitsi-meet-electron": 1638,
     "KDE/krita": 10833,
-    "keepassxreboot/keepassxc": 30256,
-    "laurent22/joplin": 57395,
+    "keepassxreboot/keepassxc": 30259,
+    "laurent22/joplin": 57402,
     "LibreOffice/core": 4718,
-    "localsend/localsend": 101303,
-    "logseq/logseq": 45736,
-    "luanti-org/luanti": 13903,
+    "localsend/localsend": 101338,
+    "logseq/logseq": 45744,
+    "luanti-org/luanti": 13904,
     "mattermost/desktop": 2292,
-    "mltframework/shotcut": 15818,
-    "mpv-player/mpv": 38338,
+    "mltframework/shotcut": 15823,
+    "mpv-player/mpv": 38340,
     "mullvad/mullvadvpn-app": 7826,
-    "neovim/neovim": 103891,
-    "nomic-ai/gpt4all": 77338,
-    "notepad-plus-plus/notepad-plus-plus": 30002,
-    "obsproject/obs-studio": 80170,
-    "ollama/ollama": 188402,
-    "OpenTTD/OpenTTD": 8535,
-    "organicmaps/organicmaps": 16179,
-    "penpot/penpot": 62862,
+    "neovim/neovim": 103893,
+    "nomic-ai/gpt4all": 77339,
+    "notepad-plus-plus/notepad-plus-plus": 30007,
+    "obsproject/obs-studio": 80182,
+    "ollama/ollama": 188422,
+    "OpenTTD/OpenTTD": 8536,
+    "organicmaps/organicmaps": 16181,
+    "penpot/penpot": 62868,
     "PintaProject/Pinta": 4153,
-    "signalapp/Signal-Desktop": 16744,
-    "storytold/designcraft": 5428,
-    "storytold/effectcraft": 9315,
-    "storytold/filmcraft": 19167,
-    "storytold/lightcraft": 16528,
-    "storytold/pdfcraft": 22013,
-    "storytold/photocraft": 81978,
-    "storytold/vectorcraft": 12171,
-    "super-productivity/super-productivity": 24155,
+    "signalapp/Signal-Desktop": 16746,
+    "storytold/designcraft": 5432,
+    "storytold/effectcraft": 9324,
+    "storytold/filmcraft": 19183,
+    "storytold/lightcraft": 16536,
+    "storytold/pdfcraft": 22030,
+    "storytold/photocraft": 82011,
+    "storytold/vectorcraft": 12178,
+    "super-productivity/super-productivity": 24163,
     "supertuxkart/stk-code": 5499,
-    "syncthing/syncthing": 90971,
-    "tauri-apps/tauri": 113222,
-    "TeamNewPipe/NewPipe": 41007,
-    "thunderbird/thunderbird-android": 14315,
+    "syncthing/syncthing": 90981,
+    "tauri-apps/tauri": 113231,
+    "TeamNewPipe/NewPipe": 41011,
+    "thunderbird/thunderbird-android": 14313,
     "ungoogled-software/ungoogled-chromium": 28384,
-    "videolan/vlc": 20629,
-    "VSCodium/vscodium": 34313,
-    "wesnoth/wesnoth": 7011,
-    "zed-industries/zed": 95906
+    "videolan/vlc": 20631,
+    "VSCodium/vscodium": 34316,
+    "wesnoth/wesnoth": 7012,
+    "zed-industries/zed": 95922
   },
   "downloads": {
     "00-Evan/shattered-pixel-dungeon": {
@@ -2883,111 +2883,111 @@
     },
     "storytold/designcraft": {
       "mac": {
-        "tag": "v0.21.1",
-        "date": "2026-11-23T20:22:22Z",
-        "page": "https://github.com/storytold/designcraft/releases/tag/v0.21.1",
+        "tag": "v0.22.0",
+        "date": "2026-11-28T21:18:29Z",
+        "page": "https://github.com/storytold/designcraft/releases/tag/v0.22.0",
         "files": [
           {
             "arch": "universal",
             "kind": "dmg",
-            "name": "designcraft-0.21.1-macos-universal.dmg",
-            "size": 276940818,
-            "url": "https://github.com/storytold/designcraft/releases/download/v0.21.1/designcraft-0.21.1-macos-universal.dmg",
-            "sha256": "9964d13556c7e0f03abf6f4ab20bde8a9d6c9db744d4d3cc6c67753862064f00"
+            "name": "designcraft-0.22.0-macos-universal.dmg",
+            "size": 277520533,
+            "url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-macos-universal.dmg",
+            "sha256": "46ad9c9826ec5915d4682d22b5add6dab96e34b4b1ae77bdaec2284412dd3443"
           }
         ]
       },
       "win": {
-        "tag": "v0.21.1",
-        "date": "2026-11-23T20:22:22Z",
-        "page": "https://github.com/storytold/designcraft/releases/tag/v0.21.1",
+        "tag": "v0.22.0",
+        "date": "2026-11-28T21:18:29Z",
+        "page": "https://github.com/storytold/designcraft/releases/tag/v0.22.0",
         "files": [
           {
             "arch": "x64",
             "kind": "msi",
-            "name": "designcraft-0.21.1-windows-x64.msi",
-            "size": 108253184,
-            "url": "https://github.com/storytold/designcraft/releases/download/v0.21.1/designcraft-0.21.1-windows-x64.msi",
-            "sha256": "204c0fdc89fcd101f550b2bbd4bcf22b775939fffb255e0c0be0dbff76a45676"
+            "name": "designcraft-0.22.0-windows-x64.msi",
+            "size": 108568576,
+            "url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-windows-x64.msi",
+            "sha256": "f6d3c2f84b63fe16a543b4b8c93b7f2426d7037501a6e1d14f75c768586d177c"
           },
           {
             "arch": "arm64",
             "kind": "msi",
-            "name": "designcraft-0.21.1-windows-arm64.msi",
-            "size": 102875136,
-            "url": "https://github.com/storytold/designcraft/releases/download/v0.21.1/designcraft-0.21.1-windows-arm64.msi",
-            "sha256": "1eabf4ccee3e811fab391594cf45486e8cd22da16135348835f8ac22bf13ce9a"
+            "name": "designcraft-0.22.0-windows-arm64.msi",
+            "size": 103137280,
+            "url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-windows-arm64.msi",
+            "sha256": "9370b339a7d6291cbed7b675b42498513c23869b952763a3d6034f1cf58a0cfc"
           },
           {
             "arch": "x64",
             "kind": "zip",
-            "name": "designcraft-0.21.1-windows-x64-portable.zip",
-            "size": 139618585,
-            "url": "https://github.com/storytold/designcraft/releases/download/v0.21.1/designcraft-0.21.1-windows-x64-portable.zip",
-            "sha256": "f1eaa551ade4a5494a43fd6b63b5eb3762e89361533752ef2695c9a320bcaf74"
+            "name": "designcraft-0.22.0-windows-x64-portable.zip",
+            "size": 140102135,
+            "url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-windows-x64-portable.zip",
+            "sha256": "975b67734e1c8f681d31ee070811d30655d7443ece5dafa2598783af818c2b9c"
           },
           {
             "arch": "arm64",
             "kind": "zip",
-            "name": "designcraft-0.21.1-windows-arm64-portable.zip",
-            "size": 133833324,
-            "url": "https://github.com/storytold/designcraft/releases/download/v0.21.1/designcraft-0.21.1-windows-arm64-portable.zip",
-            "sha256": "2c34c6bbf8add24d6e5b63ab5e4ff2e27728d0a2d1bda44c907e62cdfeb70117"
+            "name": "designcraft-0.22.0-windows-arm64-portable.zip",
+            "size": 134165834,
+            "url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-windows-arm64-portable.zip",
+            "sha256": "81528edbc2f425605ef0cbc7510ccd61d2124070d945babf07712468d9294cf2"
           }
         ]
       },
       "linux": {
-        "tag": "v0.21.1",
-        "date": "2026-11-23T20:22:22Z",
-        "page": "https://github.com/storytold/designcraft/releases/tag/v0.21.1",
+        "tag": "v0.22.0",
+        "date": "2026-11-28T21:18:29Z",
+        "page": "https://github.com/storytold/designcraft/releases/tag/v0.22.0",
         "files": [
           {
             "arch": "x64",
             "kind": "appimage",
-            "name": "designcraft-0.21.1-linux-x86_64.AppImage",
-            "size": 130423288,
-            "url": "https://github.com/storytold/designcraft/releases/download/v0.21.1/designcraft-0.21.1-linux-x86_64.AppImage",
-            "sha256": "bb08f639ca036da0d271aca1f1f4c9bd711415c4f7e085bc1bf42d7b1f6e0c03"
+            "name": "designcraft-0.22.0-linux-x86_64.AppImage",
+            "size": 130800120,
+            "url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-linux-x86_64.AppImage",
+            "sha256": "f848d467e462c408dcab166d70f4c1b4a847cc0d2975e593441f03d752a7efa4"
           },
           {
             "arch": "arm64",
             "kind": "appimage",
-            "name": "designcraft-0.21.1-linux-aarch64.AppImage",
-            "size": 125676040,
-            "url": "https://github.com/storytold/designcraft/releases/download/v0.21.1/designcraft-0.21.1-linux-aarch64.AppImage",
-            "sha256": "513bef6d184c2e78330d26490be7f7c495504caaf88fa8b61490192a8fb03e79"
+            "name": "designcraft-0.22.0-linux-aarch64.AppImage",
+            "size": 125950472,
+            "url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-linux-aarch64.AppImage",
+            "sha256": "edce6504ae81846c10c4a28533cde6539ff3484cf69fe767d011dad7835efbd9"
           },
           {
             "arch": "x64",
             "kind": "deb",
-            "name": "designcraft-0.21.1-linux-x86_64.deb",
-            "size": 140461238,
-            "url": "https://github.com/storytold/designcraft/releases/download/v0.21.1/designcraft-0.21.1-linux-x86_64.deb",
-            "sha256": "29e1d9656ac49b8e87ec0b675c89c1357b44657705e347d5e006a26f9ee6a2e6"
+            "name": "designcraft-0.22.0-linux-x86_64.deb",
+            "size": 140833028,
+            "url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-linux-x86_64.deb",
+            "sha256": "f8f15868641670ca866fa065e2d414d50b9d9c452ddea4ac2a892043c242d4c7"
           },
           {
             "arch": "arm64",
             "kind": "deb",
-            "name": "designcraft-0.21.1-linux-aarch64.deb",
-            "size": 136679924,
-            "url": "https://github.com/storytold/designcraft/releases/download/v0.21.1/designcraft-0.21.1-linux-aarch64.deb",
-            "sha256": "9902e21d8510402384148e42c91f85a71b1c90724fb2f3c4ccb5f6baa6a8c34a"
+            "name": "designcraft-0.22.0-linux-aarch64.deb",
+            "size": 136963414,
+            "url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-linux-aarch64.deb",
+            "sha256": "535fe2484454c603fd45c8a29a4cbbd2f1a5a843e895a55bbc6bd9019ded4da8"
           },
           {
             "arch": "x64",
             "kind": "rpm",
-            "name": "designcraft-0.21.1-linux-x86_64.rpm",
-            "size": 139664729,
-            "url": "https://github.com/storytold/designcraft/releases/download/v0.21.1/designcraft-0.21.1-linux-x86_64.rpm",
-            "sha256": "ffd2e5a762e13ec513c75675a3f82ed9ec192512bcd82b18e47c5d7fd51d6ffe"
+            "name": "designcraft-0.22.0-linux-x86_64.rpm",
+            "size": 140027940,
+            "url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-linux-x86_64.rpm",
+            "sha256": "9024f97743922f747bd0a422551eddaaf4a8ac062c6044e0dae50c2d311c4239"
           },
           {
             "arch": "arm64",
             "kind": "rpm",
-            "name": "designcraft-0.21.1-linux-aarch64.rpm",
-            "size": 135712898,
-            "url": "https://github.com/storytold/designcraft/releases/download/v0.21.1/designcraft-0.21.1-linux-aarch64.rpm",
-            "sha256": "134cbf3501604ceeaf8e91313f140e4b2b8251b3110695a8f262f01f5a25b92c"
+            "name": "designcraft-0.22.0-linux-aarch64.rpm",
+            "size": 135993045,
+            "url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-linux-aarch64.rpm",
+            "sha256": "17637abbd3650203494035d10cf6a5eba1a3c7fa4ce42fcd6377b3bd958cbfe5"
           }
         ]
       }
@@ -3105,222 +3105,222 @@
     },
     "storytold/filmcraft": {
       "mac": {
-        "tag": "v0.20.1",
-        "date": "2026-11-12T00:26:09Z",
-        "page": "https://github.com/storytold/filmcraft/releases/tag/v0.20.1",
+        "tag": "v0.21.0",
+        "date": "2026-11-28T22:33:36Z",
+        "page": "https://github.com/storytold/filmcraft/releases/tag/v0.21.0",
         "files": [
           {
             "arch": "universal",
             "kind": "dmg",
-            "name": "filmcraft-0.20.1-macos-universal.dmg",
-            "size": 118788917,
-            "url": "https://github.com/storytold/filmcraft/releases/download/v0.20.1/filmcraft-0.20.1-macos-universal.dmg",
-            "sha256": "5722f0f21ca96583ee27dfd88bae23e0a4a6ab87862a6c00082c88c5c759e75e"
+            "name": "filmcraft-0.21.0-macos-universal.dmg",
+            "size": 133971178,
+            "url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-macos-universal.dmg",
+            "sha256": "9dd295d4796fda61bdf1ee44486ee8ab937f78d972087902e06211009e7de48e"
           }
         ]
       },
       "win": {
-        "tag": "v0.20.1",
-        "date": "2026-11-12T00:26:09Z",
-        "page": "https://github.com/storytold/filmcraft/releases/tag/v0.20.1",
+        "tag": "v0.21.0",
+        "date": "2026-11-28T22:33:36Z",
+        "page": "https://github.com/storytold/filmcraft/releases/tag/v0.21.0",
         "files": [
           {
             "arch": "x64",
             "kind": "msi",
-            "name": "filmcraft-0.20.1-windows-x64.msi",
-            "size": 93388800,
-            "url": "https://github.com/storytold/filmcraft/releases/download/v0.20.1/filmcraft-0.20.1-windows-x64.msi",
-            "sha256": "165c0f333d995ced16c0b0ebc0b29cc9b7ad358bc812c705659d78e59aa25449"
+            "name": "filmcraft-0.21.0-windows-x64.msi",
+            "size": 100438016,
+            "url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-windows-x64.msi",
+            "sha256": "9e43ee0234aff8a0002077cfa96d56dee9c18e2b8546ba7fad0a3b28781c158f"
           },
           {
             "arch": "arm64",
             "kind": "msi",
-            "name": "filmcraft-0.20.1-windows-arm64.msi",
-            "size": 89071616,
-            "url": "https://github.com/storytold/filmcraft/releases/download/v0.20.1/filmcraft-0.20.1-windows-arm64.msi",
-            "sha256": "bf7ff5fea491e3ffd91af251c4b9d916b59c43e860a260561745307c1f4a71da"
+            "name": "filmcraft-0.21.0-windows-arm64.msi",
+            "size": 95383552,
+            "url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-windows-arm64.msi",
+            "sha256": "850a2aed5bff6376b3cc3a06184ecbcd43477821f6250ff8169f3b17baa8e669"
           },
           {
             "arch": "x64",
             "kind": "zip",
-            "name": "filmcraft-0.20.1-windows-x64-portable.zip",
-            "size": 113447048,
-            "url": "https://github.com/storytold/filmcraft/releases/download/v0.20.1/filmcraft-0.20.1-windows-x64-portable.zip",
-            "sha256": "bfb00e2089df5f13e6f76aab117a4572a8d005d009c5818989688b140a502710"
+            "name": "filmcraft-0.21.0-windows-x64-portable.zip",
+            "size": 122916385,
+            "url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-windows-x64-portable.zip",
+            "sha256": "59aa7c7f8e4ad2bb14ce58622b4d22d7ed0142172c5597a6a3f81f6eb20862da"
           },
           {
             "arch": "arm64",
             "kind": "zip",
-            "name": "filmcraft-0.20.1-windows-arm64-portable.zip",
-            "size": 109053960,
-            "url": "https://github.com/storytold/filmcraft/releases/download/v0.20.1/filmcraft-0.20.1-windows-arm64-portable.zip",
-            "sha256": "4b20b604d3c2227d052b4b055c78b455ecd404988bdb63c6de1db4e82dfb3806"
+            "name": "filmcraft-0.21.0-windows-arm64-portable.zip",
+            "size": 118147539,
+            "url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-windows-arm64-portable.zip",
+            "sha256": "07317c0ea859993c3210efe5cd45de208f0511cb40505183d1d66bddf9b642c2"
           }
         ]
       },
       "linux": {
-        "tag": "v0.20.1",
-        "date": "2026-11-12T00:26:09Z",
-        "page": "https://github.com/storytold/filmcraft/releases/tag/v0.20.1",
+        "tag": "v0.21.0",
+        "date": "2026-11-28T22:33:36Z",
+        "page": "https://github.com/storytold/filmcraft/releases/tag/v0.21.0",
         "files": [
           {
             "arch": "x64",
             "kind": "appimage",
-            "name": "filmcraft-0.20.1-linux-x86_64.AppImage",
-            "size": 106338808,
-            "url": "https://github.com/storytold/filmcraft/releases/download/v0.20.1/filmcraft-0.20.1-linux-x86_64.AppImage",
-            "sha256": "4a25aecb2e9481b65e7353528bca9e4a8c5388dd55f1486ffe64502e08bdfa02"
+            "name": "filmcraft-0.21.0-linux-x86_64.AppImage",
+            "size": 114694648,
+            "url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-linux-x86_64.AppImage",
+            "sha256": "3479b541325f0ceb6353a8322af85b6e4f14fe035f322190906f8d3cf8a3b9a5"
           },
           {
             "arch": "arm64",
             "kind": "appimage",
-            "name": "filmcraft-0.20.1-linux-aarch64.AppImage",
-            "size": 102885896,
-            "url": "https://github.com/storytold/filmcraft/releases/download/v0.20.1/filmcraft-0.20.1-linux-aarch64.AppImage",
-            "sha256": "487c1750281285de67f68752e1154332b08993c95aee2b4271e4164ec3c33365"
+            "name": "filmcraft-0.21.0-linux-aarch64.AppImage",
+            "size": 110725640,
+            "url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-linux-aarch64.AppImage",
+            "sha256": "d359f8d38a2734b76ab1c20bf79e20cd1fae20ddc2ae8ae955330ecc770d319f"
           },
           {
             "arch": "x64",
             "kind": "deb",
-            "name": "filmcraft-0.20.1-linux-x86_64.deb",
-            "size": 113697526,
-            "url": "https://github.com/storytold/filmcraft/releases/download/v0.20.1/filmcraft-0.20.1-linux-x86_64.deb",
-            "sha256": "5667c7505c91d2ad9de3c4acb15cb02fc9f138fae74dce9c7c5f08bc29edb3a8"
+            "name": "filmcraft-0.21.0-linux-x86_64.deb",
+            "size": 123130378,
+            "url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-linux-x86_64.deb",
+            "sha256": "174305ce955fe9b7c8160488691f66d676ad22d25dd016d1915b3438b8f2dd71"
           },
           {
             "arch": "arm64",
             "kind": "deb",
-            "name": "filmcraft-0.20.1-linux-aarch64.deb",
-            "size": 110959010,
-            "url": "https://github.com/storytold/filmcraft/releases/download/v0.20.1/filmcraft-0.20.1-linux-aarch64.deb",
-            "sha256": "2cd2d9601a80c6496ccdecd289723ab4b98f24159fc9bb524b5b333a8e79dee4"
+            "name": "filmcraft-0.21.0-linux-aarch64.deb",
+            "size": 120085490,
+            "url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-linux-aarch64.deb",
+            "sha256": "48c96ac79b5ed3471b61f274a464d24968c910a31a31d4b948c40cd65443bbb4"
           },
           {
             "arch": "x64",
             "kind": "rpm",
-            "name": "filmcraft-0.20.1-linux-x86_64.rpm",
-            "size": 113005344,
-            "url": "https://github.com/storytold/filmcraft/releases/download/v0.20.1/filmcraft-0.20.1-linux-x86_64.rpm",
-            "sha256": "aaeba6517c0d2a1fd97bcaa6debc433945ba82236ea56666b147b265bb04d890"
+            "name": "filmcraft-0.21.0-linux-x86_64.rpm",
+            "size": 122355452,
+            "url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-linux-x86_64.rpm",
+            "sha256": "a7b77f7d7464e8b4d0a77e0f24a742127314d7cbccc9351ef5b6aaa64054fa19"
           },
           {
             "arch": "arm64",
             "kind": "rpm",
-            "name": "filmcraft-0.20.1-linux-aarch64.rpm",
-            "size": 110112992,
-            "url": "https://github.com/storytold/filmcraft/releases/download/v0.20.1/filmcraft-0.20.1-linux-aarch64.rpm",
-            "sha256": "c896707ea158842e32a7aa82a7e3721cde9592688f2a0ba99dcf0d8416de2077"
+            "name": "filmcraft-0.21.0-linux-aarch64.rpm",
+            "size": 119124286,
+            "url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-linux-aarch64.rpm",
+            "sha256": "a396267fb89b1fe5c60000882a2c29a047025852e3514cce1afba3722207154f"
           }
         ]
       }
     },
     "storytold/lightcraft": {
       "mac": {
-        "tag": "v0.21.1",
-        "date": "2026-11-12T05:08:23Z",
-        "page": "https://github.com/storytold/lightcraft/releases/tag/v0.21.1",
+        "tag": "v0.22.0",
+        "date": "2026-11-28T21:39:38Z",
+        "page": "https://github.com/storytold/lightcraft/releases/tag/v0.22.0",
         "files": [
           {
             "arch": "universal",
             "kind": "dmg",
-            "name": "lightcraft-0.21.1-macos-universal.dmg",
-            "size": 127261345,
-            "url": "https://github.com/storytold/lightcraft/releases/download/v0.21.1/lightcraft-0.21.1-macos-universal.dmg",
-            "sha256": "b70f46cac01390154c9adfa06822e6691b95fc270c507b0ed220a00dc588bb1e"
+            "name": "lightcraft-0.22.0-macos-universal.dmg",
+            "size": 137553072,
+            "url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-macos-universal.dmg",
+            "sha256": "296583a9771d5c14525d32a43f70275699303a6910774f49f14e4dcaf31a8c24"
           }
         ]
       },
       "win": {
-        "tag": "v0.21.1",
-        "date": "2026-11-12T05:08:23Z",
-        "page": "https://github.com/storytold/lightcraft/releases/tag/v0.21.1",
+        "tag": "v0.22.0",
+        "date": "2026-11-28T21:39:38Z",
+        "page": "https://github.com/storytold/lightcraft/releases/tag/v0.22.0",
         "files": [
           {
             "arch": "x64",
             "kind": "msi",
-            "name": "lightcraft-0.21.1-windows-x64.msi",
-            "size": 99999744,
-            "url": "https://github.com/storytold/lightcraft/releases/download/v0.21.1/lightcraft-0.21.1-windows-x64.msi",
-            "sha256": "16b8f4e12c93120b2db5a5f567798d1d1f33e2f55ddee901f1c8c0f072558a25"
+            "name": "lightcraft-0.22.0-windows-x64.msi",
+            "size": 108363776,
+            "url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-windows-x64.msi",
+            "sha256": "4b5aac051e096b1fd61951ab193b9223f3699cccc9f4d024bb8af8ee691effff"
           },
           {
             "arch": "arm64",
             "kind": "msi",
-            "name": "lightcraft-0.21.1-windows-arm64.msi",
-            "size": 95531008,
-            "url": "https://github.com/storytold/lightcraft/releases/download/v0.21.1/lightcraft-0.21.1-windows-arm64.msi",
-            "sha256": "0b5ffa35171b8433af7d9112b2e1be7e87996b8e4222eb10859541f336061459"
+            "name": "lightcraft-0.22.0-windows-arm64.msi",
+            "size": 103284736,
+            "url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-windows-arm64.msi",
+            "sha256": "7bcd0ea63b5b57cc196803e5048fac4185bf5bd5df181be7b527dc5929623b44"
           },
           {
             "arch": "x64",
             "kind": "zip",
-            "name": "lightcraft-0.21.1-windows-x64-portable.zip",
-            "size": 122883614,
-            "url": "https://github.com/storytold/lightcraft/releases/download/v0.21.1/lightcraft-0.21.1-windows-x64-portable.zip",
-            "sha256": "c2f195a4611bd7a314675c090b71e46e14001a232ba825edd5b6ea0ea7f616da"
+            "name": "lightcraft-0.22.0-windows-x64-portable.zip",
+            "size": 134076804,
+            "url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-windows-x64-portable.zip",
+            "sha256": "7be5bb8028fc79345483e0312a9c9114e62a211e505d4b59bf09474a61032f19"
           },
           {
             "arch": "arm64",
             "kind": "zip",
-            "name": "lightcraft-0.21.1-windows-arm64-portable.zip",
-            "size": 117844886,
-            "url": "https://github.com/storytold/lightcraft/releases/download/v0.21.1/lightcraft-0.21.1-windows-arm64-portable.zip",
-            "sha256": "ba7af25ccb555f72747c5b52c57518e57c45e846de19267a3633acabc8d5976f"
+            "name": "lightcraft-0.22.0-windows-arm64-portable.zip",
+            "size": 128116014,
+            "url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-windows-arm64-portable.zip",
+            "sha256": "4da0eb4bd14138caa113fc3337b3740f5a6c7ed01afdcd7c4f2a69ac9595b0fc"
           }
         ]
       },
       "linux": {
-        "tag": "v0.21.1",
-        "date": "2026-11-12T05:08:23Z",
-        "page": "https://github.com/storytold/lightcraft/releases/tag/v0.21.1",
+        "tag": "v0.22.0",
+        "date": "2026-11-28T21:39:38Z",
+        "page": "https://github.com/storytold/lightcraft/releases/tag/v0.22.0",
         "files": [
           {
             "arch": "x64",
             "kind": "appimage",
-            "name": "lightcraft-0.21.1-linux-x86_64.AppImage",
-            "size": 115673592,
-            "url": "https://github.com/storytold/lightcraft/releases/download/v0.21.1/lightcraft-0.21.1-linux-x86_64.AppImage",
-            "sha256": "c4212da22777a0000d9eb66c85b7865e9e9911f47a60207d7852b7c063ada8a9"
+            "name": "lightcraft-0.22.0-linux-x86_64.AppImage",
+            "size": 125008376,
+            "url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-linux-x86_64.AppImage",
+            "sha256": "ffcc2c93c821a49aea5daf3fe16e4925055d051889822e58ab115aee1aa381d3"
           },
           {
             "arch": "arm64",
             "kind": "appimage",
-            "name": "lightcraft-0.21.1-linux-aarch64.AppImage",
-            "size": 110561800,
-            "url": "https://github.com/storytold/lightcraft/releases/download/v0.21.1/lightcraft-0.21.1-linux-aarch64.AppImage",
-            "sha256": "b446816baa6bc41501e9e705c6e757a859bc103a6348aec13e838cb376dc6e22"
+            "name": "lightcraft-0.22.0-linux-aarch64.AppImage",
+            "size": 119040520,
+            "url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-linux-aarch64.AppImage",
+            "sha256": "c2b0249c4923b0b0c9ad7d5d102cff13c9e6690c749b62d96709a28de145744f"
           },
           {
             "arch": "x64",
             "kind": "deb",
-            "name": "lightcraft-0.21.1-linux-x86_64.deb",
-            "size": 124351728,
-            "url": "https://github.com/storytold/lightcraft/releases/download/v0.21.1/lightcraft-0.21.1-linux-x86_64.deb",
-            "sha256": "c91ef47bec44995d99ce58e6c748af9fa6ab1ff1c11de9e290e0b8231176dad1"
+            "name": "lightcraft-0.22.0-linux-x86_64.deb",
+            "size": 134735976,
+            "url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-linux-x86_64.deb",
+            "sha256": "e386b65f7a064eee76441aa1894fe41e5f840e783d3a0c7ed6b5c9638bbb7b85"
           },
           {
             "arch": "arm64",
             "kind": "deb",
-            "name": "lightcraft-0.21.1-linux-aarch64.deb",
-            "size": 119870256,
-            "url": "https://github.com/storytold/lightcraft/releases/download/v0.21.1/lightcraft-0.21.1-linux-aarch64.deb",
-            "sha256": "815f9b7ea3fc96b2dc9cac5934f299ceab349b8ba95d7daf9c40543ae1e8437c"
+            "name": "lightcraft-0.22.0-linux-aarch64.deb",
+            "size": 129596882,
+            "url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-linux-aarch64.deb",
+            "sha256": "f82c9c997154f8b5d34b86996e26c2bc11dec08a7204952a72c547ea17cae266"
           },
           {
             "arch": "x64",
             "kind": "rpm",
-            "name": "lightcraft-0.21.1-linux-x86_64.rpm",
-            "size": 123629139,
-            "url": "https://github.com/storytold/lightcraft/releases/download/v0.21.1/lightcraft-0.21.1-linux-x86_64.rpm",
-            "sha256": "7867ec9d1a6ea42aec6e2bccc5bd8119b0500bef706ff190a3da4162656f7825"
+            "name": "lightcraft-0.22.0-linux-x86_64.rpm",
+            "size": 133954993,
+            "url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-linux-x86_64.rpm",
+            "sha256": "4055fe01968a1c2d271b60132f9984add9e2fc8586eaada201ae857d0af8ed33"
           },
           {
             "arch": "arm64",
             "kind": "rpm",
-            "name": "lightcraft-0.21.1-linux-aarch64.rpm",
-            "size": 118997760,
-            "url": "https://github.com/storytold/lightcraft/releases/download/v0.21.1/lightcraft-0.21.1-linux-aarch64.rpm",
-            "sha256": "7cf846d291cfe0790a3b910517ca8b56bcf76e4a010d4277c99d8fc2a1dd455c"
+            "name": "lightcraft-0.22.0-linux-aarch64.rpm",
+            "size": 128663664,
+            "url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-linux-aarch64.rpm",
+            "sha256": "9ae341fbf72351d7973de0dccc0f7e1d21dfe9f00b21a0baa793eb53076d7215"
           }
         ]
       }
@@ -4262,7 +4262,7 @@
       "cat": "dev",
       "repo": "dbeaver/dbeaver",
       "lic": "Apache-2.0",
-      "stars": 52564,
+      "stars": 52567,
       "glyph": "code",
       "c": [
         "#4AA8FF",
