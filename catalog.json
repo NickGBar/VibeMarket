@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-11-30T01:58:35.759Z",
+  "updated": "2026-11-30T11:44:54.231Z",
   "home": "NickGBar/VibeMarket",
   "rules": {
     "votesNeeded": 3,
@@ -13,72 +13,72 @@
     "reportsToHide": 3
   },
   "stars": {
-    "00-Evan/shattered-pixel-dungeon": 6897,
-    "ankitects/anki": 33119,
-    "Anuken/Mindustry": 30011,
-    "AppFlowy-IO/AppFlowy": 79771,
-    "audacity/audacity": 19224,
-    "AUTOMATIC1111/stable-diffusion-webui": 165421,
-    "bitwarden/clients": 14356,
-    "blender/blender": 22808,
-    "Comfy-Org/ComfyUI": 149248,
-    "dbeaver/dbeaver": 52571,
-    "ente/ente": 30651,
-    "excalidraw/excalidraw": 136540,
-    "FreeTubeApp/FreeTube": 22600,
-    "ggml-org/llama.cpp": 136651,
-    "ggml-org/whisper.cpp": 55671,
-    "GNOME/gimp": 6634,
-    "godotengine/godot": 121188,
-    "HandBrake/HandBrake": 25185,
-    "HeliBorg/HeliBoard": 6709,
-    "immich-app/immich": 120487,
-    "ImranR98/Obtainium": 22082,
-    "inkscape/inkscape": 4170,
-    "janhq/jan": 46287,
-    "jellyfin/jellyfin": 59905,
-    "jesseduffield/lazygit": 84185,
-    "jgraph/drawio-desktop": 64207,
-    "jitsi/jitsi-meet-electron": 1639,
-    "KDE/krita": 10841,
-    "keepassxreboot/keepassxc": 30276,
-    "laurent22/joplin": 57421,
-    "LibreOffice/core": 4720,
-    "localsend/localsend": 101488,
-    "logseq/logseq": 45755,
-    "luanti-org/luanti": 13911,
+    "00-Evan/shattered-pixel-dungeon": 6901,
+    "ankitects/anki": 33130,
+    "Anuken/Mindustry": 30019,
+    "AppFlowy-IO/AppFlowy": 79788,
+    "audacity/audacity": 19219,
+    "AUTOMATIC1111/stable-diffusion-webui": 165410,
+    "bitwarden/clients": 14357,
+    "blender/blender": 22827,
+    "Comfy-Org/ComfyUI": 149315,
+    "dbeaver/dbeaver": 52577,
+    "ente/ente": 30665,
+    "excalidraw/excalidraw": 136581,
+    "FreeTubeApp/FreeTube": 22604,
+    "ggml-org/llama.cpp": 136708,
+    "ggml-org/whisper.cpp": 55685,
+    "GNOME/gimp": 6635,
+    "godotengine/godot": 121206,
+    "HandBrake/HandBrake": 25184,
+    "HeliBorg/HeliBoard": 6712,
+    "immich-app/immich": 120515,
+    "ImranR98/Obtainium": 22099,
+    "inkscape/inkscape": 4171,
+    "janhq/jan": 46296,
+    "jellyfin/jellyfin": 59925,
+    "jesseduffield/lazygit": 84190,
+    "jgraph/drawio-desktop": 64217,
+    "jitsi/jitsi-meet-electron": 1640,
+    "KDE/krita": 10844,
+    "keepassxreboot/keepassxc": 30285,
+    "laurent22/joplin": 57425,
+    "LibreOffice/core": 4723,
+    "localsend/localsend": 101567,
+    "logseq/logseq": 45764,
+    "luanti-org/luanti": 13913,
     "mattermost/desktop": 2292,
-    "mltframework/shotcut": 15834,
-    "mpv-player/mpv": 38365,
+    "mltframework/shotcut": 15837,
+    "mpv-player/mpv": 38367,
     "mullvad/mullvadvpn-app": 7828,
-    "neovim/neovim": 104018,
+    "neovim/neovim": 104035,
     "nomic-ai/gpt4all": 77337,
-    "notepad-plus-plus/notepad-plus-plus": 30012,
-    "obsproject/obs-studio": 80249,
-    "ollama/ollama": 188539,
-    "OpenTTD/OpenTTD": 8541,
-    "organicmaps/organicmaps": 16208,
-    "penpot/penpot": 62914,
-    "PintaProject/Pinta": 4154,
-    "signalapp/Signal-Desktop": 16752,
-    "storytold/designcraft": 5443,
-    "storytold/effectcraft": 9378,
-    "storytold/filmcraft": 19239,
-    "storytold/lightcraft": 16566,
-    "storytold/pdfcraft": 22094,
-    "storytold/photocraft": 82164,
-    "storytold/vectorcraft": 12201,
-    "super-productivity/super-productivity": 24194,
+    "notepad-plus-plus/notepad-plus-plus": 30016,
+    "obsproject/obs-studio": 80279,
+    "ollama/ollama": 188587,
+    "OpenTTD/OpenTTD": 8545,
+    "organicmaps/organicmaps": 16209,
+    "penpot/penpot": 62936,
+    "PintaProject/Pinta": 4155,
+    "signalapp/Signal-Desktop": 16750,
+    "storytold/designcraft": 5446,
+    "storytold/effectcraft": 9399,
+    "storytold/filmcraft": 19275,
+    "storytold/lightcraft": 16585,
+    "storytold/pdfcraft": 22149,
+    "storytold/photocraft": 82249,
+    "storytold/vectorcraft": 12214,
+    "super-productivity/super-productivity": 24214,
     "supertuxkart/stk-code": 5502,
-    "syncthing/syncthing": 91038,
-    "tauri-apps/tauri": 113288,
-    "TeamNewPipe/NewPipe": 41030,
-    "thunderbird/thunderbird-android": 14320,
-    "ungoogled-software/ungoogled-chromium": 28391,
-    "videolan/vlc": 20648,
-    "VSCodium/vscodium": 34336,
-    "wesnoth/wesnoth": 7013,
-    "zed-industries/zed": 95992
+    "syncthing/syncthing": 91051,
+    "tauri-apps/tauri": 113315,
+    "TeamNewPipe/NewPipe": 41038,
+    "thunderbird/thunderbird-android": 14324,
+    "ungoogled-software/ungoogled-chromium": 28396,
+    "videolan/vlc": 20652,
+    "VSCodium/vscodium": 34346,
+    "wesnoth/wesnoth": 7014,
+    "zed-industries/zed": 96038
   },
   "downloads": {
     "00-Evan/shattered-pixel-dungeon": {
@@ -540,119 +540,119 @@
     },
     "dbeaver/dbeaver": {
       "mac": {
-        "tag": "26.2.5.2",
-        "date": "2026-11-24T15:37:31Z",
-        "page": "https://github.com/dbeaver/dbeaver/releases/tag/26.2.5.2",
+        "tag": "26.3.0",
+        "date": "2026-11-30T09:46:10Z",
+        "page": "https://github.com/dbeaver/dbeaver/releases/tag/26.3.0",
         "files": [
           {
             "arch": "x64",
             "kind": "dmg",
-            "name": "dbeaver-ce-26.2.5.2-macos-x86_64.dmg",
-            "size": 125870007,
-            "url": "https://github.com/dbeaver/dbeaver/releases/download/26.2.5.2/dbeaver-ce-26.2.5.2-macos-x86_64.dmg",
-            "sha256": "3cb503a14172e29916a6526fc472f75c5ee94603a8688fc9751d20de6416a08f"
+            "name": "dbeaver-ce-26.3.0-macos-x86_64.dmg",
+            "size": 127240822,
+            "url": "https://github.com/dbeaver/dbeaver/releases/download/26.3.0/dbeaver-ce-26.3.0-macos-x86_64.dmg",
+            "sha256": "50482819bc13f917c248f415d63c0a9731e85bff05c5e10b48803ff9149dc5dc"
           },
           {
             "arch": "arm64",
             "kind": "dmg",
-            "name": "dbeaver-ce-26.2.5.2-macos-aarch64.dmg",
-            "size": 124461569,
-            "url": "https://github.com/dbeaver/dbeaver/releases/download/26.2.5.2/dbeaver-ce-26.2.5.2-macos-aarch64.dmg",
-            "sha256": "84aa5edce7f78aa7c9bac8204956968cbdc6e194208a5654134ccbc6e29af60e"
+            "name": "dbeaver-ce-26.3.0-macos-aarch64.dmg",
+            "size": 125913020,
+            "url": "https://github.com/dbeaver/dbeaver/releases/download/26.3.0/dbeaver-ce-26.3.0-macos-aarch64.dmg",
+            "sha256": "039e17ab96283211c8a649da4612036f305fe51978c84e4f7bf171cc95ec7eda"
           }
         ]
       },
       "win": {
-        "tag": "26.2.5.2",
-        "date": "2026-11-24T15:37:31Z",
-        "page": "https://github.com/dbeaver/dbeaver/releases/tag/26.2.5.2",
+        "tag": "26.3.0",
+        "date": "2026-11-30T09:46:10Z",
+        "page": "https://github.com/dbeaver/dbeaver/releases/tag/26.3.0",
         "files": [
           {
             "arch": "x64",
             "kind": "exe",
-            "name": "dbeaver-ce-26.2.5.2-windows-x86_64.exe",
-            "size": 115006784,
-            "url": "https://github.com/dbeaver/dbeaver/releases/download/26.2.5.2/dbeaver-ce-26.2.5.2-windows-x86_64.exe",
-            "sha256": "eee1ee7eded5aaca5a6cbf5593dbe360ec9b70ff012cd0185fb686a9f1cfe511"
+            "name": "dbeaver-ce-26.3.0-windows-x86_64.exe",
+            "size": 116368768,
+            "url": "https://github.com/dbeaver/dbeaver/releases/download/26.3.0/dbeaver-ce-26.3.0-windows-x86_64.exe",
+            "sha256": "f424af7d2b86857f7ad5b10c070ca5260f8f6ef0d53196ed6433b1104630868d"
           },
           {
             "arch": "arm64",
             "kind": "exe",
-            "name": "dbeaver-ce-26.2.5.2-windows-aarch64.exe",
-            "size": 112579384,
-            "url": "https://github.com/dbeaver/dbeaver/releases/download/26.2.5.2/dbeaver-ce-26.2.5.2-windows-aarch64.exe",
-            "sha256": "42aa0949c03b04c4f7129e040247407b98a1f700f1164259f00b567a594848ef"
+            "name": "dbeaver-ce-26.3.0-windows-aarch64.exe",
+            "size": 113909136,
+            "url": "https://github.com/dbeaver/dbeaver/releases/download/26.3.0/dbeaver-ce-26.3.0-windows-aarch64.exe",
+            "sha256": "b387b616f80f48b234f2b97169bd81d469b7a96d1c198da85aeb947dda58a905"
           },
           {
             "arch": "x64",
             "kind": "zip",
-            "name": "dbeaver-ce-26.2.5.2-windows-x86_64.zip",
-            "size": 126292719,
-            "url": "https://github.com/dbeaver/dbeaver/releases/download/26.2.5.2/dbeaver-ce-26.2.5.2-windows-x86_64.zip",
-            "sha256": "c18ce1f6b7bde503a4532eb7a4c5120a41d8546776d45303d7bd1dce806667ea"
+            "name": "dbeaver-ce-26.3.0-windows-x86_64.zip",
+            "size": 127710595,
+            "url": "https://github.com/dbeaver/dbeaver/releases/download/26.3.0/dbeaver-ce-26.3.0-windows-x86_64.zip",
+            "sha256": "ae9001ee2fc8a7caf37a505289b39c38d0603c5563376acc366c4d723a293797"
           },
           {
             "arch": "arm64",
             "kind": "zip",
-            "name": "dbeaver-ce-26.2.5.2-windows-aarch64.zip",
-            "size": 123843707,
-            "url": "https://github.com/dbeaver/dbeaver/releases/download/26.2.5.2/dbeaver-ce-26.2.5.2-windows-aarch64.zip",
-            "sha256": "f1ea0b4ba9588d9992c9056bd55af3a84c6aa0b17cf1ed431876aa0c9b573d64"
+            "name": "dbeaver-ce-26.3.0-windows-aarch64.zip",
+            "size": 125171770,
+            "url": "https://github.com/dbeaver/dbeaver/releases/download/26.3.0/dbeaver-ce-26.3.0-windows-aarch64.zip",
+            "sha256": "03796f0337c90a8b42e6b71ca56d3dee7dd7d620bbb69577adff0467cdfcaff8"
           }
         ]
       },
       "linux": {
-        "tag": "26.2.5.2",
-        "date": "2026-11-24T15:37:31Z",
-        "page": "https://github.com/dbeaver/dbeaver/releases/tag/26.2.5.2",
+        "tag": "26.3.0",
+        "date": "2026-11-30T09:46:10Z",
+        "page": "https://github.com/dbeaver/dbeaver/releases/tag/26.3.0",
         "files": [
           {
             "arch": "x64",
             "kind": "deb",
-            "name": "dbeaver-ce-26.2.5.2-linux-x86_64.deb",
-            "size": 129019774,
-            "url": "https://github.com/dbeaver/dbeaver/releases/download/26.2.5.2/dbeaver-ce-26.2.5.2-linux-x86_64.deb",
-            "sha256": "dce178c94dc6f34adf226c708e4e612d5880f89c74b0c6e88c7ef63c979982ac"
+            "name": "dbeaver-ce-26.3.0-linux-x86_64.deb",
+            "size": 130474918,
+            "url": "https://github.com/dbeaver/dbeaver/releases/download/26.3.0/dbeaver-ce-26.3.0-linux-x86_64.deb",
+            "sha256": "cfc1a3b7d62ecf98c1d5e270c7d0d7c68bded7576eeb3ad11a8aad23bf242189"
           },
           {
             "arch": "arm64",
             "kind": "deb",
-            "name": "dbeaver-ce-26.2.5.2-linux-aarch64.deb",
-            "size": 127979268,
-            "url": "https://github.com/dbeaver/dbeaver/releases/download/26.2.5.2/dbeaver-ce-26.2.5.2-linux-aarch64.deb",
-            "sha256": "332f9ed9f8d21b4ac778483fa687acc657699950c0b8c3ddc2ae579b0ad85d52"
+            "name": "dbeaver-ce-26.3.0-linux-aarch64.deb",
+            "size": 129529580,
+            "url": "https://github.com/dbeaver/dbeaver/releases/download/26.3.0/dbeaver-ce-26.3.0-linux-aarch64.deb",
+            "sha256": "a0e218b688d643574bbc399e5544e3810b1f79b3d8109baa85245a60f2615e0c"
           },
           {
             "arch": "x64",
             "kind": "rpm",
-            "name": "dbeaver-ce-26.2.5.2-linux-x86_64.rpm",
-            "size": 129103383,
-            "url": "https://github.com/dbeaver/dbeaver/releases/download/26.2.5.2/dbeaver-ce-26.2.5.2-linux-x86_64.rpm",
-            "sha256": "81fad982fb25f28989c48d994bc6d3cbfa8d51a17df768b5f7f2164905937127"
+            "name": "dbeaver-ce-26.3.0-linux-x86_64.rpm",
+            "size": 130565373,
+            "url": "https://github.com/dbeaver/dbeaver/releases/download/26.3.0/dbeaver-ce-26.3.0-linux-x86_64.rpm",
+            "sha256": "ce1a04b5a424b5eb67686f7876ea1cb0a85b6e7badc6ad5d10f1544afc96d894"
           },
           {
             "arch": "arm64",
             "kind": "rpm",
-            "name": "dbeaver-ce-26.2.5.2-linux-aarch64.rpm",
-            "size": 128069788,
-            "url": "https://github.com/dbeaver/dbeaver/releases/download/26.2.5.2/dbeaver-ce-26.2.5.2-linux-aarch64.rpm",
-            "sha256": "6df77ecb7ad76900bac2060a237241889c18441dcc121a6faebb8c4b1effa892"
+            "name": "dbeaver-ce-26.3.0-linux-aarch64.rpm",
+            "size": 129612716,
+            "url": "https://github.com/dbeaver/dbeaver/releases/download/26.3.0/dbeaver-ce-26.3.0-linux-aarch64.rpm",
+            "sha256": "116c697f4095fb6866724544d7453bb8cc08152930fb2b25fa1634c90486e9c5"
           },
           {
             "arch": "x64",
             "kind": "tar",
-            "name": "dbeaver-ce-26.2.5.2-linux-x86_64.tar.gz",
-            "size": 128983218,
-            "url": "https://github.com/dbeaver/dbeaver/releases/download/26.2.5.2/dbeaver-ce-26.2.5.2-linux-x86_64.tar.gz",
-            "sha256": "315ab02e6e4bb09d6fe43ab156ceb22def1d074d911558795bd2ee8fdc0f4b6b"
+            "name": "dbeaver-ce-26.3.0-linux-x86_64.tar.gz",
+            "size": 130438285,
+            "url": "https://github.com/dbeaver/dbeaver/releases/download/26.3.0/dbeaver-ce-26.3.0-linux-x86_64.tar.gz",
+            "sha256": "3d0653a4afbf0ffc7e7927ea793f1a59afb245c48702b5db757b83fd963a02d5"
           },
           {
             "arch": "arm64",
             "kind": "tar",
-            "name": "dbeaver-ce-26.2.5.2-linux-aarch64.tar.gz",
-            "size": 127940479,
-            "url": "https://github.com/dbeaver/dbeaver/releases/download/26.2.5.2/dbeaver-ce-26.2.5.2-linux-aarch64.tar.gz",
-            "sha256": "1cd92d8ccb7461fce787d35258bbf24104f5059871bef235c6445a5e3ea843aa"
+            "name": "dbeaver-ce-26.3.0-linux-aarch64.tar.gz",
+            "size": 129492575,
+            "url": "https://github.com/dbeaver/dbeaver/releases/download/26.3.0/dbeaver-ce-26.3.0-linux-aarch64.tar.gz",
+            "sha256": "2141c907f7d43f402370ef7ac07fea8e88c7d05f8e533cb3e508a90d956c083f"
           }
         ]
       }
@@ -3327,111 +3327,111 @@
     },
     "storytold/pdfcraft": {
       "mac": {
-        "tag": "v0.22.0",
-        "date": "2026-11-23T03:45:29Z",
-        "page": "https://github.com/storytold/pdfcraft/releases/tag/v0.22.0",
+        "tag": "v0.23.0",
+        "date": "2026-11-30T09:17:23Z",
+        "page": "https://github.com/storytold/pdfcraft/releases/tag/v0.23.0",
         "files": [
           {
             "arch": "universal",
             "kind": "dmg",
-            "name": "pdfcraft-0.22.0-macos-universal.dmg",
-            "size": 145835486,
-            "url": "https://github.com/storytold/pdfcraft/releases/download/v0.22.0/pdfcraft-0.22.0-macos-universal.dmg",
-            "sha256": "ad45ca52a793c7cda1bae1acb6757b5ee12f07bfaec22ce4344e5e5460340634"
+            "name": "pdfcraft-0.23.0-macos-universal.dmg",
+            "size": 207617537,
+            "url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.0/pdfcraft-0.23.0-macos-universal.dmg",
+            "sha256": "e84c017796a4cfd48b4a6392ce20fe18742b8ccb9789c73cabf56d50d4fcab9e"
           }
         ]
       },
       "win": {
-        "tag": "v0.22.0",
-        "date": "2026-11-23T03:45:29Z",
-        "page": "https://github.com/storytold/pdfcraft/releases/tag/v0.22.0",
+        "tag": "v0.23.0",
+        "date": "2026-11-30T09:17:23Z",
+        "page": "https://github.com/storytold/pdfcraft/releases/tag/v0.23.0",
         "files": [
           {
             "arch": "x64",
             "kind": "msi",
-            "name": "pdfcraft-0.22.0-windows-x64.msi",
-            "size": 107872256,
-            "url": "https://github.com/storytold/pdfcraft/releases/download/v0.22.0/pdfcraft-0.22.0-windows-x64.msi",
-            "sha256": "52303376a76c8031c7c23a2f70bbdba65285bdb115c404b2e8d7bc7003879151"
+            "name": "pdfcraft-0.23.0-windows-x64.msi",
+            "size": 129712128,
+            "url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.0/pdfcraft-0.23.0-windows-x64.msi",
+            "sha256": "bef7b8777406600a19bc6ff3eff06d933c354b00693c1580d18e0f79bce18674"
           },
           {
             "arch": "arm64",
             "kind": "msi",
-            "name": "pdfcraft-0.22.0-windows-arm64.msi",
-            "size": 102109184,
-            "url": "https://github.com/storytold/pdfcraft/releases/download/v0.22.0/pdfcraft-0.22.0-windows-arm64.msi",
-            "sha256": "e40302eac758fecc761be8895858064bf9e0797c01084c9314155441d6bebbcc"
+            "name": "pdfcraft-0.23.0-windows-arm64.msi",
+            "size": 121503744,
+            "url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.0/pdfcraft-0.23.0-windows-arm64.msi",
+            "sha256": "76122cec65bbe709b0fd44c1de06c2831dd5c259e645dd29ee26361b142eeb41"
           },
           {
             "arch": "x64",
             "kind": "zip",
-            "name": "pdfcraft-0.22.0-windows-x64-portable.zip",
-            "size": 133565158,
-            "url": "https://github.com/storytold/pdfcraft/releases/download/v0.22.0/pdfcraft-0.22.0-windows-x64-portable.zip",
-            "sha256": "193394d15b923510e917912c0142b38119a8d4369b30693d97ef086444e9e314"
+            "name": "pdfcraft-0.23.0-windows-x64-portable.zip",
+            "size": 165704353,
+            "url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.0/pdfcraft-0.23.0-windows-x64-portable.zip",
+            "sha256": "64941e89e951c7570a8363eafeaafab583080852c948b4f3dc3c824076da1768"
           },
           {
             "arch": "arm64",
             "kind": "zip",
-            "name": "pdfcraft-0.22.0-windows-arm64-portable.zip",
-            "size": 127544410,
-            "url": "https://github.com/storytold/pdfcraft/releases/download/v0.22.0/pdfcraft-0.22.0-windows-arm64-portable.zip",
-            "sha256": "bf5ac8b3994e9916cd2490bdeb5d107080cdc6afd32a6a41ee90eab34ebe5f32"
+            "name": "pdfcraft-0.23.0-windows-arm64-portable.zip",
+            "size": 157482734,
+            "url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.0/pdfcraft-0.23.0-windows-arm64-portable.zip",
+            "sha256": "0641de6071030369fbfb4e594aa9e17be0697892a3548d07acd6798569982d32"
           }
         ]
       },
       "linux": {
-        "tag": "v0.22.0",
-        "date": "2026-11-23T03:45:29Z",
-        "page": "https://github.com/storytold/pdfcraft/releases/tag/v0.22.0",
+        "tag": "v0.23.0",
+        "date": "2026-11-30T09:17:23Z",
+        "page": "https://github.com/storytold/pdfcraft/releases/tag/v0.23.0",
         "files": [
           {
             "arch": "x64",
             "kind": "appimage",
-            "name": "pdfcraft-0.22.0-linux-x86_64.AppImage",
-            "size": 123992568,
-            "url": "https://github.com/storytold/pdfcraft/releases/download/v0.22.0/pdfcraft-0.22.0-linux-x86_64.AppImage",
-            "sha256": "771f61b07aaf8cc17e73cb1f93fbe88526f27b0aa82ff32d0710e2c375f49248"
+            "name": "pdfcraft-0.23.0-linux-x86_64.AppImage",
+            "size": 151128568,
+            "url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.0/pdfcraft-0.23.0-linux-x86_64.AppImage",
+            "sha256": "c5d3474aa214213c480deab0f611670789317b22dc308c1778037455fa68dfaa"
           },
           {
             "arch": "arm64",
             "kind": "appimage",
-            "name": "pdfcraft-0.22.0-linux-aarch64.AppImage",
-            "size": 119233032,
-            "url": "https://github.com/storytold/pdfcraft/releases/download/v0.22.0/pdfcraft-0.22.0-linux-aarch64.AppImage",
-            "sha256": "7ede1c280a5b27e9ae32523fe79de4aeb7d8f42f15fbc8b8569719ddbef9fa9d"
+            "name": "pdfcraft-0.23.0-linux-aarch64.AppImage",
+            "size": 144861704,
+            "url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.0/pdfcraft-0.23.0-linux-aarch64.AppImage",
+            "sha256": "f6d431330c56c5e9f796810a0ee78fee4fc30b13256aeb41eea6fd57ecd13816"
           },
           {
             "arch": "x64",
             "kind": "deb",
-            "name": "pdfcraft-0.22.0-linux-x86_64.deb",
-            "size": 132710802,
-            "url": "https://github.com/storytold/pdfcraft/releases/download/v0.22.0/pdfcraft-0.22.0-linux-x86_64.deb",
-            "sha256": "a7e0e781e55adc633b68b417ec9860115ccaa2cc636588f183ae03e66a5edcdb"
+            "name": "pdfcraft-0.23.0-linux-x86_64.deb",
+            "size": 164340416,
+            "url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.0/pdfcraft-0.23.0-linux-x86_64.deb",
+            "sha256": "545db00c6481ccb26c17d7cf68e19f37a5d74c98a5234858fbce83c78316d420"
           },
           {
             "arch": "arm64",
             "kind": "deb",
-            "name": "pdfcraft-0.22.0-linux-aarch64.deb",
-            "size": 128958024,
-            "url": "https://github.com/storytold/pdfcraft/releases/download/v0.22.0/pdfcraft-0.22.0-linux-aarch64.deb",
-            "sha256": "7a1cc758e88e1d36320687493500cc91f24a4802db1fd936b349e98fdd10ac9a"
+            "name": "pdfcraft-0.23.0-linux-aarch64.deb",
+            "size": 159648446,
+            "url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.0/pdfcraft-0.23.0-linux-aarch64.deb",
+            "sha256": "2b280d307abdc3fb6992c3097fda06a967890d077ed54bb90da91672b80387df"
           },
           {
             "arch": "x64",
             "kind": "rpm",
-            "name": "pdfcraft-0.22.0-linux-x86_64.rpm",
-            "size": 132041933,
-            "url": "https://github.com/storytold/pdfcraft/releases/download/v0.22.0/pdfcraft-0.22.0-linux-x86_64.rpm",
-            "sha256": "fb66ac5af034c5d9a3367baefd030ed8127c036884f5b48de56d70570498125c"
+            "name": "pdfcraft-0.23.0-linux-x86_64.rpm",
+            "size": 163447436,
+            "url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.0/pdfcraft-0.23.0-linux-x86_64.rpm",
+            "sha256": "b45989ea50bc7a4c8962c420f23e5f03ca4332d45c428e01b988a2eb2a9ee924"
           },
           {
             "arch": "arm64",
             "kind": "rpm",
-            "name": "pdfcraft-0.22.0-linux-aarch64.rpm",
-            "size": 128106760,
-            "url": "https://github.com/storytold/pdfcraft/releases/download/v0.22.0/pdfcraft-0.22.0-linux-aarch64.rpm",
-            "sha256": "0f7e06b10ac99cf772600b19d080eb88e49351623944a5e5843ecff89f5cd88d"
+            "name": "pdfcraft-0.23.0-linux-aarch64.rpm",
+            "size": 158417754,
+            "url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.0/pdfcraft-0.23.0-linux-aarch64.rpm",
+            "sha256": "816e613f3a13b48aaac6ac731520875ba2d370e017995db38dd82b16951b1176"
           }
         ]
       }
@@ -3549,111 +3549,111 @@
     },
     "storytold/vectorcraft": {
       "mac": {
-        "tag": "v0.24.1",
-        "date": "2026-11-12T05:07:34Z",
-        "page": "https://github.com/storytold/vectorcraft/releases/tag/v0.24.1",
+        "tag": "v0.25.0",
+        "date": "2026-11-30T07:43:17Z",
+        "page": "https://github.com/storytold/vectorcraft/releases/tag/v0.25.0",
         "files": [
           {
             "arch": "universal",
             "kind": "dmg",
-            "name": "vectorcraft-0.24.1-macos-universal.dmg",
-            "size": 178405039,
-            "url": "https://github.com/storytold/vectorcraft/releases/download/v0.24.1/vectorcraft-0.24.1-macos-universal.dmg",
-            "sha256": "8dee5996b0d95fc0a8bc8b9d95cac24834a623cb08036a0cea8bb6c0e974caad"
+            "name": "vectorcraft-0.25.0-macos-universal.dmg",
+            "size": 295013235,
+            "url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.0/vectorcraft-0.25.0-macos-universal.dmg",
+            "sha256": "2ac9b649ddfa7ace594de600dfcac38aec3acee69ee1fd1c80e80023b45ef602"
           }
         ]
       },
       "win": {
-        "tag": "v0.24.1",
-        "date": "2026-11-12T05:07:34Z",
-        "page": "https://github.com/storytold/vectorcraft/releases/tag/v0.24.1",
+        "tag": "v0.25.0",
+        "date": "2026-11-30T07:43:17Z",
+        "page": "https://github.com/storytold/vectorcraft/releases/tag/v0.25.0",
         "files": [
           {
             "arch": "x64",
             "kind": "msi",
-            "name": "vectorcraft-0.24.1-windows-x64.msi",
-            "size": 130002944,
-            "url": "https://github.com/storytold/vectorcraft/releases/download/v0.24.1/vectorcraft-0.24.1-windows-x64.msi",
-            "sha256": "72756c96d8533d7bb347f013e7f24e8be7d91dfe080849bb259fdb9d5cedee62"
+            "name": "vectorcraft-0.25.0-windows-x64.msi",
+            "size": 184840192,
+            "url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.0/vectorcraft-0.25.0-windows-x64.msi",
+            "sha256": "0d238f94ca308e92ff634d3a48d5c5c66f8734e18def647f8778c816ea7f5e98"
           },
           {
             "arch": "arm64",
             "kind": "msi",
-            "name": "vectorcraft-0.24.1-windows-arm64.msi",
-            "size": 121065472,
-            "url": "https://github.com/storytold/vectorcraft/releases/download/v0.24.1/vectorcraft-0.24.1-windows-arm64.msi",
-            "sha256": "6af622e8f8f3783f79a4b5c0ab4f6621823de6aa17c21c415d5583e56aa3102f"
+            "name": "vectorcraft-0.25.0-windows-arm64.msi",
+            "size": 169922560,
+            "url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.0/vectorcraft-0.25.0-windows-arm64.msi",
+            "sha256": "d97081ad1c795ffac30c0403d9b311fee718a9d0eacfc1a9b93813fd85a643ce"
           },
           {
             "arch": "x64",
             "kind": "zip",
-            "name": "vectorcraft-0.24.1-windows-x64-portable.zip",
-            "size": 162939900,
-            "url": "https://github.com/storytold/vectorcraft/releases/download/v0.24.1/vectorcraft-0.24.1-windows-x64-portable.zip",
-            "sha256": "589d1c9c7090a05a033462af04042ee0a9dd3a188d7440a9f965799d2d66161d"
+            "name": "vectorcraft-0.25.0-windows-x64-portable.zip",
+            "size": 240450495,
+            "url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.0/vectorcraft-0.25.0-windows-x64-portable.zip",
+            "sha256": "66fbad02ecac0d13fa03b3ba07cd48e9054b6a56ad852a1b778585f5558ce353"
           },
           {
             "arch": "arm64",
             "kind": "zip",
-            "name": "vectorcraft-0.24.1-windows-arm64-portable.zip",
-            "size": 154458186,
-            "url": "https://github.com/storytold/vectorcraft/releases/download/v0.24.1/vectorcraft-0.24.1-windows-arm64-portable.zip",
-            "sha256": "885df2b888c3d670c6b0a785813039f9d0426eea00ed750da7ec4cbb0bf8d612"
+            "name": "vectorcraft-0.25.0-windows-arm64-portable.zip",
+            "size": 224745794,
+            "url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.0/vectorcraft-0.25.0-windows-arm64-portable.zip",
+            "sha256": "9b706c6a61bf618184bb19e874c9b79304958e30778b5feeb3a46739c958cc34"
           }
         ]
       },
       "linux": {
-        "tag": "v0.24.1",
-        "date": "2026-11-12T05:07:34Z",
-        "page": "https://github.com/storytold/vectorcraft/releases/tag/v0.24.1",
+        "tag": "v0.25.0",
+        "date": "2026-11-30T07:43:17Z",
+        "page": "https://github.com/storytold/vectorcraft/releases/tag/v0.25.0",
         "files": [
           {
             "arch": "x64",
             "kind": "appimage",
-            "name": "vectorcraft-0.24.1-linux-x86_64.AppImage",
-            "size": 148195832,
-            "url": "https://github.com/storytold/vectorcraft/releases/download/v0.24.1/vectorcraft-0.24.1-linux-x86_64.AppImage",
-            "sha256": "bdce7e82e981f9f4ed0bf25fa6f25e6fe4fab27e89641e6f948899e01b13a514"
+            "name": "vectorcraft-0.25.0-linux-x86_64.AppImage",
+            "size": 212339192,
+            "url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.0/vectorcraft-0.25.0-linux-x86_64.AppImage",
+            "sha256": "87e1fa9f292620ddf0e3a06ce7ef63a32a1a8435e9bb5eef5a9970b1a5d3e30d"
           },
           {
             "arch": "arm64",
             "kind": "appimage",
-            "name": "vectorcraft-0.24.1-linux-aarch64.AppImage",
-            "size": 141797896,
-            "url": "https://github.com/storytold/vectorcraft/releases/download/v0.24.1/vectorcraft-0.24.1-linux-aarch64.AppImage",
-            "sha256": "49b71c59f8d99a288eea9e9d6f502bdc72c48dc8b3afd54d00413102dba259e1"
+            "name": "vectorcraft-0.25.0-linux-aarch64.AppImage",
+            "size": 202123784,
+            "url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.0/vectorcraft-0.25.0-linux-aarch64.AppImage",
+            "sha256": "e19e15b085ccd2cef41683d0d4120c463013bf9efe4e3edfdb54bbaa0262b6df"
           },
           {
             "arch": "x64",
             "kind": "deb",
-            "name": "vectorcraft-0.24.1-linux-x86_64.deb",
-            "size": 160193464,
-            "url": "https://github.com/storytold/vectorcraft/releases/download/v0.24.1/vectorcraft-0.24.1-linux-x86_64.deb",
-            "sha256": "ae6733083d2819efe980d76d41d1908d40fe487bb9a5e7679292b53fd8dc49d7"
+            "name": "vectorcraft-0.25.0-linux-x86_64.deb",
+            "size": 232152206,
+            "url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.0/vectorcraft-0.25.0-linux-x86_64.deb",
+            "sha256": "59c4a5a8b280051886dc2371f5224fb80e1a746c95914a66caf9ca08577667ec"
           },
           {
             "arch": "arm64",
             "kind": "deb",
-            "name": "vectorcraft-0.24.1-linux-aarch64.deb",
-            "size": 154970264,
-            "url": "https://github.com/storytold/vectorcraft/releases/download/v0.24.1/vectorcraft-0.24.1-linux-aarch64.deb",
-            "sha256": "2a2584a9dc110d540a1debf92a41fb20c7ce3c4403518a80bf0ac35edc089611"
+            "name": "vectorcraft-0.25.0-linux-aarch64.deb",
+            "size": 224595370,
+            "url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.0/vectorcraft-0.25.0-linux-aarch64.deb",
+            "sha256": "a29f655f2461bd130c0f20bb00c8445f82f35cc8cf6b1ff65f67fca6d2859bf3"
           },
           {
             "arch": "x64",
             "kind": "rpm",
-            "name": "vectorcraft-0.24.1-linux-x86_64.rpm",
-            "size": 159055007,
-            "url": "https://github.com/storytold/vectorcraft/releases/download/v0.24.1/vectorcraft-0.24.1-linux-x86_64.rpm",
-            "sha256": "ab7d5ae232a47512fc8264de315e9621c089f55e82e95f08f13b78613e840f98"
+            "name": "vectorcraft-0.25.0-linux-x86_64.rpm",
+            "size": 230439651,
+            "url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.0/vectorcraft-0.25.0-linux-x86_64.rpm",
+            "sha256": "2cfc34b8323f05b12aea18fbf5e221d166f852b35a341a2630135b0d22e0a5c4"
           },
           {
             "arch": "arm64",
             "kind": "rpm",
-            "name": "vectorcraft-0.24.1-linux-aarch64.rpm",
-            "size": 153508942,
-            "url": "https://github.com/storytold/vectorcraft/releases/download/v0.24.1/vectorcraft-0.24.1-linux-aarch64.rpm",
-            "sha256": "9bbe337caad28768962a5e4ec1e6e4957bfad924d4bda06cae5696ce4b21e88e"
+            "name": "vectorcraft-0.25.0-linux-aarch64.rpm",
+            "size": 222227879,
+            "url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.0/vectorcraft-0.25.0-linux-aarch64.rpm",
+            "sha256": "7482bee1ee091d6c5bc63a8ad3247104fd588b3675fd024db637fc7353ce6eb9"
           }
         ]
       }
@@ -4262,7 +4262,7 @@
       "cat": "dev",
       "repo": "dbeaver/dbeaver",
       "lic": "Apache-2.0",
-      "stars": 52571,
+      "stars": 52577,
       "glyph": "code",
       "c": [
         "#4AA8FF",
