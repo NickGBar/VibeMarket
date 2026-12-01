@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-11-30T11:44:54.231Z",
+  "updated": "2026-12-01T02:23:22.178Z",
   "home": "NickGBar/VibeMarket",
   "rules": {
     "votesNeeded": 3,
@@ -13,72 +13,72 @@
     "reportsToHide": 3
   },
   "stars": {
-    "00-Evan/shattered-pixel-dungeon": 6901,
-    "ankitects/anki": 33130,
-    "Anuken/Mindustry": 30019,
-    "AppFlowy-IO/AppFlowy": 79788,
-    "audacity/audacity": 19219,
-    "AUTOMATIC1111/stable-diffusion-webui": 165410,
-    "bitwarden/clients": 14357,
-    "blender/blender": 22827,
-    "Comfy-Org/ComfyUI": 149315,
-    "dbeaver/dbeaver": 52577,
-    "ente/ente": 30665,
-    "excalidraw/excalidraw": 136581,
-    "FreeTubeApp/FreeTube": 22604,
-    "ggml-org/llama.cpp": 136708,
-    "ggml-org/whisper.cpp": 55685,
+    "00-Evan/shattered-pixel-dungeon": 6906,
+    "ankitects/anki": 33139,
+    "Anuken/Mindustry": 30024,
+    "AppFlowy-IO/AppFlowy": 79819,
+    "audacity/audacity": 19222,
+    "AUTOMATIC1111/stable-diffusion-webui": 165413,
+    "bitwarden/clients": 14356,
+    "blender/blender": 22846,
+    "Comfy-Org/ComfyUI": 149379,
+    "dbeaver/dbeaver": 52581,
+    "ente/ente": 30683,
+    "excalidraw/excalidraw": 136634,
+    "FreeTubeApp/FreeTube": 22608,
+    "ggml-org/llama.cpp": 136818,
+    "ggml-org/whisper.cpp": 55717,
     "GNOME/gimp": 6635,
-    "godotengine/godot": 121206,
-    "HandBrake/HandBrake": 25184,
-    "HeliBorg/HeliBoard": 6712,
-    "immich-app/immich": 120515,
-    "ImranR98/Obtainium": 22099,
-    "inkscape/inkscape": 4171,
-    "janhq/jan": 46296,
-    "jellyfin/jellyfin": 59925,
-    "jesseduffield/lazygit": 84190,
-    "jgraph/drawio-desktop": 64217,
+    "godotengine/godot": 121240,
+    "HandBrake/HandBrake": 25190,
+    "HeliBorg/HeliBoard": 6717,
+    "immich-app/immich": 120562,
+    "ImranR98/Obtainium": 22120,
+    "inkscape/inkscape": 4172,
+    "janhq/jan": 46309,
+    "jellyfin/jellyfin": 59947,
+    "jesseduffield/lazygit": 84202,
+    "jgraph/drawio-desktop": 64221,
     "jitsi/jitsi-meet-electron": 1640,
-    "KDE/krita": 10844,
-    "keepassxreboot/keepassxc": 30285,
-    "laurent22/joplin": 57425,
-    "LibreOffice/core": 4723,
-    "localsend/localsend": 101567,
+    "KDE/krita": 10849,
+    "keepassxreboot/keepassxc": 30296,
+    "laurent22/joplin": 57433,
+    "LibreOffice/core": 4724,
+    "localsend/localsend": 101653,
     "logseq/logseq": 45764,
-    "luanti-org/luanti": 13913,
+    "luanti-org/luanti": 13916,
     "mattermost/desktop": 2292,
-    "mltframework/shotcut": 15837,
-    "mpv-player/mpv": 38367,
-    "mullvad/mullvadvpn-app": 7828,
-    "neovim/neovim": 104035,
-    "nomic-ai/gpt4all": 77337,
-    "notepad-plus-plus/notepad-plus-plus": 30016,
-    "obsproject/obs-studio": 80279,
-    "ollama/ollama": 188587,
+    "mltframework/shotcut": 15843,
+    "mpv-player/mpv": 38378,
+    "mullvad/mullvadvpn-app": 7831,
+    "neovim/neovim": 104061,
+    "nomic-ai/gpt4all": 77336,
+    "notepad-plus-plus/notepad-plus-plus": 30017,
+    "obsproject/obs-studio": 80322,
+    "ollama/ollama": 188656,
     "OpenTTD/OpenTTD": 8545,
-    "organicmaps/organicmaps": 16209,
-    "penpot/penpot": 62936,
-    "PintaProject/Pinta": 4155,
-    "signalapp/Signal-Desktop": 16750,
-    "storytold/designcraft": 5446,
-    "storytold/effectcraft": 9399,
-    "storytold/filmcraft": 19275,
-    "storytold/lightcraft": 16585,
-    "storytold/pdfcraft": 22149,
-    "storytold/photocraft": 82249,
-    "storytold/vectorcraft": 12214,
-    "super-productivity/super-productivity": 24214,
-    "supertuxkart/stk-code": 5502,
-    "syncthing/syncthing": 91051,
-    "tauri-apps/tauri": 113315,
-    "TeamNewPipe/NewPipe": 41038,
-    "thunderbird/thunderbird-android": 14324,
-    "ungoogled-software/ungoogled-chromium": 28396,
-    "videolan/vlc": 20652,
-    "VSCodium/vscodium": 34346,
+    "organicmaps/organicmaps": 16219,
+    "penpot/penpot": 62976,
+    "PintaProject/Pinta": 4154,
+    "signalapp/Signal-Desktop": 16751,
+    "storytold/designcraft": 5450,
+    "storytold/effectcraft": 9419,
+    "storytold/filmcraft": 19307,
+    "storytold/lightcraft": 16600,
+    "storytold/pdfcraft": 22214,
+    "storytold/photocraft": 82341,
+    "storytold/vectorcraft": 12228,
+    "super-productivity/super-productivity": 24236,
+    "supertuxkart/stk-code": 5503,
+    "syncthing/syncthing": 91080,
+    "tauri-apps/tauri": 113339,
+    "TeamNewPipe/NewPipe": 41046,
+    "thunderbird/thunderbird-android": 14325,
+    "ungoogled-software/ungoogled-chromium": 28401,
+    "videolan/vlc": 20661,
+    "VSCodium/vscodium": 34349,
     "wesnoth/wesnoth": 7014,
-    "zed-industries/zed": 96038
+    "zed-industries/zed": 96079
   },
   "downloads": {
     "00-Evan/shattered-pixel-dungeon": {
@@ -3549,111 +3549,111 @@
     },
     "storytold/vectorcraft": {
       "mac": {
-        "tag": "v0.25.0",
-        "date": "2026-11-30T07:43:17Z",
-        "page": "https://github.com/storytold/vectorcraft/releases/tag/v0.25.0",
+        "tag": "v0.25.1",
+        "date": "2026-11-30T22:27:23Z",
+        "page": "https://github.com/storytold/vectorcraft/releases/tag/v0.25.1",
         "files": [
           {
             "arch": "universal",
             "kind": "dmg",
-            "name": "vectorcraft-0.25.0-macos-universal.dmg",
-            "size": 295013235,
-            "url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.0/vectorcraft-0.25.0-macos-universal.dmg",
-            "sha256": "2ac9b649ddfa7ace594de600dfcac38aec3acee69ee1fd1c80e80023b45ef602"
+            "name": "vectorcraft-0.25.1-macos-universal.dmg",
+            "size": 295092536,
+            "url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.1/vectorcraft-0.25.1-macos-universal.dmg",
+            "sha256": "1f6e1e0a9fb894c7653aceb1e9d84ac9cd31b46fcf4d1c6f7f4e10b203c7d13b"
           }
         ]
       },
       "win": {
-        "tag": "v0.25.0",
-        "date": "2026-11-30T07:43:17Z",
-        "page": "https://github.com/storytold/vectorcraft/releases/tag/v0.25.0",
+        "tag": "v0.25.1",
+        "date": "2026-11-30T22:27:23Z",
+        "page": "https://github.com/storytold/vectorcraft/releases/tag/v0.25.1",
         "files": [
           {
             "arch": "x64",
             "kind": "msi",
-            "name": "vectorcraft-0.25.0-windows-x64.msi",
-            "size": 184840192,
-            "url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.0/vectorcraft-0.25.0-windows-x64.msi",
-            "sha256": "0d238f94ca308e92ff634d3a48d5c5c66f8734e18def647f8778c816ea7f5e98"
+            "name": "vectorcraft-0.25.1-windows-x64.msi",
+            "size": 184864768,
+            "url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.1/vectorcraft-0.25.1-windows-x64.msi",
+            "sha256": "68785bcf89405568fe6762124a3a359063706a7c5ab4f74c36238ea6027fb525"
           },
           {
             "arch": "arm64",
             "kind": "msi",
-            "name": "vectorcraft-0.25.0-windows-arm64.msi",
-            "size": 169922560,
-            "url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.0/vectorcraft-0.25.0-windows-arm64.msi",
-            "sha256": "d97081ad1c795ffac30c0403d9b311fee718a9d0eacfc1a9b93813fd85a643ce"
+            "name": "vectorcraft-0.25.1-windows-arm64.msi",
+            "size": 169963520,
+            "url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.1/vectorcraft-0.25.1-windows-arm64.msi",
+            "sha256": "a5aa06826c0d92c3cc6ad3a86e9716460f8c3b32ba958d2a36ad388fb3231e13"
           },
           {
             "arch": "x64",
             "kind": "zip",
-            "name": "vectorcraft-0.25.0-windows-x64-portable.zip",
-            "size": 240450495,
-            "url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.0/vectorcraft-0.25.0-windows-x64-portable.zip",
-            "sha256": "66fbad02ecac0d13fa03b3ba07cd48e9054b6a56ad852a1b778585f5558ce353"
+            "name": "vectorcraft-0.25.1-windows-x64-portable.zip",
+            "size": 240486244,
+            "url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.1/vectorcraft-0.25.1-windows-x64-portable.zip",
+            "sha256": "2b9249c9deec9a300b626adb2a9aede38d83da51439c92c0f3da28e6c1cacd52"
           },
           {
             "arch": "arm64",
             "kind": "zip",
-            "name": "vectorcraft-0.25.0-windows-arm64-portable.zip",
-            "size": 224745794,
-            "url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.0/vectorcraft-0.25.0-windows-arm64-portable.zip",
-            "sha256": "9b706c6a61bf618184bb19e874c9b79304958e30778b5feeb3a46739c958cc34"
+            "name": "vectorcraft-0.25.1-windows-arm64-portable.zip",
+            "size": 224847089,
+            "url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.1/vectorcraft-0.25.1-windows-arm64-portable.zip",
+            "sha256": "d47ef63f62c66cc98316327a77822b8b5fa5cafc1fcf64b7b2886c745b466dd4"
           }
         ]
       },
       "linux": {
-        "tag": "v0.25.0",
-        "date": "2026-11-30T07:43:17Z",
-        "page": "https://github.com/storytold/vectorcraft/releases/tag/v0.25.0",
+        "tag": "v0.25.1",
+        "date": "2026-11-30T22:27:23Z",
+        "page": "https://github.com/storytold/vectorcraft/releases/tag/v0.25.1",
         "files": [
           {
             "arch": "x64",
             "kind": "appimage",
-            "name": "vectorcraft-0.25.0-linux-x86_64.AppImage",
-            "size": 212339192,
-            "url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.0/vectorcraft-0.25.0-linux-x86_64.AppImage",
-            "sha256": "87e1fa9f292620ddf0e3a06ce7ef63a32a1a8435e9bb5eef5a9970b1a5d3e30d"
+            "name": "vectorcraft-0.25.1-linux-x86_64.AppImage",
+            "size": 212322808,
+            "url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.1/vectorcraft-0.25.1-linux-x86_64.AppImage",
+            "sha256": "a2cb8594bd7f5bbaeb74b39b4a365561027cacdb86b1275ccc7121cebcf7fef4"
           },
           {
             "arch": "arm64",
             "kind": "appimage",
-            "name": "vectorcraft-0.25.0-linux-aarch64.AppImage",
-            "size": 202123784,
-            "url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.0/vectorcraft-0.25.0-linux-aarch64.AppImage",
-            "sha256": "e19e15b085ccd2cef41683d0d4120c463013bf9efe4e3edfdb54bbaa0262b6df"
+            "name": "vectorcraft-0.25.1-linux-aarch64.AppImage",
+            "size": 202144264,
+            "url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.1/vectorcraft-0.25.1-linux-aarch64.AppImage",
+            "sha256": "646b6e3f15d865ea79c3b2406f88338e1a540cc08ae065e247c9177b4432baec"
           },
           {
             "arch": "x64",
             "kind": "deb",
-            "name": "vectorcraft-0.25.0-linux-x86_64.deb",
-            "size": 232152206,
-            "url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.0/vectorcraft-0.25.0-linux-x86_64.deb",
-            "sha256": "59c4a5a8b280051886dc2371f5224fb80e1a746c95914a66caf9ca08577667ec"
+            "name": "vectorcraft-0.25.1-linux-x86_64.deb",
+            "size": 232208060,
+            "url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.1/vectorcraft-0.25.1-linux-x86_64.deb",
+            "sha256": "17e8b85c3802245d0083a4a92664b59e315dc81cca6d2f0b5f6dffad30d8359d"
           },
           {
             "arch": "arm64",
             "kind": "deb",
-            "name": "vectorcraft-0.25.0-linux-aarch64.deb",
-            "size": 224595370,
-            "url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.0/vectorcraft-0.25.0-linux-aarch64.deb",
-            "sha256": "a29f655f2461bd130c0f20bb00c8445f82f35cc8cf6b1ff65f67fca6d2859bf3"
+            "name": "vectorcraft-0.25.1-linux-aarch64.deb",
+            "size": 224625484,
+            "url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.1/vectorcraft-0.25.1-linux-aarch64.deb",
+            "sha256": "fe1825cacedac699e42570c31ac7d6ceae9cf79d64ffa899151199bbb70c2b9f"
           },
           {
             "arch": "x64",
             "kind": "rpm",
-            "name": "vectorcraft-0.25.0-linux-x86_64.rpm",
-            "size": 230439651,
-            "url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.0/vectorcraft-0.25.0-linux-x86_64.rpm",
-            "sha256": "2cfc34b8323f05b12aea18fbf5e221d166f852b35a341a2630135b0d22e0a5c4"
+            "name": "vectorcraft-0.25.1-linux-x86_64.rpm",
+            "size": 230503588,
+            "url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.1/vectorcraft-0.25.1-linux-x86_64.rpm",
+            "sha256": "b5441f1cff35e2528d0fd0d169b4491cc9901e1c6f59895504b1520a7756d3d9"
           },
           {
             "arch": "arm64",
             "kind": "rpm",
-            "name": "vectorcraft-0.25.0-linux-aarch64.rpm",
-            "size": 222227879,
-            "url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.0/vectorcraft-0.25.0-linux-aarch64.rpm",
-            "sha256": "7482bee1ee091d6c5bc63a8ad3247104fd588b3675fd024db637fc7353ce6eb9"
+            "name": "vectorcraft-0.25.1-linux-aarch64.rpm",
+            "size": 222252756,
+            "url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.1/vectorcraft-0.25.1-linux-aarch64.rpm",
+            "sha256": "5fa3e04a9a2671d2a49f29e4c7b91f80cd6b2e2a9fffbeca9bd82f2bd40e7282"
           }
         ]
       }
@@ -4262,7 +4262,7 @@
       "cat": "dev",
       "repo": "dbeaver/dbeaver",
       "lic": "Apache-2.0",
-      "stars": 52577,
+      "stars": 52581,
       "glyph": "code",
       "c": [
         "#4AA8FF",
@@ -4273,7 +4273,7 @@
       "os": "mwl",
       "issue": 5,
       "addedAt": "2026-10-26T15:15:07.055Z",
-      "checkedAt": "2026-11-29T19:21:23.381Z"
+      "checkedAt": "2026-12-01T02:23:22.178Z"
     }
   ],
   "candidates": [],
