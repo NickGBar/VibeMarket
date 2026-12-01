@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-01T02:23:22.178Z",
+  "updated": "2026-12-01T21:20:52.796Z",
   "home": "NickGBar/VibeMarket",
   "rules": {
     "votesNeeded": 3,
@@ -13,72 +13,72 @@
     "reportsToHide": 3
   },
   "stars": {
-    "00-Evan/shattered-pixel-dungeon": 6906,
-    "ankitects/anki": 33139,
-    "Anuken/Mindustry": 30024,
-    "AppFlowy-IO/AppFlowy": 79819,
-    "audacity/audacity": 19222,
-    "AUTOMATIC1111/stable-diffusion-webui": 165413,
-    "bitwarden/clients": 14356,
-    "blender/blender": 22846,
-    "Comfy-Org/ComfyUI": 149379,
-    "dbeaver/dbeaver": 52581,
-    "ente/ente": 30683,
-    "excalidraw/excalidraw": 136634,
-    "FreeTubeApp/FreeTube": 22608,
-    "ggml-org/llama.cpp": 136818,
-    "ggml-org/whisper.cpp": 55717,
-    "GNOME/gimp": 6635,
-    "godotengine/godot": 121240,
-    "HandBrake/HandBrake": 25190,
-    "HeliBorg/HeliBoard": 6717,
-    "immich-app/immich": 120562,
-    "ImranR98/Obtainium": 22120,
-    "inkscape/inkscape": 4172,
-    "janhq/jan": 46309,
-    "jellyfin/jellyfin": 59947,
-    "jesseduffield/lazygit": 84202,
-    "jgraph/drawio-desktop": 64221,
+    "00-Evan/shattered-pixel-dungeon": 6910,
+    "ankitects/anki": 33162,
+    "Anuken/Mindustry": 30029,
+    "AppFlowy-IO/AppFlowy": 79845,
+    "audacity/audacity": 19228,
+    "AUTOMATIC1111/stable-diffusion-webui": 165417,
+    "bitwarden/clients": 14360,
+    "blender/blender": 22884,
+    "Comfy-Org/ComfyUI": 149506,
+    "dbeaver/dbeaver": 52591,
+    "ente/ente": 30721,
+    "excalidraw/excalidraw": 136699,
+    "FreeTubeApp/FreeTube": 22619,
+    "ggml-org/llama.cpp": 136931,
+    "ggml-org/whisper.cpp": 55757,
+    "GNOME/gimp": 6637,
+    "godotengine/godot": 121289,
+    "HandBrake/HandBrake": 25199,
+    "HeliBorg/HeliBoard": 6724,
+    "immich-app/immich": 120633,
+    "ImranR98/Obtainium": 22161,
+    "inkscape/inkscape": 4171,
+    "janhq/jan": 46323,
+    "jellyfin/jellyfin": 59972,
+    "jesseduffield/lazygit": 84226,
+    "jgraph/drawio-desktop": 64230,
     "jitsi/jitsi-meet-electron": 1640,
-    "KDE/krita": 10849,
-    "keepassxreboot/keepassxc": 30296,
-    "laurent22/joplin": 57433,
-    "LibreOffice/core": 4724,
-    "localsend/localsend": 101653,
-    "logseq/logseq": 45764,
-    "luanti-org/luanti": 13916,
+    "KDE/krita": 10855,
+    "keepassxreboot/keepassxc": 30312,
+    "laurent22/joplin": 57442,
+    "LibreOffice/core": 4730,
+    "localsend/localsend": 101792,
+    "logseq/logseq": 45774,
+    "luanti-org/luanti": 13919,
     "mattermost/desktop": 2292,
-    "mltframework/shotcut": 15843,
-    "mpv-player/mpv": 38378,
-    "mullvad/mullvadvpn-app": 7831,
-    "neovim/neovim": 104061,
-    "nomic-ai/gpt4all": 77336,
-    "notepad-plus-plus/notepad-plus-plus": 30017,
-    "obsproject/obs-studio": 80322,
-    "ollama/ollama": 188656,
+    "mltframework/shotcut": 15850,
+    "mpv-player/mpv": 38395,
+    "mullvad/mullvadvpn-app": 7836,
+    "neovim/neovim": 104117,
+    "nomic-ai/gpt4all": 77337,
+    "notepad-plus-plus/notepad-plus-plus": 30029,
+    "obsproject/obs-studio": 80381,
+    "ollama/ollama": 188756,
     "OpenTTD/OpenTTD": 8545,
-    "organicmaps/organicmaps": 16219,
-    "penpot/penpot": 62976,
-    "PintaProject/Pinta": 4154,
-    "signalapp/Signal-Desktop": 16751,
-    "storytold/designcraft": 5450,
-    "storytold/effectcraft": 9419,
-    "storytold/filmcraft": 19307,
-    "storytold/lightcraft": 16600,
-    "storytold/pdfcraft": 22214,
-    "storytold/photocraft": 82341,
-    "storytold/vectorcraft": 12228,
-    "super-productivity/super-productivity": 24236,
-    "supertuxkart/stk-code": 5503,
-    "syncthing/syncthing": 91080,
-    "tauri-apps/tauri": 113339,
-    "TeamNewPipe/NewPipe": 41046,
-    "thunderbird/thunderbird-android": 14325,
-    "ungoogled-software/ungoogled-chromium": 28401,
-    "videolan/vlc": 20661,
-    "VSCodium/vscodium": 34349,
+    "organicmaps/organicmaps": 16224,
+    "penpot/penpot": 63041,
+    "PintaProject/Pinta": 4157,
+    "signalapp/Signal-Desktop": 16753,
+    "storytold/designcraft": 5463,
+    "storytold/effectcraft": 9444,
+    "storytold/filmcraft": 19346,
+    "storytold/lightcraft": 16621,
+    "storytold/pdfcraft": 22302,
+    "storytold/photocraft": 82492,
+    "storytold/vectorcraft": 12243,
+    "super-productivity/super-productivity": 24258,
+    "supertuxkart/stk-code": 5504,
+    "syncthing/syncthing": 91132,
+    "tauri-apps/tauri": 113394,
+    "TeamNewPipe/NewPipe": 41061,
+    "thunderbird/thunderbird-android": 14326,
+    "ungoogled-software/ungoogled-chromium": 28410,
+    "videolan/vlc": 20674,
+    "VSCodium/vscodium": 34363,
     "wesnoth/wesnoth": 7014,
-    "zed-industries/zed": 96079
+    "zed-industries/zed": 96147
   },
   "downloads": {
     "00-Evan/shattered-pixel-dungeon": {
@@ -1942,56 +1942,56 @@
     },
     "luanti-org/luanti": {
       "mac": {
-        "tag": "5.18.0",
-        "date": "2026-10-29T20:09:02Z",
-        "page": "https://github.com/luanti-org/luanti/releases/tag/5.18.0",
+        "tag": "5.18.1",
+        "date": "2026-12-01T16:22:13Z",
+        "page": "https://github.com/luanti-org/luanti/releases/tag/5.18.1",
         "files": [
           {
             "arch": "x64",
             "kind": "zip",
-            "name": "luanti_5.18.0_macos12.3_x86_64.zip",
-            "size": 14346225,
-            "url": "https://github.com/luanti-org/luanti/releases/download/5.18.0/luanti_5.18.0_macos12.3_x86_64.zip",
-            "sha256": "e5aad530f69de1dfdb92c4bd236af297037425be26db6ebb4f76a89fcd3fa20f"
+            "name": "luanti_5.18.1_macos12.3_x86_64.zip",
+            "size": 14353828,
+            "url": "https://github.com/luanti-org/luanti/releases/download/5.18.1/luanti_5.18.1_macos12.3_x86_64.zip",
+            "sha256": "f27d22eb62971e3678e7aa114b8bde799e064e4b8fd39d1634ccdc7032197292"
           },
           {
             "arch": "arm64",
             "kind": "zip",
-            "name": "luanti_5.18.0_macos12.3_arm64.zip",
-            "size": 13692857,
-            "url": "https://github.com/luanti-org/luanti/releases/download/5.18.0/luanti_5.18.0_macos12.3_arm64.zip",
-            "sha256": "789614c1f02d94ba0352b4ada54f38185aa0ea466f26d2266bc027e78c265c77"
+            "name": "luanti_5.18.1_macos12.3_arm64.zip",
+            "size": 13713436,
+            "url": "https://github.com/luanti-org/luanti/releases/download/5.18.1/luanti_5.18.1_macos12.3_arm64.zip",
+            "sha256": "97d520040c8ac7079b7e085a129be15691c088e0396d00add248603a1891d673"
           }
         ]
       },
       "win": {
-        "tag": "5.18.0",
-        "date": "2026-10-29T20:09:02Z",
-        "page": "https://github.com/luanti-org/luanti/releases/tag/5.18.0",
+        "tag": "5.18.1",
+        "date": "2026-12-01T16:22:13Z",
+        "page": "https://github.com/luanti-org/luanti/releases/tag/5.18.1",
         "files": [
           {
             "arch": "x64",
             "kind": "exe",
-            "name": "luanti-5.18.0.exe",
-            "size": 12203502,
-            "url": "https://github.com/luanti-org/luanti/releases/download/5.18.0/luanti-5.18.0.exe",
-            "sha256": "09816a2e6cda75fb025464b1ea9610f0bab7e6c5c8074bba612cf621b65a780a"
+            "name": "luanti-5.18.1.exe",
+            "size": 12388514,
+            "url": "https://github.com/luanti-org/luanti/releases/download/5.18.1/luanti-5.18.1.exe",
+            "sha256": "001015f47d134457a700d8bd27735cacbea71ef87673dcc2ee992b00f28bcd57"
           },
           {
             "arch": "x86",
             "kind": "zip",
-            "name": "luanti-5.18.0-win32.zip",
-            "size": 17965445,
-            "url": "https://github.com/luanti-org/luanti/releases/download/5.18.0/luanti-5.18.0-win32.zip",
-            "sha256": "1cbe4a380561f221eb1c1b8765d179f3f9e01dcacc94c7dd13d86581227af375"
+            "name": "luanti-5.18.1-win32.zip",
+            "size": 18178581,
+            "url": "https://github.com/luanti-org/luanti/releases/download/5.18.1/luanti-5.18.1-win32.zip",
+            "sha256": "a478ea518cec4d6fb292fbaeb892896da32c6bff13e69c57ff662eb72ac78c90"
           },
           {
             "arch": "x64",
             "kind": "zip",
-            "name": "luanti-5.18.0-win64.zip",
-            "size": 17634089,
-            "url": "https://github.com/luanti-org/luanti/releases/download/5.18.0/luanti-5.18.0-win64.zip",
-            "sha256": "bebce52b58555d8208bf16767d0717788479fef23c35ec8d7bf287774d641835"
+            "name": "luanti-5.18.1-win64.zip",
+            "size": 17822232,
+            "url": "https://github.com/luanti-org/luanti/releases/download/5.18.1/luanti-5.18.1-win64.zip",
+            "sha256": "f83e985f3cad0ea69bc121086a15f2fdb726f282ff5e429fe998df91fa33d2fc"
           }
         ]
       },
@@ -2473,103 +2473,103 @@
     },
     "neovim/neovim": {
       "mac": {
-        "tag": "v0.12.6",
-        "date": "2026-10-09T15:43:25Z",
-        "page": "https://github.com/neovim/neovim/releases/tag/v0.12.6",
+        "tag": "v0.12.7",
+        "date": "2026-12-01T13:29:30Z",
+        "page": "https://github.com/neovim/neovim/releases/tag/v0.12.7",
         "files": [
           {
             "arch": "x64",
             "kind": "tar",
             "name": "nvim-macos-x86_64.tar.gz",
-            "size": 9844257,
-            "url": "https://github.com/neovim/neovim/releases/download/v0.12.6/nvim-macos-x86_64.tar.gz",
-            "sha256": "481424f1dbc85f637d57e47d27d042aa9c883e5a4fe9ee64fc4ee9573b221998"
+            "size": 9845134,
+            "url": "https://github.com/neovim/neovim/releases/download/v0.12.7/nvim-macos-x86_64.tar.gz",
+            "sha256": "1a50e1483158dd5a12e7ebdbdef194848950e25589e948ddfa00ec02fd49c7b5"
           },
           {
             "arch": "arm64",
             "kind": "tar",
             "name": "nvim-macos-arm64.tar.gz",
-            "size": 9595887,
-            "url": "https://github.com/neovim/neovim/releases/download/v0.12.6/nvim-macos-arm64.tar.gz",
-            "sha256": "1dbd148222b051ba6c307c4d17a318ed083df018a4f6a5a0ce46955ffc9ab87b"
+            "size": 9596369,
+            "url": "https://github.com/neovim/neovim/releases/download/v0.12.7/nvim-macos-arm64.tar.gz",
+            "sha256": "465d836c7a5bf950f026c4f2debc4764f5699a26e56f431da098bcbbfeab2c70"
           }
         ]
       },
       "win": {
-        "tag": "v0.12.6",
-        "date": "2026-10-09T15:43:25Z",
-        "page": "https://github.com/neovim/neovim/releases/tag/v0.12.6",
+        "tag": "v0.12.7",
+        "date": "2026-12-01T13:29:30Z",
+        "page": "https://github.com/neovim/neovim/releases/tag/v0.12.7",
         "files": [
           {
             "arch": "arm64",
             "kind": "msi",
             "name": "nvim-win-arm64.msi",
-            "size": 13017148,
-            "url": "https://github.com/neovim/neovim/releases/download/v0.12.6/nvim-win-arm64.msi",
-            "sha256": "02cd0d617da680f76b503b5b636d36c75c38a3fbd05147ab0d2810f2dec13840"
+            "size": 13021244,
+            "url": "https://github.com/neovim/neovim/releases/download/v0.12.7/nvim-win-arm64.msi",
+            "sha256": "791903e890e8c7f7787ecdcf2f67461032d3fa249bfed0108636320223786811"
           },
           {
             "arch": "x64",
             "kind": "msi",
             "name": "nvim-win64.msi",
             "size": 12460092,
-            "url": "https://github.com/neovim/neovim/releases/download/v0.12.6/nvim-win64.msi",
-            "sha256": "72ec7df85655528952e086858ca6b3add8498f60977108ba8e7f3ede34a7cca5"
+            "url": "https://github.com/neovim/neovim/releases/download/v0.12.7/nvim-win64.msi",
+            "sha256": "b5fed1b8c478602eb83fab2c6cdfaf796a0d9d0d8dfee83abec5cc92961b1ad9"
           },
           {
             "arch": "arm64",
             "kind": "zip",
             "name": "nvim-win-arm64.zip",
-            "size": 13188877,
-            "url": "https://github.com/neovim/neovim/releases/download/v0.12.6/nvim-win-arm64.zip",
-            "sha256": "2e58d259ffcc6145e5112ea02330126c6b57da09087bb9265fb2fa9aa10b485c"
+            "size": 13191206,
+            "url": "https://github.com/neovim/neovim/releases/download/v0.12.7/nvim-win-arm64.zip",
+            "sha256": "c39f908464ef7b6d9ab2afa8e65b649c336d28b68e9fbe2ffd37a522220fd629"
           },
           {
             "arch": "x64",
             "kind": "zip",
             "name": "nvim-win64.zip",
-            "size": 12624741,
-            "url": "https://github.com/neovim/neovim/releases/download/v0.12.6/nvim-win64.zip",
-            "sha256": "4e12b7103b601ffc8f25954b4da100f339faa73dccb69a5b135e897fa3d893ed"
+            "size": 12625111,
+            "url": "https://github.com/neovim/neovim/releases/download/v0.12.7/nvim-win64.zip",
+            "sha256": "c487a2c4fbbe633b62e2c981dbd775c1fd01e11312043d15ca613532565e54ab"
           }
         ]
       },
       "linux": {
-        "tag": "v0.12.6",
-        "date": "2026-10-09T15:43:25Z",
-        "page": "https://github.com/neovim/neovim/releases/tag/v0.12.6",
+        "tag": "v0.12.7",
+        "date": "2026-12-01T13:29:30Z",
+        "page": "https://github.com/neovim/neovim/releases/tag/v0.12.7",
         "files": [
           {
             "arch": "x64",
             "kind": "appimage",
             "name": "nvim-linux-x86_64.appimage",
-            "size": 11454968,
-            "url": "https://github.com/neovim/neovim/releases/download/v0.12.6/nvim-linux-x86_64.appimage",
-            "sha256": "b644d034746aed32f4e918be9fc6147408ce4ecd360fedd7130da543c35f29fb"
+            "size": 11450872,
+            "url": "https://github.com/neovim/neovim/releases/download/v0.12.7/nvim-linux-x86_64.appimage",
+            "sha256": "597eb0fe95d4d82a7f6042c4acb587453cd9368535f913a18a8b1f0a81c7b7f1"
           },
           {
             "arch": "arm64",
             "kind": "appimage",
             "name": "nvim-linux-arm64.appimage",
-            "size": 11356680,
-            "url": "https://github.com/neovim/neovim/releases/download/v0.12.6/nvim-linux-arm64.appimage",
-            "sha256": "8efcec73cea1cebcd3a19da0bc782c0c6d95da7ae6006902a9d93b5ac9efe1c2"
+            "size": 11360776,
+            "url": "https://github.com/neovim/neovim/releases/download/v0.12.7/nvim-linux-arm64.appimage",
+            "sha256": "279b6902e6b83c36a725f63a7462f2809a16083a4e05a3270428023eac33bbc2"
           },
           {
             "arch": "x64",
             "kind": "tar",
             "name": "nvim-linux-x86_64.tar.gz",
-            "size": 11404582,
-            "url": "https://github.com/neovim/neovim/releases/download/v0.12.6/nvim-linux-x86_64.tar.gz",
-            "sha256": "474430d53e6264f6d6dd18db42d6dc9df3a1b56ca9e88a325bbf860e1a811d87"
+            "size": 11409691,
+            "url": "https://github.com/neovim/neovim/releases/download/v0.12.7/nvim-linux-x86_64.tar.gz",
+            "sha256": "bb488a65a18b75c4bf35f128ac91b962eab845ba0e89685f33609b70f6090a12"
           },
           {
             "arch": "arm64",
             "kind": "tar",
             "name": "nvim-linux-arm64.tar.gz",
-            "size": 11367117,
-            "url": "https://github.com/neovim/neovim/releases/download/v0.12.6/nvim-linux-arm64.tar.gz",
-            "sha256": "8f1f64a0bdb97247034038c3823c6cbad5bdf9ecd5751b85494b71c3ee04c815"
+            "size": 11366622,
+            "url": "https://github.com/neovim/neovim/releases/download/v0.12.7/nvim-linux-arm64.tar.gz",
+            "sha256": "30a7b798b35426f6d3197c6b780f6f3860125c14f8cc12d10df1d43e60aee4eb"
           }
         ]
       }
@@ -3327,111 +3327,111 @@
     },
     "storytold/pdfcraft": {
       "mac": {
-        "tag": "v0.23.0",
-        "date": "2026-11-30T09:17:23Z",
-        "page": "https://github.com/storytold/pdfcraft/releases/tag/v0.23.0",
+        "tag": "v0.23.1",
+        "date": "2026-12-01T05:10:08Z",
+        "page": "https://github.com/storytold/pdfcraft/releases/tag/v0.23.1",
         "files": [
           {
             "arch": "universal",
             "kind": "dmg",
-            "name": "pdfcraft-0.23.0-macos-universal.dmg",
-            "size": 207617537,
-            "url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.0/pdfcraft-0.23.0-macos-universal.dmg",
-            "sha256": "e84c017796a4cfd48b4a6392ce20fe18742b8ccb9789c73cabf56d50d4fcab9e"
+            "name": "pdfcraft-0.23.1-macos-universal.dmg",
+            "size": 207498982,
+            "url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.1/pdfcraft-0.23.1-macos-universal.dmg",
+            "sha256": "291fea632b2f1acecc9e8830ad6807a47a014f626c78aed5f06d99cbfad60fe1"
           }
         ]
       },
       "win": {
-        "tag": "v0.23.0",
-        "date": "2026-11-30T09:17:23Z",
-        "page": "https://github.com/storytold/pdfcraft/releases/tag/v0.23.0",
+        "tag": "v0.23.1",
+        "date": "2026-12-01T05:10:08Z",
+        "page": "https://github.com/storytold/pdfcraft/releases/tag/v0.23.1",
         "files": [
           {
             "arch": "x64",
             "kind": "msi",
-            "name": "pdfcraft-0.23.0-windows-x64.msi",
-            "size": 129712128,
-            "url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.0/pdfcraft-0.23.0-windows-x64.msi",
-            "sha256": "bef7b8777406600a19bc6ff3eff06d933c354b00693c1580d18e0f79bce18674"
+            "name": "pdfcraft-0.23.1-windows-x64.msi",
+            "size": 129679360,
+            "url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.1/pdfcraft-0.23.1-windows-x64.msi",
+            "sha256": "fbc2216ed64053ccf48f088c58d1bd3b2408b218314064630eabafe8df33a5af"
           },
           {
             "arch": "arm64",
             "kind": "msi",
-            "name": "pdfcraft-0.23.0-windows-arm64.msi",
-            "size": 121503744,
-            "url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.0/pdfcraft-0.23.0-windows-arm64.msi",
-            "sha256": "76122cec65bbe709b0fd44c1de06c2831dd5c259e645dd29ee26361b142eeb41"
+            "name": "pdfcraft-0.23.1-windows-arm64.msi",
+            "size": 121520128,
+            "url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.1/pdfcraft-0.23.1-windows-arm64.msi",
+            "sha256": "3f2e146456143bbc453d05025f10cdc3794e46202222c82c0bf2f79aee0feca9"
           },
           {
             "arch": "x64",
             "kind": "zip",
-            "name": "pdfcraft-0.23.0-windows-x64-portable.zip",
-            "size": 165704353,
-            "url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.0/pdfcraft-0.23.0-windows-x64-portable.zip",
-            "sha256": "64941e89e951c7570a8363eafeaafab583080852c948b4f3dc3c824076da1768"
+            "name": "pdfcraft-0.23.1-windows-x64-portable.zip",
+            "size": 165646561,
+            "url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.1/pdfcraft-0.23.1-windows-x64-portable.zip",
+            "sha256": "a812c4e8726d915a1cbc333533d294036281160137b6bdb63fefbbee9ce5c080"
           },
           {
             "arch": "arm64",
             "kind": "zip",
-            "name": "pdfcraft-0.23.0-windows-arm64-portable.zip",
-            "size": 157482734,
-            "url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.0/pdfcraft-0.23.0-windows-arm64-portable.zip",
-            "sha256": "0641de6071030369fbfb4e594aa9e17be0697892a3548d07acd6798569982d32"
+            "name": "pdfcraft-0.23.1-windows-arm64-portable.zip",
+            "size": 157398396,
+            "url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.1/pdfcraft-0.23.1-windows-arm64-portable.zip",
+            "sha256": "fa1c652d0eaeac9877af37c9d49776e4ffd140bce341b2f985475fd38e6380c7"
           }
         ]
       },
       "linux": {
-        "tag": "v0.23.0",
-        "date": "2026-11-30T09:17:23Z",
-        "page": "https://github.com/storytold/pdfcraft/releases/tag/v0.23.0",
+        "tag": "v0.23.1",
+        "date": "2026-12-01T05:10:08Z",
+        "page": "https://github.com/storytold/pdfcraft/releases/tag/v0.23.1",
         "files": [
           {
             "arch": "x64",
             "kind": "appimage",
-            "name": "pdfcraft-0.23.0-linux-x86_64.AppImage",
-            "size": 151128568,
-            "url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.0/pdfcraft-0.23.0-linux-x86_64.AppImage",
-            "sha256": "c5d3474aa214213c480deab0f611670789317b22dc308c1778037455fa68dfaa"
+            "name": "pdfcraft-0.23.1-linux-x86_64.AppImage",
+            "size": 151243256,
+            "url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.1/pdfcraft-0.23.1-linux-x86_64.AppImage",
+            "sha256": "381dbb3e499b137d08707fa57aa62c95ef8ef53ca286a4a408cb07a0c09de233"
           },
           {
             "arch": "arm64",
             "kind": "appimage",
-            "name": "pdfcraft-0.23.0-linux-aarch64.AppImage",
-            "size": 144861704,
-            "url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.0/pdfcraft-0.23.0-linux-aarch64.AppImage",
-            "sha256": "f6d431330c56c5e9f796810a0ee78fee4fc30b13256aeb41eea6fd57ecd13816"
+            "name": "pdfcraft-0.23.1-linux-aarch64.AppImage",
+            "size": 144820744,
+            "url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.1/pdfcraft-0.23.1-linux-aarch64.AppImage",
+            "sha256": "a3c579907ce0fae247d1073c2256e8874b1115d131ff5bb15c9c8f48e9866777"
           },
           {
             "arch": "x64",
             "kind": "deb",
-            "name": "pdfcraft-0.23.0-linux-x86_64.deb",
-            "size": 164340416,
-            "url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.0/pdfcraft-0.23.0-linux-x86_64.deb",
-            "sha256": "545db00c6481ccb26c17d7cf68e19f37a5d74c98a5234858fbce83c78316d420"
+            "name": "pdfcraft-0.23.1-linux-x86_64.deb",
+            "size": 164338384,
+            "url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.1/pdfcraft-0.23.1-linux-x86_64.deb",
+            "sha256": "3244bccf699ed7aef32fb80af7e4b5d6731fe54e5822a5d5bef8d416367a7223"
           },
           {
             "arch": "arm64",
             "kind": "deb",
-            "name": "pdfcraft-0.23.0-linux-aarch64.deb",
-            "size": 159648446,
-            "url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.0/pdfcraft-0.23.0-linux-aarch64.deb",
-            "sha256": "2b280d307abdc3fb6992c3097fda06a967890d077ed54bb90da91672b80387df"
+            "name": "pdfcraft-0.23.1-linux-aarch64.deb",
+            "size": 159685548,
+            "url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.1/pdfcraft-0.23.1-linux-aarch64.deb",
+            "sha256": "860ac4b9ab4130a949972b0ce185d8105947e5e5f310bf9c3892abeadf56e0df"
           },
           {
             "arch": "x64",
             "kind": "rpm",
-            "name": "pdfcraft-0.23.0-linux-x86_64.rpm",
-            "size": 163447436,
-            "url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.0/pdfcraft-0.23.0-linux-x86_64.rpm",
-            "sha256": "b45989ea50bc7a4c8962c420f23e5f03ca4332d45c428e01b988a2eb2a9ee924"
+            "name": "pdfcraft-0.23.1-linux-x86_64.rpm",
+            "size": 163456483,
+            "url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.1/pdfcraft-0.23.1-linux-x86_64.rpm",
+            "sha256": "75455391991a761dfc984b99005cb1e66f6280bf3aea7299e2081d0232d126e8"
           },
           {
             "arch": "arm64",
             "kind": "rpm",
-            "name": "pdfcraft-0.23.0-linux-aarch64.rpm",
-            "size": 158417754,
-            "url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.0/pdfcraft-0.23.0-linux-aarch64.rpm",
-            "sha256": "816e613f3a13b48aaac6ac731520875ba2d370e017995db38dd82b16951b1176"
+            "name": "pdfcraft-0.23.1-linux-aarch64.rpm",
+            "size": 158446572,
+            "url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.1/pdfcraft-0.23.1-linux-aarch64.rpm",
+            "sha256": "d8af7ecce7b597aa0a9b75842af974af8ea07e712fb625796699d5ab3cb9fe6c"
           }
         ]
       }
@@ -4032,17 +4032,17 @@
     },
     "thunderbird/thunderbird-android": {
       "android": {
-        "tag": "THUNDERBIRD_25_0",
-        "date": "2026-11-10T21:23:17Z",
-        "page": "https://github.com/thunderbird/thunderbird-android/releases/tag/THUNDERBIRD_25_0",
+        "tag": "THUNDERBIRD_26_0",
+        "date": "2026-12-01T02:48:51Z",
+        "page": "https://github.com/thunderbird/thunderbird-android/releases/tag/THUNDERBIRD_26_0",
         "files": [
           {
             "arch": "any",
             "kind": "apk",
-            "name": "thunderbird-25.0.apk",
-            "size": 11807657,
-            "url": "https://github.com/thunderbird/thunderbird-android/releases/download/THUNDERBIRD_25_0/thunderbird-25.0.apk",
-            "sha256": "c9f474e81439641deca161eddfefa5704a97ab0602b14efbd7324eb3835632bd"
+            "name": "thunderbird-26.0.apk",
+            "size": 11754664,
+            "url": "https://github.com/thunderbird/thunderbird-android/releases/download/THUNDERBIRD_26_0/thunderbird-26.0.apk",
+            "sha256": "149a0c796d9c7eacb0d12d6536c1661be4f81d191fac51767aabb7f503b6ac44"
           }
         ]
       }
@@ -4262,7 +4262,7 @@
       "cat": "dev",
       "repo": "dbeaver/dbeaver",
       "lic": "Apache-2.0",
-      "stars": 52581,
+      "stars": 52591,
       "glyph": "code",
       "c": [
         "#4AA8FF",
