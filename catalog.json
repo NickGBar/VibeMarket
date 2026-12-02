@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-01T21:20:52.796Z",
+  "updated": "2026-12-02T17:30:05.911Z",
   "home": "NickGBar/VibeMarket",
   "rules": {
     "votesNeeded": 3,
@@ -13,72 +13,72 @@
     "reportsToHide": 3
   },
   "stars": {
-    "00-Evan/shattered-pixel-dungeon": 6910,
-    "ankitects/anki": 33162,
-    "Anuken/Mindustry": 30029,
-    "AppFlowy-IO/AppFlowy": 79845,
-    "audacity/audacity": 19228,
-    "AUTOMATIC1111/stable-diffusion-webui": 165417,
-    "bitwarden/clients": 14360,
-    "blender/blender": 22884,
-    "Comfy-Org/ComfyUI": 149506,
-    "dbeaver/dbeaver": 52591,
-    "ente/ente": 30721,
-    "excalidraw/excalidraw": 136699,
-    "FreeTubeApp/FreeTube": 22619,
-    "ggml-org/llama.cpp": 136931,
-    "ggml-org/whisper.cpp": 55757,
-    "GNOME/gimp": 6637,
-    "godotengine/godot": 121289,
-    "HandBrake/HandBrake": 25199,
-    "HeliBorg/HeliBoard": 6724,
-    "immich-app/immich": 120633,
-    "ImranR98/Obtainium": 22161,
-    "inkscape/inkscape": 4171,
-    "janhq/jan": 46323,
-    "jellyfin/jellyfin": 59972,
-    "jesseduffield/lazygit": 84226,
-    "jgraph/drawio-desktop": 64230,
+    "00-Evan/shattered-pixel-dungeon": 6914,
+    "ankitects/anki": 33181,
+    "Anuken/Mindustry": 30036,
+    "AppFlowy-IO/AppFlowy": 79881,
+    "audacity/audacity": 19236,
+    "AUTOMATIC1111/stable-diffusion-webui": 165420,
+    "bitwarden/clients": 14365,
+    "blender/blender": 22938,
+    "Comfy-Org/ComfyUI": 149638,
+    "dbeaver/dbeaver": 52606,
+    "ente/ente": 30743,
+    "excalidraw/excalidraw": 136766,
+    "FreeTubeApp/FreeTube": 22622,
+    "ggml-org/llama.cpp": 137026,
+    "ggml-org/whisper.cpp": 55792,
+    "GNOME/gimp": 6638,
+    "godotengine/godot": 121334,
+    "HandBrake/HandBrake": 25216,
+    "HeliBorg/HeliBoard": 6733,
+    "immich-app/immich": 120713,
+    "ImranR98/Obtainium": 22189,
+    "inkscape/inkscape": 4174,
+    "janhq/jan": 46348,
+    "jellyfin/jellyfin": 59992,
+    "jesseduffield/lazygit": 84242,
+    "jgraph/drawio-desktop": 64248,
     "jitsi/jitsi-meet-electron": 1640,
-    "KDE/krita": 10855,
-    "keepassxreboot/keepassxc": 30312,
-    "laurent22/joplin": 57442,
-    "LibreOffice/core": 4730,
-    "localsend/localsend": 101792,
-    "logseq/logseq": 45774,
-    "luanti-org/luanti": 13919,
+    "KDE/krita": 10862,
+    "keepassxreboot/keepassxc": 30330,
+    "laurent22/joplin": 57453,
+    "LibreOffice/core": 4731,
+    "localsend/localsend": 101927,
+    "logseq/logseq": 45779,
+    "luanti-org/luanti": 13926,
     "mattermost/desktop": 2292,
-    "mltframework/shotcut": 15850,
-    "mpv-player/mpv": 38395,
+    "mltframework/shotcut": 15853,
+    "mpv-player/mpv": 38408,
     "mullvad/mullvadvpn-app": 7836,
-    "neovim/neovim": 104117,
-    "nomic-ai/gpt4all": 77337,
-    "notepad-plus-plus/notepad-plus-plus": 30029,
-    "obsproject/obs-studio": 80381,
-    "ollama/ollama": 188756,
-    "OpenTTD/OpenTTD": 8545,
-    "organicmaps/organicmaps": 16224,
-    "penpot/penpot": 63041,
-    "PintaProject/Pinta": 4157,
-    "signalapp/Signal-Desktop": 16753,
-    "storytold/designcraft": 5463,
-    "storytold/effectcraft": 9444,
-    "storytold/filmcraft": 19346,
-    "storytold/lightcraft": 16621,
-    "storytold/pdfcraft": 22302,
-    "storytold/photocraft": 82492,
-    "storytold/vectorcraft": 12243,
-    "super-productivity/super-productivity": 24258,
-    "supertuxkart/stk-code": 5504,
-    "syncthing/syncthing": 91132,
-    "tauri-apps/tauri": 113394,
-    "TeamNewPipe/NewPipe": 41061,
-    "thunderbird/thunderbird-android": 14326,
-    "ungoogled-software/ungoogled-chromium": 28410,
-    "videolan/vlc": 20674,
-    "VSCodium/vscodium": 34363,
-    "wesnoth/wesnoth": 7014,
-    "zed-industries/zed": 96147
+    "neovim/neovim": 104162,
+    "nomic-ai/gpt4all": 77336,
+    "notepad-plus-plus/notepad-plus-plus": 30039,
+    "obsproject/obs-studio": 80438,
+    "ollama/ollama": 188866,
+    "OpenTTD/OpenTTD": 8549,
+    "organicmaps/organicmaps": 16233,
+    "penpot/penpot": 63075,
+    "PintaProject/Pinta": 4161,
+    "signalapp/Signal-Desktop": 16760,
+    "storytold/designcraft": 5476,
+    "storytold/effectcraft": 9473,
+    "storytold/filmcraft": 19379,
+    "storytold/lightcraft": 16649,
+    "storytold/pdfcraft": 22376,
+    "storytold/photocraft": 82656,
+    "storytold/vectorcraft": 12266,
+    "super-productivity/super-productivity": 24288,
+    "supertuxkart/stk-code": 5505,
+    "syncthing/syncthing": 91181,
+    "tauri-apps/tauri": 113459,
+    "TeamNewPipe/NewPipe": 41075,
+    "thunderbird/thunderbird-android": 14333,
+    "ungoogled-software/ungoogled-chromium": 28416,
+    "videolan/vlc": 20675,
+    "VSCodium/vscodium": 34370,
+    "wesnoth/wesnoth": 7017,
+    "zed-industries/zed": 96218
   },
   "downloads": {
     "00-Evan/shattered-pixel-dungeon": {
@@ -145,71 +145,71 @@
     },
     "ankitects/anki": {
       "mac": {
-        "tag": "26.09.4",
-        "date": "2026-11-04T14:20:13Z",
-        "page": "https://github.com/ankitects/anki/releases/tag/26.09.4",
+        "tag": "26.09.5",
+        "date": "2026-12-02T12:51:45Z",
+        "page": "https://github.com/ankitects/anki/releases/tag/26.09.5",
         "files": [
           {
             "arch": "x64",
             "kind": "dmg",
-            "name": "anki-26.09.4-mac-intel.dmg",
-            "size": 247636698,
-            "url": "https://github.com/ankitects/anki/releases/download/26.09.4/anki-26.09.4-mac-intel.dmg",
-            "sha256": "a31d673c39851f0f6eb3fa53f2570cd06182b402d414e0d5716fab8b96296159"
+            "name": "anki-26.09.5-mac-intel.dmg",
+            "size": 247637406,
+            "url": "https://github.com/ankitects/anki/releases/download/26.09.5/anki-26.09.5-mac-intel.dmg",
+            "sha256": "70c0cfba7c292ac9bc038c251c58c04def3edea0e0d4fe33239aa17d93c54988"
           },
           {
             "arch": "arm64",
             "kind": "dmg",
-            "name": "anki-26.09.4-mac-apple.dmg",
-            "size": 228182839,
-            "url": "https://github.com/ankitects/anki/releases/download/26.09.4/anki-26.09.4-mac-apple.dmg",
-            "sha256": "527b968b88d54cb0308d1de7a1ee193109863546e1cb62dcd016bd93bd816684"
+            "name": "anki-26.09.5-mac-apple.dmg",
+            "size": 227937185,
+            "url": "https://github.com/ankitects/anki/releases/download/26.09.5/anki-26.09.5-mac-apple.dmg",
+            "sha256": "c3212260f790670c3e44ce13e596c79ef26c886797ed8f21d983985d8e1dbe48"
           }
         ]
       },
       "win": {
-        "tag": "26.09.4",
-        "date": "2026-11-04T14:20:13Z",
-        "page": "https://github.com/ankitects/anki/releases/tag/26.09.4",
+        "tag": "26.09.5",
+        "date": "2026-12-02T12:51:45Z",
+        "page": "https://github.com/ankitects/anki/releases/tag/26.09.5",
         "files": [
           {
             "arch": "x64",
             "kind": "msi",
-            "name": "anki-26.09.4-win-x64.msi",
-            "size": 201621504,
-            "url": "https://github.com/ankitects/anki/releases/download/26.09.4/anki-26.09.4-win-x64.msi",
-            "sha256": "c35e7b90acf2929a71d70ac755a3dd0685f9fbe1a89d2f9edabb6fe7c0d91cba"
+            "name": "anki-26.09.5-win-x64.msi",
+            "size": 201641984,
+            "url": "https://github.com/ankitects/anki/releases/download/26.09.5/anki-26.09.5-win-x64.msi",
+            "sha256": "488019b65c9e5c49cf7ae93364ef0add9d6caba45510fff723de68cbdccf8a3a"
           },
           {
             "arch": "arm64",
             "kind": "msi",
-            "name": "anki-26.09.4-win-arm64.msi",
-            "size": 168210432,
-            "url": "https://github.com/ankitects/anki/releases/download/26.09.4/anki-26.09.4-win-arm64.msi",
-            "sha256": "41afeb2eb8b07e7a28ca96f1ec97fdae1a012df413bfaeb1f9df48a36ceefb12"
+            "name": "anki-26.09.5-win-arm64.msi",
+            "size": 168230912,
+            "url": "https://github.com/ankitects/anki/releases/download/26.09.5/anki-26.09.5-win-arm64.msi",
+            "sha256": "dd2c508abb6383be06030df1379e8234d8ea3371d2b5c2311cca2f675c14d19c"
           }
         ]
       },
       "linux": {
-        "tag": "26.09.4",
-        "date": "2026-11-04T14:20:13Z",
-        "page": "https://github.com/ankitects/anki/releases/tag/26.09.4",
+        "tag": "26.09.5",
+        "date": "2026-12-02T12:51:45Z",
+        "page": "https://github.com/ankitects/anki/releases/tag/26.09.5",
         "files": [
           {
             "arch": "x64",
             "kind": "tar",
-            "name": "anki-26.09.4-linux-x86_64.tar.zst",
-            "size": 194727701,
-            "url": "https://github.com/ankitects/anki/releases/download/26.09.4/anki-26.09.4-linux-x86_64.tar.zst",
-            "sha256": "1f4a6bdffcfbfc75dc5ef632aa0e44b87bdf7615679d40be8bb8db44efc06e9a"
+            "name": "anki-26.09.5-linux-x86_64.tar.zst",
+            "size": 193181205,
+            "url": "https://github.com/ankitects/anki/releases/download/26.09.5/anki-26.09.5-linux-x86_64.tar.zst",
+            "sha256": "fc8a5bfd2bb6cc577f14506378cfa65d1d48ede24fcb8b0d4440cead5f19526d"
           },
           {
             "arch": "arm64",
             "kind": "tar",
-            "name": "anki-26.09.4-linux-aarch64.tar.zst",
-            "size": 185559361,
-            "url": "https://github.com/ankitects/anki/releases/download/26.09.4/anki-26.09.4-linux-aarch64.tar.zst",
-            "sha256": "956c88d8c224de757d90fbe0880a92b82d09677d40025bc25f190c1e8c67e75b"
+            "name": "anki-26.09.5-linux-aarch64.tar.zst",
+            "size": 183480737,
+            "url": "https://github.com/ankitects/anki/releases/download/26.09.5/anki-26.09.5-linux-aarch64.tar.zst",
+            "sha256": "fa232a817ae06247cd6cfcbd244284e52d4cdb4767be032bff0e34ea3000aee0"
           }
         ]
       }
@@ -1231,87 +1231,87 @@
     },
     "jesseduffield/lazygit": {
       "mac": {
-        "tag": "v0.66.3",
-        "date": "2026-11-07T23:26:48Z",
-        "page": "https://github.com/jesseduffield/lazygit/releases/tag/v0.66.3",
+        "tag": "v0.67.0",
+        "date": "2026-12-02T12:43:59Z",
+        "page": "https://github.com/jesseduffield/lazygit/releases/tag/v0.67.0",
         "files": [
           {
             "arch": "x64",
             "kind": "tar",
-            "name": "lazygit_0.66.3_darwin_x86_64.tar.gz",
-            "size": 7454863,
-            "url": "https://github.com/jesseduffield/lazygit/releases/download/v0.66.3/lazygit_0.66.3_darwin_x86_64.tar.gz",
-            "sha256": "f6c116c09b960842351e3e142cc8be1784de611f19d09920421bd7639cccd30b"
+            "name": "lazygit_0.67.0_darwin_x86_64.tar.gz",
+            "size": 7665888,
+            "url": "https://github.com/jesseduffield/lazygit/releases/download/v0.67.0/lazygit_0.67.0_darwin_x86_64.tar.gz",
+            "sha256": "3038d8745ae35bba758351995967db76e7c5e8b88da80d0f86fb4f55211754eb"
           },
           {
             "arch": "arm64",
             "kind": "tar",
-            "name": "lazygit_0.66.3_darwin_arm64.tar.gz",
-            "size": 6934054,
-            "url": "https://github.com/jesseduffield/lazygit/releases/download/v0.66.3/lazygit_0.66.3_darwin_arm64.tar.gz",
-            "sha256": "6873e6b7a538b521c4d7ff3f76ec49e6dcafa41e6053a6aae33c12f62663e163"
+            "name": "lazygit_0.67.0_darwin_arm64.tar.gz",
+            "size": 7117936,
+            "url": "https://github.com/jesseduffield/lazygit/releases/download/v0.67.0/lazygit_0.67.0_darwin_arm64.tar.gz",
+            "sha256": "aa022063125f758ba32acde9f983d86cf61ed29251bc591e15c663ff9db97f08"
           }
         ]
       },
       "win": {
-        "tag": "v0.66.3",
-        "date": "2026-11-07T23:26:48Z",
-        "page": "https://github.com/jesseduffield/lazygit/releases/tag/v0.66.3",
+        "tag": "v0.67.0",
+        "date": "2026-12-02T12:43:59Z",
+        "page": "https://github.com/jesseduffield/lazygit/releases/tag/v0.67.0",
         "files": [
           {
             "arch": "x64",
             "kind": "zip",
-            "name": "lazygit_0.66.3_windows_x86_64.zip",
-            "size": 7576049,
-            "url": "https://github.com/jesseduffield/lazygit/releases/download/v0.66.3/lazygit_0.66.3_windows_x86_64.zip",
-            "sha256": "a76fe17339fd387c20addc09060f07c240e4b20a9f55fee4ad7c86a251c0741e"
+            "name": "lazygit_0.67.0_windows_x86_64.zip",
+            "size": 7787606,
+            "url": "https://github.com/jesseduffield/lazygit/releases/download/v0.67.0/lazygit_0.67.0_windows_x86_64.zip",
+            "sha256": "beda3b6aa59d78224264d2b98748c231bb34b66525e5553b66af7c854a64a24e"
           },
           {
             "arch": "x86",
             "kind": "zip",
-            "name": "lazygit_0.66.3_windows_32-bit.zip",
-            "size": 7274520,
-            "url": "https://github.com/jesseduffield/lazygit/releases/download/v0.66.3/lazygit_0.66.3_windows_32-bit.zip",
-            "sha256": "e6f8bd3a97c3d981ca9768da5729702e975397571482706d37a67263c9df182e"
+            "name": "lazygit_0.67.0_windows_32-bit.zip",
+            "size": 7481959,
+            "url": "https://github.com/jesseduffield/lazygit/releases/download/v0.67.0/lazygit_0.67.0_windows_32-bit.zip",
+            "sha256": "18af391b11ff1c3a6696f8e74cd212042f8e495d04ef777703ca5e9730518e61"
           },
           {
             "arch": "arm64",
             "kind": "zip",
-            "name": "lazygit_0.66.3_windows_arm64.zip",
-            "size": 6762773,
-            "url": "https://github.com/jesseduffield/lazygit/releases/download/v0.66.3/lazygit_0.66.3_windows_arm64.zip",
-            "sha256": "c8b3b7141387f9c317b098147cf674166154a98dcad3fcd322b07c882ba1eed4"
+            "name": "lazygit_0.67.0_windows_arm64.zip",
+            "size": 6942464,
+            "url": "https://github.com/jesseduffield/lazygit/releases/download/v0.67.0/lazygit_0.67.0_windows_arm64.zip",
+            "sha256": "c0508ad1c2dfc4cb20e87d2ece1c326d3ccdc66e18a985ebfea7655da06f025d"
           }
         ]
       },
       "linux": {
-        "tag": "v0.66.3",
-        "date": "2026-11-07T23:26:48Z",
-        "page": "https://github.com/jesseduffield/lazygit/releases/tag/v0.66.3",
+        "tag": "v0.67.0",
+        "date": "2026-12-02T12:43:59Z",
+        "page": "https://github.com/jesseduffield/lazygit/releases/tag/v0.67.0",
         "files": [
           {
             "arch": "x64",
             "kind": "tar",
-            "name": "lazygit_0.66.3_linux_x86_64.tar.gz",
-            "size": 7337304,
-            "url": "https://github.com/jesseduffield/lazygit/releases/download/v0.66.3/lazygit_0.66.3_linux_x86_64.tar.gz",
-            "sha256": "0a23f429a95f0d09db298b3c291536d818de066aa5a85c255806f0490ff6656b"
+            "name": "lazygit_0.67.0_linux_x86_64.tar.gz",
+            "size": 7545602,
+            "url": "https://github.com/jesseduffield/lazygit/releases/download/v0.67.0/lazygit_0.67.0_linux_x86_64.tar.gz",
+            "sha256": "0347b058ceccd067f412e6db1a40217a4161fca53663183ffe34d0ac429a3f87"
           },
           {
             "arch": "x86",
             "kind": "tar",
-            "name": "lazygit_0.66.3_linux_32-bit.tar.gz",
-            "size": 6977778,
-            "url": "https://github.com/jesseduffield/lazygit/releases/download/v0.66.3/lazygit_0.66.3_linux_32-bit.tar.gz",
-            "sha256": "d5f90b0d065c534db2107dfac42915a06a68f66c7629e37a5af976fa21bed07e"
+            "name": "lazygit_0.67.0_linux_32-bit.tar.gz",
+            "size": 7181325,
+            "url": "https://github.com/jesseduffield/lazygit/releases/download/v0.67.0/lazygit_0.67.0_linux_32-bit.tar.gz",
+            "sha256": "798dffe65724819a3b2afa3828939d0cf01e18ab9e05d48439d3832651f6a057"
           },
           {
             "arch": "arm64",
             "kind": "tar",
-            "name": "lazygit_0.66.3_linux_arm64.tar.gz",
-            "size": 6656897,
-            "url": "https://github.com/jesseduffield/lazygit/releases/download/v0.66.3/lazygit_0.66.3_linux_arm64.tar.gz",
-            "sha256": "ac0b48237f3d0283813e7154ec063237e519532feb0470c0881a1793ee78fd42"
+            "name": "lazygit_0.67.0_linux_arm64.tar.gz",
+            "size": 6841043,
+            "url": "https://github.com/jesseduffield/lazygit/releases/download/v0.67.0/lazygit_0.67.0_linux_arm64.tar.gz",
+            "sha256": "9d526b51c288110f5bf5d799075ba877705d350ca19537d2b8d8a7c8e5c2b1db"
           }
         ]
       }
@@ -1996,33 +1996,33 @@
         ]
       },
       "android": {
-        "tag": "5.18.0",
-        "date": "2026-10-29T20:09:02Z",
-        "page": "https://github.com/luanti-org/luanti/releases/tag/5.18.0",
+        "tag": "5.18.1",
+        "date": "2026-12-01T16:22:13Z",
+        "page": "https://github.com/luanti-org/luanti/releases/tag/5.18.1",
         "files": [
           {
             "arch": "x86",
             "kind": "apk",
-            "name": "luanti-5.18.0-x86.apk",
-            "size": 18582777,
-            "url": "https://github.com/luanti-org/luanti/releases/download/5.18.0/luanti-5.18.0-x86.apk",
-            "sha256": "dcdef8ed66d7f8d742c48ad18aa02a51a96bea5fa51b8ef7cc62d8e3b9fcb975"
+            "name": "luanti-5.18.1-x86.apk",
+            "size": 18562297,
+            "url": "https://github.com/luanti-org/luanti/releases/download/5.18.1/luanti-5.18.1-x86.apk",
+            "sha256": "294343b79dda70d8b20dc0464c46354af5ba5dbd37cf9794f99c6a7bf2974920"
           },
           {
             "arch": "x64",
             "kind": "apk",
-            "name": "luanti-5.18.0-x86_64.apk",
-            "size": 18246911,
-            "url": "https://github.com/luanti-org/luanti/releases/download/5.18.0/luanti-5.18.0-x86_64.apk",
-            "sha256": "3f7f28910092331aeed5ef90823fdc085a8077f457bbe6df7fae7d883d48c120"
+            "name": "luanti-5.18.1-x86_64.apk",
+            "size": 18218239,
+            "url": "https://github.com/luanti-org/luanti/releases/download/5.18.1/luanti-5.18.1-x86_64.apk",
+            "sha256": "79d119cae8b0505c251c03ce822ac5fb972c16ac46b61efb00de3476cb982d6b"
           },
           {
             "arch": "arm64",
             "kind": "apk",
-            "name": "luanti-5.18.0-arm64-v8a.apk",
-            "size": 17829125,
-            "url": "https://github.com/luanti-org/luanti/releases/download/5.18.0/luanti-5.18.0-arm64-v8a.apk",
-            "sha256": "d69b2337b68242572d04a3002be784cbfe8f62fb13124f1f7b96b2e5aa64c92f"
+            "name": "luanti-5.18.1-arm64-v8a.apk",
+            "size": 17820933,
+            "url": "https://github.com/luanti-org/luanti/releases/download/5.18.1/luanti-5.18.1-arm64-v8a.apk",
+            "sha256": "c421f0afa5ff25c0473c5df764ec1b38dc76090de58e4a490c633eaa6c1dfdc1"
           }
         ]
       }
@@ -3327,111 +3327,111 @@
     },
     "storytold/pdfcraft": {
       "mac": {
-        "tag": "v0.23.1",
-        "date": "2026-12-01T05:10:08Z",
-        "page": "https://github.com/storytold/pdfcraft/releases/tag/v0.23.1",
+        "tag": "v0.23.2",
+        "date": "2026-12-02T11:09:44Z",
+        "page": "https://github.com/storytold/pdfcraft/releases/tag/v0.23.2",
         "files": [
           {
             "arch": "universal",
             "kind": "dmg",
-            "name": "pdfcraft-0.23.1-macos-universal.dmg",
-            "size": 207498982,
-            "url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.1/pdfcraft-0.23.1-macos-universal.dmg",
-            "sha256": "291fea632b2f1acecc9e8830ad6807a47a014f626c78aed5f06d99cbfad60fe1"
+            "name": "pdfcraft-0.23.2-macos-universal.dmg",
+            "size": 207670216,
+            "url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-macos-universal.dmg",
+            "sha256": "26aefff5acf556411ba715586a4e299290466a6e45c9950c98b2806b977ac564"
           }
         ]
       },
       "win": {
-        "tag": "v0.23.1",
-        "date": "2026-12-01T05:10:08Z",
-        "page": "https://github.com/storytold/pdfcraft/releases/tag/v0.23.1",
+        "tag": "v0.23.2",
+        "date": "2026-12-02T11:09:44Z",
+        "page": "https://github.com/storytold/pdfcraft/releases/tag/v0.23.2",
         "files": [
           {
             "arch": "x64",
             "kind": "msi",
-            "name": "pdfcraft-0.23.1-windows-x64.msi",
-            "size": 129679360,
-            "url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.1/pdfcraft-0.23.1-windows-x64.msi",
-            "sha256": "fbc2216ed64053ccf48f088c58d1bd3b2408b218314064630eabafe8df33a5af"
+            "name": "pdfcraft-0.23.2-windows-x64.msi",
+            "size": 129761280,
+            "url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-windows-x64.msi",
+            "sha256": "3cef8bbf778e67c9f923d23ab8d63ca394c1fc2314bdb51a83d9248154b62512"
           },
           {
             "arch": "arm64",
             "kind": "msi",
-            "name": "pdfcraft-0.23.1-windows-arm64.msi",
-            "size": 121520128,
-            "url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.1/pdfcraft-0.23.1-windows-arm64.msi",
-            "sha256": "3f2e146456143bbc453d05025f10cdc3794e46202222c82c0bf2f79aee0feca9"
+            "name": "pdfcraft-0.23.2-windows-arm64.msi",
+            "size": 121577472,
+            "url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-windows-arm64.msi",
+            "sha256": "dca09a0b0ca78c82acdc255d02cc3bace404f39f4f006c96829cb8b174e5b37e"
           },
           {
             "arch": "x64",
             "kind": "zip",
-            "name": "pdfcraft-0.23.1-windows-x64-portable.zip",
-            "size": 165646561,
-            "url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.1/pdfcraft-0.23.1-windows-x64-portable.zip",
-            "sha256": "a812c4e8726d915a1cbc333533d294036281160137b6bdb63fefbbee9ce5c080"
+            "name": "pdfcraft-0.23.2-windows-x64-portable.zip",
+            "size": 165738879,
+            "url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-windows-x64-portable.zip",
+            "sha256": "8ff837be2c27953da6e22eea943915e491352eb0c7e70440850d88712ab17f4d"
           },
           {
             "arch": "arm64",
             "kind": "zip",
-            "name": "pdfcraft-0.23.1-windows-arm64-portable.zip",
-            "size": 157398396,
-            "url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.1/pdfcraft-0.23.1-windows-arm64-portable.zip",
-            "sha256": "fa1c652d0eaeac9877af37c9d49776e4ffd140bce341b2f985475fd38e6380c7"
+            "name": "pdfcraft-0.23.2-windows-arm64-portable.zip",
+            "size": 157487363,
+            "url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-windows-arm64-portable.zip",
+            "sha256": "2f9ee816657e644263559555e1b60e68d211f1792ff44b9733aadda7d9430162"
           }
         ]
       },
       "linux": {
-        "tag": "v0.23.1",
-        "date": "2026-12-01T05:10:08Z",
-        "page": "https://github.com/storytold/pdfcraft/releases/tag/v0.23.1",
+        "tag": "v0.23.2",
+        "date": "2026-12-02T11:09:44Z",
+        "page": "https://github.com/storytold/pdfcraft/releases/tag/v0.23.2",
         "files": [
           {
             "arch": "x64",
             "kind": "appimage",
-            "name": "pdfcraft-0.23.1-linux-x86_64.AppImage",
-            "size": 151243256,
-            "url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.1/pdfcraft-0.23.1-linux-x86_64.AppImage",
-            "sha256": "381dbb3e499b137d08707fa57aa62c95ef8ef53ca286a4a408cb07a0c09de233"
+            "name": "pdfcraft-0.23.2-linux-x86_64.AppImage",
+            "size": 151304696,
+            "url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-linux-x86_64.AppImage",
+            "sha256": "8d92fda7d2f6d0c61cb753f025454197a5f4b6d0fe90fa6ce887fd2a0a7a5459"
           },
           {
             "arch": "arm64",
             "kind": "appimage",
-            "name": "pdfcraft-0.23.1-linux-aarch64.AppImage",
-            "size": 144820744,
-            "url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.1/pdfcraft-0.23.1-linux-aarch64.AppImage",
-            "sha256": "a3c579907ce0fae247d1073c2256e8874b1115d131ff5bb15c9c8f48e9866777"
+            "name": "pdfcraft-0.23.2-linux-aarch64.AppImage",
+            "size": 144837128,
+            "url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-linux-aarch64.AppImage",
+            "sha256": "65cd30ba0e635cbeffb3a212e2012aa53e76d6a35bc71bbddd7dfc134a45d1e6"
           },
           {
             "arch": "x64",
             "kind": "deb",
-            "name": "pdfcraft-0.23.1-linux-x86_64.deb",
-            "size": 164338384,
-            "url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.1/pdfcraft-0.23.1-linux-x86_64.deb",
-            "sha256": "3244bccf699ed7aef32fb80af7e4b5d6731fe54e5822a5d5bef8d416367a7223"
+            "name": "pdfcraft-0.23.2-linux-x86_64.deb",
+            "size": 164427498,
+            "url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-linux-x86_64.deb",
+            "sha256": "a3bb94c645d0fa77fc948dacf21199bdd3fd9812f0d506268a97507635e344f8"
           },
           {
             "arch": "arm64",
             "kind": "deb",
-            "name": "pdfcraft-0.23.1-linux-aarch64.deb",
-            "size": 159685548,
-            "url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.1/pdfcraft-0.23.1-linux-aarch64.deb",
-            "sha256": "860ac4b9ab4130a949972b0ce185d8105947e5e5f310bf9c3892abeadf56e0df"
+            "name": "pdfcraft-0.23.2-linux-aarch64.deb",
+            "size": 159680126,
+            "url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-linux-aarch64.deb",
+            "sha256": "c517611dc792d00a3def4e4947e02758b741494972a1722a4e49d4520d1d66fc"
           },
           {
             "arch": "x64",
             "kind": "rpm",
-            "name": "pdfcraft-0.23.1-linux-x86_64.rpm",
-            "size": 163456483,
-            "url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.1/pdfcraft-0.23.1-linux-x86_64.rpm",
-            "sha256": "75455391991a761dfc984b99005cb1e66f6280bf3aea7299e2081d0232d126e8"
+            "name": "pdfcraft-0.23.2-linux-x86_64.rpm",
+            "size": 163540182,
+            "url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-linux-x86_64.rpm",
+            "sha256": "611db62e7d96ebac579042dbe99f8649eacab15f7784daa26710d28b1fb6d325"
           },
           {
             "arch": "arm64",
             "kind": "rpm",
-            "name": "pdfcraft-0.23.1-linux-aarch64.rpm",
-            "size": 158446572,
-            "url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.1/pdfcraft-0.23.1-linux-aarch64.rpm",
-            "sha256": "d8af7ecce7b597aa0a9b75842af974af8ea07e712fb625796699d5ab3cb9fe6c"
+            "name": "pdfcraft-0.23.2-linux-aarch64.rpm",
+            "size": 158455785,
+            "url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-linux-aarch64.rpm",
+            "sha256": "616f7cdf49efb65de44e93a1cf3d0d2d1de09d89995fbaf5da76b46a7c34515d"
           }
         ]
       }
@@ -4184,71 +4184,71 @@
     },
     "zed-industries/zed": {
       "mac": {
-        "tag": "v1.30.2",
-        "date": "2026-11-25T17:43:29Z",
-        "page": "https://github.com/zed-industries/zed/releases/tag/v1.30.2",
+        "tag": "v1.31.0",
+        "date": "2026-12-02T16:05:52Z",
+        "page": "https://github.com/zed-industries/zed/releases/tag/v1.31.0",
         "files": [
           {
             "arch": "x64",
             "kind": "dmg",
             "name": "Zed-x86_64.dmg",
-            "size": 97254200,
-            "url": "https://github.com/zed-industries/zed/releases/download/v1.30.2/Zed-x86_64.dmg",
-            "sha256": "64cbedeea2feedb4eda9b2139c91ea87016061b57cb14966fbbf00d582e914e0"
+            "size": 99789599,
+            "url": "https://github.com/zed-industries/zed/releases/download/v1.31.0/Zed-x86_64.dmg",
+            "sha256": "98abce659bd96daaa19ede1861fb99db3e6bf6c21dcb7987558375310e846350"
           },
           {
             "arch": "arm64",
             "kind": "dmg",
             "name": "Zed-aarch64.dmg",
-            "size": 88057394,
-            "url": "https://github.com/zed-industries/zed/releases/download/v1.30.2/Zed-aarch64.dmg",
-            "sha256": "36ab60379627730fc3ac6ab79bc57dba7a1cf6d6df8117b8e22190d9b639fff5"
+            "size": 90717172,
+            "url": "https://github.com/zed-industries/zed/releases/download/v1.31.0/Zed-aarch64.dmg",
+            "sha256": "bc101faab896a34f4f10f09ccb39edbbccc06aa4ba8b220703b6173d7284abf0"
           }
         ]
       },
       "win": {
-        "tag": "v1.30.2",
-        "date": "2026-11-25T17:43:29Z",
-        "page": "https://github.com/zed-industries/zed/releases/tag/v1.30.2",
+        "tag": "v1.31.0",
+        "date": "2026-12-02T16:05:52Z",
+        "page": "https://github.com/zed-industries/zed/releases/tag/v1.31.0",
         "files": [
           {
             "arch": "x64",
             "kind": "exe",
             "name": "Zed-x86_64.exe",
-            "size": 64806744,
-            "url": "https://github.com/zed-industries/zed/releases/download/v1.30.2/Zed-x86_64.exe",
-            "sha256": "ecb48bff3d11716a3c4f708913db274f27173926c0a511b1901934665fa83418"
+            "size": 67076272,
+            "url": "https://github.com/zed-industries/zed/releases/download/v1.31.0/Zed-x86_64.exe",
+            "sha256": "03292dedf0ab8be2e83d5bac0b19a2f17efef2c6df025ec2b741d0cb166aa473"
           },
           {
             "arch": "arm64",
             "kind": "exe",
             "name": "Zed-aarch64.exe",
-            "size": 57688384,
-            "url": "https://github.com/zed-industries/zed/releases/download/v1.30.2/Zed-aarch64.exe",
-            "sha256": "42e9a1dd8b86533360e58eb2230f3ef5abb7af068ef82bd2e6050bea8fd42220"
+            "size": 59335488,
+            "url": "https://github.com/zed-industries/zed/releases/download/v1.31.0/Zed-aarch64.exe",
+            "sha256": "10f8d9eabaed49932c0d3a11f0934fbf1d8fa2561a0e1c5d1ff210892a432dec"
           }
         ]
       },
       "linux": {
-        "tag": "v1.30.2",
-        "date": "2026-11-25T17:43:29Z",
-        "page": "https://github.com/zed-industries/zed/releases/tag/v1.30.2",
+        "tag": "v1.31.0",
+        "date": "2026-12-02T16:05:52Z",
+        "page": "https://github.com/zed-industries/zed/releases/tag/v1.31.0",
         "files": [
           {
             "arch": "x64",
             "kind": "tar",
             "name": "zed-linux-x86_64.tar.gz",
-            "size": 90603500,
-            "url": "https://github.com/zed-industries/zed/releases/download/v1.30.2/zed-linux-x86_64.tar.gz",
-            "sha256": "210e6a08dc5343123254dfa9b9dd7a6e828e6ac2b10f98cd4ed1bd7d68cca2df"
+            "size": 93625712,
+            "url": "https://github.com/zed-industries/zed/releases/download/v1.31.0/zed-linux-x86_64.tar.gz",
+            "sha256": "24c3e7d00b06271e9f20d71f4b9bff9809e6a02d84f4dc28c32f9aa89c322bb7"
           },
           {
             "arch": "arm64",
             "kind": "tar",
             "name": "zed-linux-aarch64.tar.gz",
-            "size": 85522928,
-            "url": "https://github.com/zed-industries/zed/releases/download/v1.30.2/zed-linux-aarch64.tar.gz",
-            "sha256": "497e1732287e974fce9268f828e1053ae384fdec193cbd81f8b0c294ae0efe6f"
+            "size": 88123149,
+            "url": "https://github.com/zed-industries/zed/releases/download/v1.31.0/zed-linux-aarch64.tar.gz",
+            "sha256": "5b211035b3f3cfa699f863bde3af0f84be53ade1be983512a9bc19247035d89a"
           }
         ]
       }
@@ -4262,7 +4262,7 @@
       "cat": "dev",
       "repo": "dbeaver/dbeaver",
       "lic": "Apache-2.0",
-      "stars": 52591,
+      "stars": 52606,
       "glyph": "code",
       "c": [
         "#4AA8FF",
@@ -4273,7 +4273,7 @@
       "os": "mwl",
       "issue": 5,
       "addedAt": "2026-10-26T15:15:07.055Z",
-      "checkedAt": "2026-12-01T02:23:22.178Z"
+      "checkedAt": "2026-12-02T17:30:05.911Z"
     }
   ],
   "candidates": [],
