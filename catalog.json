@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-02T17:30:05.911Z",
+  "updated": "2026-12-03T19:34:58.102Z",
   "home": "NickGBar/VibeMarket",
   "rules": {
     "votesNeeded": 3,
@@ -13,72 +13,72 @@
     "reportsToHide": 3
   },
   "stars": {
-    "00-Evan/shattered-pixel-dungeon": 6914,
-    "ankitects/anki": 33181,
-    "Anuken/Mindustry": 30036,
-    "AppFlowy-IO/AppFlowy": 79881,
-    "audacity/audacity": 19236,
-    "AUTOMATIC1111/stable-diffusion-webui": 165420,
-    "bitwarden/clients": 14365,
-    "blender/blender": 22938,
-    "Comfy-Org/ComfyUI": 149638,
-    "dbeaver/dbeaver": 52606,
-    "ente/ente": 30743,
-    "excalidraw/excalidraw": 136766,
-    "FreeTubeApp/FreeTube": 22622,
-    "ggml-org/llama.cpp": 137026,
-    "ggml-org/whisper.cpp": 55792,
-    "GNOME/gimp": 6638,
-    "godotengine/godot": 121334,
-    "HandBrake/HandBrake": 25216,
-    "HeliBorg/HeliBoard": 6733,
-    "immich-app/immich": 120713,
-    "ImranR98/Obtainium": 22189,
-    "inkscape/inkscape": 4174,
-    "janhq/jan": 46348,
-    "jellyfin/jellyfin": 59992,
-    "jesseduffield/lazygit": 84242,
-    "jgraph/drawio-desktop": 64248,
-    "jitsi/jitsi-meet-electron": 1640,
+    "00-Evan/shattered-pixel-dungeon": 6917,
+    "ankitects/anki": 33220,
+    "Anuken/Mindustry": 30046,
+    "AppFlowy-IO/AppFlowy": 79925,
+    "audacity/audacity": 19241,
+    "AUTOMATIC1111/stable-diffusion-webui": 165421,
+    "bitwarden/clients": 14369,
+    "blender/blender": 22985,
+    "Comfy-Org/ComfyUI": 149806,
+    "dbeaver/dbeaver": 52617,
+    "ente/ente": 30772,
+    "excalidraw/excalidraw": 136851,
+    "FreeTubeApp/FreeTube": 22624,
+    "ggml-org/llama.cpp": 137145,
+    "ggml-org/whisper.cpp": 55842,
+    "GNOME/gimp": 6641,
+    "godotengine/godot": 121401,
+    "HandBrake/HandBrake": 25232,
+    "HeliBorg/HeliBoard": 6744,
+    "immich-app/immich": 120794,
+    "ImranR98/Obtainium": 22229,
+    "inkscape/inkscape": 4179,
+    "janhq/jan": 46373,
+    "jellyfin/jellyfin": 60032,
+    "jesseduffield/lazygit": 84277,
+    "jgraph/drawio-desktop": 64270,
+    "jitsi/jitsi-meet-electron": 1639,
     "KDE/krita": 10862,
-    "keepassxreboot/keepassxc": 30330,
-    "laurent22/joplin": 57453,
-    "LibreOffice/core": 4731,
-    "localsend/localsend": 101927,
-    "logseq/logseq": 45779,
-    "luanti-org/luanti": 13926,
-    "mattermost/desktop": 2292,
-    "mltframework/shotcut": 15853,
-    "mpv-player/mpv": 38408,
+    "keepassxreboot/keepassxc": 30355,
+    "laurent22/joplin": 57465,
+    "LibreOffice/core": 4732,
+    "localsend/localsend": 102099,
+    "logseq/logseq": 45781,
+    "luanti-org/luanti": 13927,
+    "mattermost/desktop": 2293,
+    "mltframework/shotcut": 15860,
+    "mpv-player/mpv": 38420,
     "mullvad/mullvadvpn-app": 7836,
-    "neovim/neovim": 104162,
-    "nomic-ai/gpt4all": 77336,
-    "notepad-plus-plus/notepad-plus-plus": 30039,
-    "obsproject/obs-studio": 80438,
-    "ollama/ollama": 188866,
-    "OpenTTD/OpenTTD": 8549,
-    "organicmaps/organicmaps": 16233,
-    "penpot/penpot": 63075,
-    "PintaProject/Pinta": 4161,
-    "signalapp/Signal-Desktop": 16760,
-    "storytold/designcraft": 5476,
-    "storytold/effectcraft": 9473,
-    "storytold/filmcraft": 19379,
-    "storytold/lightcraft": 16649,
-    "storytold/pdfcraft": 22376,
-    "storytold/photocraft": 82656,
-    "storytold/vectorcraft": 12266,
-    "super-productivity/super-productivity": 24288,
-    "supertuxkart/stk-code": 5505,
-    "syncthing/syncthing": 91181,
-    "tauri-apps/tauri": 113459,
-    "TeamNewPipe/NewPipe": 41075,
-    "thunderbird/thunderbird-android": 14333,
-    "ungoogled-software/ungoogled-chromium": 28416,
-    "videolan/vlc": 20675,
-    "VSCodium/vscodium": 34370,
+    "neovim/neovim": 104177,
+    "nomic-ai/gpt4all": 77332,
+    "notepad-plus-plus/notepad-plus-plus": 30050,
+    "obsproject/obs-studio": 80471,
+    "ollama/ollama": 189005,
+    "OpenTTD/OpenTTD": 8555,
+    "organicmaps/organicmaps": 16241,
+    "penpot/penpot": 63118,
+    "PintaProject/Pinta": 4163,
+    "signalapp/Signal-Desktop": 16767,
+    "storytold/designcraft": 5485,
+    "storytold/effectcraft": 9509,
+    "storytold/filmcraft": 19442,
+    "storytold/lightcraft": 16688,
+    "storytold/pdfcraft": 22473,
+    "storytold/photocraft": 82836,
+    "storytold/vectorcraft": 12303,
+    "super-productivity/super-productivity": 24317,
+    "supertuxkart/stk-code": 5506,
+    "syncthing/syncthing": 91234,
+    "tauri-apps/tauri": 113498,
+    "TeamNewPipe/NewPipe": 41109,
+    "thunderbird/thunderbird-android": 14336,
+    "ungoogled-software/ungoogled-chromium": 28424,
+    "videolan/vlc": 20684,
+    "VSCodium/vscodium": 34384,
     "wesnoth/wesnoth": 7017,
-    "zed-industries/zed": 96218
+    "zed-industries/zed": 96307
   },
   "downloads": {
     "00-Evan/shattered-pixel-dungeon": {
@@ -1318,127 +1318,127 @@
     },
     "jgraph/drawio-desktop": {
       "mac": {
-        "tag": "v32.7.4",
-        "date": "2026-11-17T22:20:36Z",
-        "page": "https://github.com/jgraph/drawio-desktop/releases/tag/v32.7.4",
+        "tag": "v32.8.0",
+        "date": "2026-12-03T10:50:03Z",
+        "page": "https://github.com/jgraph/drawio-desktop/releases/tag/v32.8.0",
         "files": [
           {
             "arch": "universal",
             "kind": "dmg",
-            "name": "draw.io-universal-32.7.4.dmg",
-            "size": 260790513,
-            "url": "https://github.com/jgraph/drawio-desktop/releases/download/v32.7.4/draw.io-universal-32.7.4.dmg",
-            "sha256": "99011164c61ef107fc01081bee6120cdf946e2699cedeee2b4d8b3822a302c25"
+            "name": "draw.io-universal-32.8.0.dmg",
+            "size": 266498602,
+            "url": "https://github.com/jgraph/drawio-desktop/releases/download/v32.8.0/draw.io-universal-32.8.0.dmg",
+            "sha256": "d946eaad93ab51250d02a53e8fc521c700e974977166f7fe7184b94afc40fb18"
           },
           {
             "arch": "x64",
             "kind": "dmg",
-            "name": "draw.io-x64-32.7.4.dmg",
-            "size": 165827990,
-            "url": "https://github.com/jgraph/drawio-desktop/releases/download/v32.7.4/draw.io-x64-32.7.4.dmg",
-            "sha256": "ff7de8cf1cfe64e39683d042dfbb1677fd39463a304adfb6c86681dc253d7453"
+            "name": "draw.io-x64-32.8.0.dmg",
+            "size": 171770437,
+            "url": "https://github.com/jgraph/drawio-desktop/releases/download/v32.8.0/draw.io-x64-32.8.0.dmg",
+            "sha256": "8a929d0bedab633783e845ab5ad8d6584d47a39227b1e94a91ed6b84b2a804e3"
           },
           {
             "arch": "arm64",
             "kind": "dmg",
-            "name": "draw.io-arm64-32.7.4.dmg",
-            "size": 158930055,
-            "url": "https://github.com/jgraph/drawio-desktop/releases/download/v32.7.4/draw.io-arm64-32.7.4.dmg",
-            "sha256": "b0ba01224cdc4817ebf218d73b2a45ff3569f8c9135ad422c5157655062900b3"
+            "name": "draw.io-arm64-32.8.0.dmg",
+            "size": 164581714,
+            "url": "https://github.com/jgraph/drawio-desktop/releases/download/v32.8.0/draw.io-arm64-32.8.0.dmg",
+            "sha256": "8281abc30a2c7d02ce116b4339e5d542a51a81595f29c415d89e937c63de5303"
           }
         ]
       },
       "win": {
-        "tag": "v32.7.4",
-        "date": "2026-11-17T22:20:36Z",
-        "page": "https://github.com/jgraph/drawio-desktop/releases/tag/v32.7.4",
+        "tag": "v32.8.0",
+        "date": "2026-12-03T10:50:03Z",
+        "page": "https://github.com/jgraph/drawio-desktop/releases/tag/v32.8.0",
         "files": [
           {
             "arch": "x64",
             "kind": "exe",
-            "name": "draw.io-32.7.4-windows-installer.exe",
-            "size": 144178400,
-            "url": "https://github.com/jgraph/drawio-desktop/releases/download/v32.7.4/draw.io-32.7.4-windows-installer.exe",
-            "sha256": "f4d5cbfa71763c76c0d0834ff27064b55e6e42b28541101f091262002c608346"
+            "name": "draw.io-32.8.0-windows-installer.exe",
+            "size": 145807504,
+            "url": "https://github.com/jgraph/drawio-desktop/releases/download/v32.8.0/draw.io-32.8.0-windows-installer.exe",
+            "sha256": "11740353ddb8affe1c5243f346a066b434ccf702c6598ad5caae194b00695d72"
           },
           {
             "arch": "arm64",
             "kind": "exe",
-            "name": "draw.io-arm64-32.7.4-windows-arm64-installer.exe",
-            "size": 138773360,
-            "url": "https://github.com/jgraph/drawio-desktop/releases/download/v32.7.4/draw.io-arm64-32.7.4-windows-arm64-installer.exe",
-            "sha256": "0db76447f184a4ecc2e8fa4159c47beea37ea43e60d005716730ee6c628fffeb"
+            "name": "draw.io-arm64-32.8.0-windows-arm64-installer.exe",
+            "size": 140213784,
+            "url": "https://github.com/jgraph/drawio-desktop/releases/download/v32.8.0/draw.io-arm64-32.8.0-windows-arm64-installer.exe",
+            "sha256": "0d5d46d9fa0e4c3adba60a6bf9765155cfdc8e7fbbc147bf36f0a469859d59f7"
           },
           {
             "arch": "arm64",
             "kind": "exe",
-            "name": "draw.io-arm64-32.7.4-windows-arm64-no-installer.exe",
-            "size": 127268192,
-            "url": "https://github.com/jgraph/drawio-desktop/releases/download/v32.7.4/draw.io-arm64-32.7.4-windows-arm64-no-installer.exe",
-            "sha256": "91e16896a359e7d4ee67d8390f997151b918e8cd6f0753ebba0747f2bb8eac8d"
+            "name": "draw.io-arm64-32.8.0-windows-arm64-no-installer.exe",
+            "size": 128643264,
+            "url": "https://github.com/jgraph/drawio-desktop/releases/download/v32.8.0/draw.io-arm64-32.8.0-windows-arm64-no-installer.exe",
+            "sha256": "a9d2f50dba247df5b420584a60ea12f1aac18df076b53b9dd98d08a4e9e718fc"
           },
           {
             "arch": "x64",
             "kind": "msi",
-            "name": "draw.io-32.7.4.msi",
-            "size": 150347776,
-            "url": "https://github.com/jgraph/drawio-desktop/releases/download/v32.7.4/draw.io-32.7.4.msi",
-            "sha256": "e2ab1ca54a249b29dd4935017c4994ab2b7732a99fdf7b5b90c50799c75c3bc9"
+            "name": "draw.io-32.8.0.msi",
+            "size": 152137728,
+            "url": "https://github.com/jgraph/drawio-desktop/releases/download/v32.8.0/draw.io-32.8.0.msi",
+            "sha256": "3e260fd0ee5533462b2e075241d8de769c0afe2c8640b7e9ab036ff00bf40bca"
           }
         ]
       },
       "linux": {
-        "tag": "v32.7.4",
-        "date": "2026-11-17T22:20:36Z",
-        "page": "https://github.com/jgraph/drawio-desktop/releases/tag/v32.7.4",
+        "tag": "v32.8.0",
+        "date": "2026-12-03T10:50:03Z",
+        "page": "https://github.com/jgraph/drawio-desktop/releases/tag/v32.8.0",
         "files": [
           {
             "arch": "arm64",
             "kind": "appimage",
-            "name": "drawio-arm64-32.7.4.AppImage",
-            "size": 155407687,
-            "url": "https://github.com/jgraph/drawio-desktop/releases/download/v32.7.4/drawio-arm64-32.7.4.AppImage",
-            "sha256": "da341b6d279507ff7a2e573beba17be44397f00a9fb6b4b74a200ad07e3ee2c6"
+            "name": "drawio-arm64-32.8.0.AppImage",
+            "size": 157917078,
+            "url": "https://github.com/jgraph/drawio-desktop/releases/download/v32.8.0/drawio-arm64-32.8.0.AppImage",
+            "sha256": "3da7acb278b315fc6ec05ee44110e77e7b937db3d69908e0402544c75adbb2bf"
           },
           {
             "arch": "x64",
             "kind": "appimage",
-            "name": "drawio-x86_64-32.7.4.AppImage",
-            "size": 154092007,
-            "url": "https://github.com/jgraph/drawio-desktop/releases/download/v32.7.4/drawio-x86_64-32.7.4.AppImage",
-            "sha256": "7d78c781d4ec33d86dc48251c3cadc9c18dcea6bc5d581322c0335ccb33b222c"
+            "name": "drawio-x86_64-32.8.0.AppImage",
+            "size": 156683323,
+            "url": "https://github.com/jgraph/drawio-desktop/releases/download/v32.8.0/drawio-x86_64-32.8.0.AppImage",
+            "sha256": "bfbb60f03b23e941130d663b4ece92190ed762d5fe01979031997eb8862953ce"
           },
           {
             "arch": "x64",
             "kind": "deb",
-            "name": "drawio-amd64-32.7.4.deb",
-            "size": 124860732,
-            "url": "https://github.com/jgraph/drawio-desktop/releases/download/v32.7.4/drawio-amd64-32.7.4.deb",
-            "sha256": "ffd8c110f1df8cde26a7fbd801212bd8381d257879f424a2191ec4cc491aa50b"
+            "name": "drawio-amd64-32.8.0.deb",
+            "size": 126560956,
+            "url": "https://github.com/jgraph/drawio-desktop/releases/download/v32.8.0/drawio-amd64-32.8.0.deb",
+            "sha256": "4c1b6a9a6c9faf6659c856aec830685e7ee0c95ebe2ed22896babe49c1ca468e"
           },
           {
             "arch": "arm64",
             "kind": "deb",
-            "name": "drawio-arm64-32.7.4.deb",
-            "size": 120017360,
-            "url": "https://github.com/jgraph/drawio-desktop/releases/download/v32.7.4/drawio-arm64-32.7.4.deb",
-            "sha256": "562fe7e0e108342a60019cb3fbd8500b8ba3a3e532cb34b6ac63e5a7a98e998f"
+            "name": "drawio-arm64-32.8.0.deb",
+            "size": 121618268,
+            "url": "https://github.com/jgraph/drawio-desktop/releases/download/v32.8.0/drawio-arm64-32.8.0.deb",
+            "sha256": "e2392604c1db7094036efa172c966a51b9e60854ea614454c69613051b77786a"
           },
           {
             "arch": "x64",
             "kind": "rpm",
-            "name": "drawio-x86_64-32.7.4.rpm",
-            "size": 111198596,
-            "url": "https://github.com/jgraph/drawio-desktop/releases/download/v32.7.4/drawio-x86_64-32.7.4.rpm",
-            "sha256": "23e6b792e188cc5ad692e0fc358971e75a0931d636afd50a797fd60e6738185d"
+            "name": "drawio-x86_64-32.8.0.rpm",
+            "size": 112746604,
+            "url": "https://github.com/jgraph/drawio-desktop/releases/download/v32.8.0/drawio-x86_64-32.8.0.rpm",
+            "sha256": "06218d0259b7e6a8cfc95c9d5be7518d63bb95ec097fc36354839f8ca3453594"
           },
           {
             "arch": "arm64",
             "kind": "rpm",
-            "name": "drawio-aarch64-32.7.4.rpm",
-            "size": 106411008,
-            "url": "https://github.com/jgraph/drawio-desktop/releases/download/v32.7.4/drawio-aarch64-32.7.4.rpm",
-            "sha256": "9659c682a2128ea35af3384364a7db20798db3ea826fd9b53d1dd0865ff0cac9"
+            "name": "drawio-aarch64-32.8.0.rpm",
+            "size": 107872708,
+            "url": "https://github.com/jgraph/drawio-desktop/releases/download/v32.8.0/drawio-aarch64-32.8.0.rpm",
+            "sha256": "a6cf2c89684649f05119f81ed294ad9ccb2c678aa04db183106426a5cf573d72"
           }
         ]
       }
@@ -1808,134 +1808,134 @@
     },
     "logseq/logseq": {
       "mac": {
-        "tag": "2.0.2",
-        "date": "2026-10-07T14:18:57Z",
-        "page": "https://github.com/logseq/logseq/releases/tag/2.0.2",
+        "tag": "2.0.3",
+        "date": "2026-12-03T12:39:10Z",
+        "page": "https://github.com/logseq/logseq/releases/tag/2.0.3",
         "files": [
           {
             "arch": "arm64",
             "kind": "dmg",
-            "name": "Logseq-darwin-arm64-2.0.2.dmg",
-            "size": 177591867,
-            "url": "https://github.com/logseq/logseq/releases/download/2.0.2/Logseq-darwin-arm64-2.0.2.dmg",
-            "sha256": "b9a16b6ddef1659aa3c2301ce37a0336377644bbf1016051e3d19d1a66776314"
+            "name": "Logseq-darwin-arm64-2.0.3.dmg",
+            "size": 181169533,
+            "url": "https://github.com/logseq/logseq/releases/download/2.0.3/Logseq-darwin-arm64-2.0.3.dmg",
+            "sha256": "8c60691da32234584d503d99aebcbc1bd2e606244f2cefc1bcf43c1c4e26dc79"
           },
           {
             "arch": "x64",
             "kind": "dmg",
-            "name": "Logseq-darwin-x64-2.0.2.dmg",
-            "size": 170943355,
-            "url": "https://github.com/logseq/logseq/releases/download/2.0.2/Logseq-darwin-x64-2.0.2.dmg",
-            "sha256": "7c3682b2e73ac69f531012e37f09633a4200abc3de54efca630fa6aafefc27a9"
+            "name": "Logseq-darwin-x64-2.0.3.dmg",
+            "size": 173526274,
+            "url": "https://github.com/logseq/logseq/releases/download/2.0.3/Logseq-darwin-x64-2.0.3.dmg",
+            "sha256": "54c8ebe48967b56fa9fe4faef258c089a3952e1aec87f23b55458b6d72f179bf"
           },
           {
             "arch": "arm64",
             "kind": "zip",
-            "name": "Logseq-darwin-arm64-2.0.2.zip",
-            "size": 171440323,
-            "url": "https://github.com/logseq/logseq/releases/download/2.0.2/Logseq-darwin-arm64-2.0.2.zip",
-            "sha256": "ffd6e086ba6f68a4748f80eaa8b38244a9cf78b05c076343d75e0230fe9440b4"
+            "name": "Logseq-darwin-arm64-2.0.3.zip",
+            "size": 175328387,
+            "url": "https://github.com/logseq/logseq/releases/download/2.0.3/Logseq-darwin-arm64-2.0.3.zip",
+            "sha256": "f920605f2cde6ac54bbc4803c2fa6b3a6a60f5f2ef2c25adc853af7c7392b426"
           },
           {
             "arch": "x64",
             "kind": "zip",
-            "name": "Logseq-darwin-x64-2.0.2.zip",
-            "size": 164988361,
-            "url": "https://github.com/logseq/logseq/releases/download/2.0.2/Logseq-darwin-x64-2.0.2.zip",
-            "sha256": "5bb0e643ac81dd0bfb458f4fc70b5ad9b12e5d5b44f426679f56cf25cb66dc99"
+            "name": "Logseq-darwin-x64-2.0.3.zip",
+            "size": 167748067,
+            "url": "https://github.com/logseq/logseq/releases/download/2.0.3/Logseq-darwin-x64-2.0.3.zip",
+            "sha256": "9a61d7c682750f6f436a38a0efbc4734bf779f3ca3584d98e1e7922654c34304"
           }
         ]
       },
       "win": {
-        "tag": "2.0.2",
-        "date": "2026-10-07T14:18:57Z",
-        "page": "https://github.com/logseq/logseq/releases/tag/2.0.2",
+        "tag": "2.0.3",
+        "date": "2026-12-03T12:39:10Z",
+        "page": "https://github.com/logseq/logseq/releases/tag/2.0.3",
         "files": [
           {
             "arch": "x64",
             "kind": "exe",
-            "name": "Logseq-win-x64-2.0.2-nsis.exe",
-            "size": 152653328,
-            "url": "https://github.com/logseq/logseq/releases/download/2.0.2/Logseq-win-x64-2.0.2-nsis.exe",
-            "sha256": "5d7f52fa676a65cb91b88a688ff2705de629dd60a0530dc6c9119e97b463d853"
+            "name": "Logseq-win-x64-2.0.3-nsis.exe",
+            "size": 156778264,
+            "url": "https://github.com/logseq/logseq/releases/download/2.0.3/Logseq-win-x64-2.0.3-nsis.exe",
+            "sha256": "a0a8a801f57440467ff8a4135ad7492da8887c5cf4e2566180b1433ddf135ba8"
           },
           {
             "arch": "arm64",
             "kind": "exe",
-            "name": "Logseq-win-arm64-2.0.2-nsis.exe",
-            "size": 147426600,
-            "url": "https://github.com/logseq/logseq/releases/download/2.0.2/Logseq-win-arm64-2.0.2-nsis.exe",
-            "sha256": "44f60959e0d2bb71f573a8fabd3f5dc7abb3ec6bb0457aeb680e643a775424b4"
+            "name": "Logseq-win-arm64-2.0.3-nsis.exe",
+            "size": 151907952,
+            "url": "https://github.com/logseq/logseq/releases/download/2.0.3/Logseq-win-arm64-2.0.3-nsis.exe",
+            "sha256": "dd8c255102a0177a548c3588e2629ae67a2e89fdf7f9d1593a87c43f82ac90ee"
           },
           {
             "arch": "x64",
             "kind": "zip",
-            "name": "Logseq-win-x64-2.0.2.zip",
-            "size": 195883130,
-            "url": "https://github.com/logseq/logseq/releases/download/2.0.2/Logseq-win-x64-2.0.2.zip",
-            "sha256": "3332383c730bf8c0bd6bda9d5c60b669399f3ce9a1bee688dda12bfaaa5457db"
+            "name": "Logseq-win-x64-2.0.3.zip",
+            "size": 201292485,
+            "url": "https://github.com/logseq/logseq/releases/download/2.0.3/Logseq-win-x64-2.0.3.zip",
+            "sha256": "52448cfb508d8a1fe393437485744c398420cb21631782ec3599afd57936861a"
           },
           {
             "arch": "arm64",
             "kind": "zip",
-            "name": "Logseq-win-arm64-2.0.2.zip",
-            "size": 194000295,
-            "url": "https://github.com/logseq/logseq/releases/download/2.0.2/Logseq-win-arm64-2.0.2.zip",
-            "sha256": "786592461878ae5969d38369f0d62d59061c31673d3aa58141c0c598456e3e9e"
+            "name": "Logseq-win-arm64-2.0.3.zip",
+            "size": 199870352,
+            "url": "https://github.com/logseq/logseq/releases/download/2.0.3/Logseq-win-arm64-2.0.3.zip",
+            "sha256": "936086797452632efa676792b77fb2d3207f23e59fc3b83da1daeb636773e3fe"
           }
         ]
       },
       "linux": {
-        "tag": "2.0.2",
-        "date": "2026-10-07T14:18:57Z",
-        "page": "https://github.com/logseq/logseq/releases/tag/2.0.2",
+        "tag": "2.0.3",
+        "date": "2026-12-03T12:39:10Z",
+        "page": "https://github.com/logseq/logseq/releases/tag/2.0.3",
         "files": [
           {
-            "arch": "x64",
-            "kind": "appimage",
-            "name": "Logseq-linux-x86_64-2.0.2.AppImage",
-            "size": 175847888,
-            "url": "https://github.com/logseq/logseq/releases/download/2.0.2/Logseq-linux-x86_64-2.0.2.AppImage",
-            "sha256": "1335725626f6cbfbf3b00b7743a60356d2d7dad123cf00bbf974a9beef556870"
-          },
-          {
             "arch": "arm64",
             "kind": "appimage",
-            "name": "Logseq-linux-arm64-2.0.2.AppImage",
-            "size": 175568138,
-            "url": "https://github.com/logseq/logseq/releases/download/2.0.2/Logseq-linux-arm64-2.0.2.AppImage",
-            "sha256": "371d1c9e66e6ade39e71bc60ab4d49458c83812f143b939ae26ba39663651634"
+            "name": "Logseq-linux-arm64-2.0.3.AppImage",
+            "size": 182663608,
+            "url": "https://github.com/logseq/logseq/releases/download/2.0.3/Logseq-linux-arm64-2.0.3.AppImage",
+            "sha256": "8092101de574fbcd4e4a631f12f845e472dd32a920940eb0688045450e3aa36a"
+          },
+          {
+            "arch": "x64",
+            "kind": "appimage",
+            "name": "Logseq-linux-x86_64-2.0.3.AppImage",
+            "size": 182213887,
+            "url": "https://github.com/logseq/logseq/releases/download/2.0.3/Logseq-linux-x86_64-2.0.3.AppImage",
+            "sha256": "d01f5dfc0c0eda998e4b9ce3affc12495735c52f26611dee5b530ca8c5b8d4ac"
           },
           {
             "arch": "arm64",
             "kind": "zip",
-            "name": "Logseq-linux-arm64-2.0.2.zip",
-            "size": 179588196,
-            "url": "https://github.com/logseq/logseq/releases/download/2.0.2/Logseq-linux-arm64-2.0.2.zip",
-            "sha256": "9f0404ea59f5af58874ed51c9291bde0ebd2b0ae65fe3259abfc42d3188904d5"
+            "name": "Logseq-linux-arm64-2.0.3.zip",
+            "size": 186579976,
+            "url": "https://github.com/logseq/logseq/releases/download/2.0.3/Logseq-linux-arm64-2.0.3.zip",
+            "sha256": "e2f78fe9c5ef19dd9e51f4141c6d0e68a1e19ba58856510c5034aca8aeaa8d19"
           },
           {
             "arch": "x64",
             "kind": "zip",
-            "name": "Logseq-linux-x86_64-2.0.2.zip",
-            "size": 179015389,
-            "url": "https://github.com/logseq/logseq/releases/download/2.0.2/Logseq-linux-x86_64-2.0.2.zip",
-            "sha256": "289eadd4dfcbdd2ab71aeb6cf02a53d0b5d7340865c528b1434bef8001900a9a"
+            "name": "Logseq-linux-x86_64-2.0.3.zip",
+            "size": 185435081,
+            "url": "https://github.com/logseq/logseq/releases/download/2.0.3/Logseq-linux-x86_64-2.0.3.zip",
+            "sha256": "7ddcd94ab916101a6c5552c412a1868a1da5e4a296a0a4ae38280b8030136fc5"
           }
         ]
       },
       "android": {
-        "tag": "2.0.2",
-        "date": "2026-10-07T14:18:57Z",
-        "page": "https://github.com/logseq/logseq/releases/tag/2.0.2",
+        "tag": "2.0.3",
+        "date": "2026-12-03T12:39:10Z",
+        "page": "https://github.com/logseq/logseq/releases/tag/2.0.3",
         "files": [
           {
             "arch": "any",
             "kind": "apk",
-            "name": "Logseq-android-2.0.2.apk",
-            "size": 44178075,
-            "url": "https://github.com/logseq/logseq/releases/download/2.0.2/Logseq-android-2.0.2.apk",
-            "sha256": "e011983cdea2946711dd6ff35b00cff3321cd4f8937fee3f42e718f3aa6226e0"
+            "name": "Logseq-android-2.0.3.apk",
+            "size": 44579483,
+            "url": "https://github.com/logseq/logseq/releases/download/2.0.3/Logseq-android-2.0.3.apk",
+            "sha256": "a7f16354b8364933b9417d57ab93a0cb7e3e620fe893245aa2a91dc2d4bf8f14"
           }
         ]
       }
@@ -2029,151 +2029,151 @@
     },
     "mattermost/desktop": {
       "mac": {
-        "tag": "v6.4.0",
-        "date": "2026-11-16T06:38:09Z",
-        "page": "https://github.com/mattermost/desktop/releases/tag/v6.4.0",
+        "tag": "v6.4.1",
+        "date": "2026-12-03T07:28:45Z",
+        "page": "https://github.com/mattermost/desktop/releases/tag/v6.4.1",
         "files": [
           {
             "arch": "universal",
             "kind": "dmg",
-            "name": "mattermost-desktop-6.4.0-mac-universal.dmg",
-            "size": 231787569,
-            "url": "https://github.com/mattermost/desktop/releases/download/v6.4.0/mattermost-desktop-6.4.0-mac-universal.dmg",
-            "sha256": "3ac73e8e9e0783594daebce56a0827f0aabc2ac71edddf2169d51112a4b06d9f"
+            "name": "mattermost-desktop-6.4.1-mac-universal.dmg",
+            "size": 231779470,
+            "url": "https://github.com/mattermost/desktop/releases/download/v6.4.1/mattermost-desktop-6.4.1-mac-universal.dmg",
+            "sha256": "377aa65d5a3f84e2e30f63b7befbf4f996395a68c134f4721ec6a5bc1db999f1"
           },
           {
             "arch": "x64",
             "kind": "dmg",
-            "name": "mattermost-desktop-6.4.0-mac-x64.dmg",
-            "size": 133823190,
-            "url": "https://github.com/mattermost/desktop/releases/download/v6.4.0/mattermost-desktop-6.4.0-mac-x64.dmg",
-            "sha256": "1e967a09d9f0361ea5c4c2b5641fa57a5308790cab4ae6944e4bff8421b7f070"
+            "name": "mattermost-desktop-6.4.1-mac-x64.dmg",
+            "size": 133823586,
+            "url": "https://github.com/mattermost/desktop/releases/download/v6.4.1/mattermost-desktop-6.4.1-mac-x64.dmg",
+            "sha256": "ce3b3855cc3607e0342d0216e101f46da434c49ebc9b77df8967279eaa6819f8"
           },
           {
             "arch": "arm64",
             "kind": "dmg",
-            "name": "mattermost-desktop-6.4.0-mac-arm64.dmg",
-            "size": 127900246,
-            "url": "https://github.com/mattermost/desktop/releases/download/v6.4.0/mattermost-desktop-6.4.0-mac-arm64.dmg",
-            "sha256": "7f28fce87c63ec869f7f5d0cf5da7a08acae17e079a878b75a1284ea92af2df0"
+            "name": "mattermost-desktop-6.4.1-mac-arm64.dmg",
+            "size": 127900706,
+            "url": "https://github.com/mattermost/desktop/releases/download/v6.4.1/mattermost-desktop-6.4.1-mac-arm64.dmg",
+            "sha256": "e463bc949ec9a37a2f97885c32bc6f2c413d3bb87e6fd0b882ec2415220d6ea5"
           },
           {
             "arch": "universal",
             "kind": "zip",
-            "name": "mattermost-desktop-6.4.0-mac-universal.zip",
-            "size": 224030250,
-            "url": "https://github.com/mattermost/desktop/releases/download/v6.4.0/mattermost-desktop-6.4.0-mac-universal.zip",
-            "sha256": "5be0a5170ac92a5233ec1dab2b0f572aad8b890db79b1148ce76ed8049866a4f"
+            "name": "mattermost-desktop-6.4.1-mac-universal.zip",
+            "size": 224030576,
+            "url": "https://github.com/mattermost/desktop/releases/download/v6.4.1/mattermost-desktop-6.4.1-mac-universal.zip",
+            "sha256": "8199aec3e1361bf6cca1e27fcfe6f15d6f94c292ade64713dafc4e43932179cf"
           },
           {
             "arch": "x64",
             "kind": "zip",
-            "name": "mattermost-desktop-6.4.0-mac-x64.zip",
-            "size": 129160447,
-            "url": "https://github.com/mattermost/desktop/releases/download/v6.4.0/mattermost-desktop-6.4.0-mac-x64.zip",
-            "sha256": "9c47b7d314d3ab91cb550a49cde04e42f70c08047868203c87e88775b09a8c94"
+            "name": "mattermost-desktop-6.4.1-mac-x64.zip",
+            "size": 129161156,
+            "url": "https://github.com/mattermost/desktop/releases/download/v6.4.1/mattermost-desktop-6.4.1-mac-x64.zip",
+            "sha256": "5ed554e5a7e5644f432139e583f2a49d0c73d26d74fbf8532828802a8b763a61"
           },
           {
             "arch": "arm64",
             "kind": "zip",
-            "name": "mattermost-desktop-6.4.0-mac-arm64.zip",
-            "size": 123242627,
-            "url": "https://github.com/mattermost/desktop/releases/download/v6.4.0/mattermost-desktop-6.4.0-mac-arm64.zip",
-            "sha256": "9f1f80fb4a4c5a2c6fdff4549bfbe906e6f6dba591fea5f09a62a2ea315791d5"
+            "name": "mattermost-desktop-6.4.1-mac-arm64.zip",
+            "size": 123243320,
+            "url": "https://github.com/mattermost/desktop/releases/download/v6.4.1/mattermost-desktop-6.4.1-mac-arm64.zip",
+            "sha256": "afd9e366aa667061f4bf93322d6fc0efdbd9f48cb7b5400612458ae5db46326b"
           }
         ]
       },
       "win": {
-        "tag": "v6.4.0",
-        "date": "2026-11-16T06:38:09Z",
-        "page": "https://github.com/mattermost/desktop/releases/tag/v6.4.0",
+        "tag": "v6.4.1",
+        "date": "2026-12-03T07:28:45Z",
+        "page": "https://github.com/mattermost/desktop/releases/tag/v6.4.1",
         "files": [
           {
             "arch": "x64",
             "kind": "msi",
-            "name": "mattermost-desktop-6.4.0-win-x64.msi",
+            "name": "mattermost-desktop-6.4.1-win-x64.msi",
             "size": 132722688,
-            "url": "https://github.com/mattermost/desktop/releases/download/v6.4.0/mattermost-desktop-6.4.0-win-x64.msi",
-            "sha256": "6e08729149e88091fa79bf29b41ba550f2727e89d6d4e7bc99e2ddc275d9b98b"
+            "url": "https://github.com/mattermost/desktop/releases/download/v6.4.1/mattermost-desktop-6.4.1-win-x64.msi",
+            "sha256": "ead655b5a4968b5aeaeb767576de1fd9db30983b403ab2999623640ba031177f"
           },
           {
             "arch": "arm64",
             "kind": "msi",
-            "name": "mattermost-desktop-6.4.0-win-arm64.msi",
-            "size": 127254528,
-            "url": "https://github.com/mattermost/desktop/releases/download/v6.4.0/mattermost-desktop-6.4.0-win-arm64.msi",
-            "sha256": "9dfda9f7a1c8a91b29fb0d7996f55720d1f9b4344dbfcb92efc70aa4fde138da"
+            "name": "mattermost-desktop-6.4.1-win-arm64.msi",
+            "size": 127262720,
+            "url": "https://github.com/mattermost/desktop/releases/download/v6.4.1/mattermost-desktop-6.4.1-win-arm64.msi",
+            "sha256": "9ea329acf75482c16fd03c9969e790495c6fb751a07c1a6cb35e6c17a58cac58"
           },
           {
             "arch": "x64",
             "kind": "zip",
-            "name": "mattermost-desktop-6.4.0-win-x64.zip",
-            "size": 159402597,
-            "url": "https://github.com/mattermost/desktop/releases/download/v6.4.0/mattermost-desktop-6.4.0-win-x64.zip",
-            "sha256": "78e023936580317b0f13548b1db626da2595b366258533224ce035fa8fb8df46"
+            "name": "mattermost-desktop-6.4.1-win-x64.zip",
+            "size": 159403747,
+            "url": "https://github.com/mattermost/desktop/releases/download/v6.4.1/mattermost-desktop-6.4.1-win-x64.zip",
+            "sha256": "d109d1cdb0ba6fa4ef6290496590a7e82a4db57ad421daea2d4de5164d1d8c33"
           },
           {
             "arch": "arm64",
             "kind": "zip",
-            "name": "mattermost-desktop-6.4.0-win-arm64.zip",
-            "size": 157359402,
-            "url": "https://github.com/mattermost/desktop/releases/download/v6.4.0/mattermost-desktop-6.4.0-win-arm64.zip",
-            "sha256": "a55436d6f8fcaf61940840770a53949d003572c6207d11eb4239b94a0d0dca79"
+            "name": "mattermost-desktop-6.4.1-win-arm64.zip",
+            "size": 157360019,
+            "url": "https://github.com/mattermost/desktop/releases/download/v6.4.1/mattermost-desktop-6.4.1-win-arm64.zip",
+            "sha256": "d3fcd7712650d0f089ad4c662b5fd09251d73eafcdd43d06ab8cbfd7593955a7"
           }
         ]
       },
       "linux": {
-        "tag": "v6.4.0",
-        "date": "2026-11-16T06:38:09Z",
-        "page": "https://github.com/mattermost/desktop/releases/tag/v6.4.0",
+        "tag": "v6.4.1",
+        "date": "2026-12-03T07:28:45Z",
+        "page": "https://github.com/mattermost/desktop/releases/tag/v6.4.1",
         "files": [
           {
             "arch": "arm64",
             "kind": "appimage",
-            "name": "mattermost-desktop-6.4.0-linux-arm64.AppImage",
-            "size": 133978540,
-            "url": "https://github.com/mattermost/desktop/releases/download/v6.4.0/mattermost-desktop-6.4.0-linux-arm64.AppImage",
-            "sha256": "4e304dbd3c0297e225c95885241b5c1239eaaf5513c1067605ff3257ffff71f9"
+            "name": "mattermost-desktop-6.4.1-linux-arm64.AppImage",
+            "size": 133978347,
+            "url": "https://github.com/mattermost/desktop/releases/download/v6.4.1/mattermost-desktop-6.4.1-linux-arm64.AppImage",
+            "sha256": "a1329f2d002e8f5486b5ec674d1b1181e32fb2afbd351956cd2dd2f74cc9b1b7"
           },
           {
             "arch": "x64",
             "kind": "appimage",
-            "name": "mattermost-desktop-6.4.0-linux-x86_64.AppImage",
-            "size": 132739769,
-            "url": "https://github.com/mattermost/desktop/releases/download/v6.4.0/mattermost-desktop-6.4.0-linux-x86_64.AppImage",
-            "sha256": "398d98677b0f5d94c65394a07ea5c8f74436ce2058a97da6cdeb9a0b85ff882c"
+            "name": "mattermost-desktop-6.4.1-linux-x86_64.AppImage",
+            "size": 132739416,
+            "url": "https://github.com/mattermost/desktop/releases/download/v6.4.1/mattermost-desktop-6.4.1-linux-x86_64.AppImage",
+            "sha256": "8b6d3c1be09612ef781b57d6cde604db4eecdbc4767b2404da05676612e647d5"
           },
           {
             "arch": "x64",
             "kind": "deb",
-            "name": "mattermost-desktop_6.4.0-1_amd64.deb",
-            "size": 106859748,
-            "url": "https://github.com/mattermost/desktop/releases/download/v6.4.0/mattermost-desktop_6.4.0-1_amd64.deb",
-            "sha256": "8724b25e13563bc6d952e125ded2a65d809818199627ebb5ef4b1daf83ab5b80"
+            "name": "mattermost-desktop_6.4.1-1_amd64.deb",
+            "size": 107154220,
+            "url": "https://github.com/mattermost/desktop/releases/download/v6.4.1/mattermost-desktop_6.4.1-1_amd64.deb",
+            "sha256": "8a9e572de5db10f613732babe3fb7974006989f07cea1fb6170b30840fdf35ba"
           },
           {
             "arch": "arm64",
             "kind": "deb",
-            "name": "mattermost-desktop_6.4.0-1_arm64.deb",
-            "size": 101759348,
-            "url": "https://github.com/mattermost/desktop/releases/download/v6.4.0/mattermost-desktop_6.4.0-1_arm64.deb",
-            "sha256": "72bcade7e405848d5ca5ca29d6a77ed60ba4ff207e9447d14a48e4e3fa7a3c3f"
+            "name": "mattermost-desktop_6.4.1-1_arm64.deb",
+            "size": 102061292,
+            "url": "https://github.com/mattermost/desktop/releases/download/v6.4.1/mattermost-desktop_6.4.1-1_arm64.deb",
+            "sha256": "d84812d6b6d1309a8de5b86a54e04e49dbad362173f64678f3d6f26dedbfb2c1"
           },
           {
             "arch": "x64",
             "kind": "rpm",
-            "name": "mattermost-desktop-6.4.0-linux-x86_64.rpm",
-            "size": 94310501,
-            "url": "https://github.com/mattermost/desktop/releases/download/v6.4.0/mattermost-desktop-6.4.0-linux-x86_64.rpm",
-            "sha256": "81a7a3908521bc0ddb3b946c4394b216c9fd6fbc7ead0a4e21c7a488ddfec2ea"
+            "name": "mattermost-desktop-6.4.1-linux-x86_64.rpm",
+            "size": 94288013,
+            "url": "https://github.com/mattermost/desktop/releases/download/v6.4.1/mattermost-desktop-6.4.1-linux-x86_64.rpm",
+            "sha256": "24d533a1c2da4fb6080d7983b488e947522720070f6687e7926b89579181b7a5"
           },
           {
             "arch": "arm64",
             "kind": "rpm",
-            "name": "mattermost-desktop-6.4.0-linux-aarch64.rpm",
-            "size": 89305701,
-            "url": "https://github.com/mattermost/desktop/releases/download/v6.4.0/mattermost-desktop-6.4.0-linux-aarch64.rpm",
-            "sha256": "66ab71f3e7975e3dec4e5e0573a2ebb9d5bda8351ccc1ea136f202fb345aad7c"
+            "name": "mattermost-desktop-6.4.1-linux-aarch64.rpm",
+            "size": 89283101,
+            "url": "https://github.com/mattermost/desktop/releases/download/v6.4.1/mattermost-desktop-6.4.1-linux-aarch64.rpm",
+            "sha256": "767893a0c634a8603716764635bdd52bc335fc11629e85ee96f52b27a8bbb765"
           }
         ]
       }
@@ -2306,6 +2306,21 @@
       }
     },
     "mullvad/mullvadvpn-app": {
+      "android": {
+        "tag": "android/2026.13",
+        "date": "2026-12-03T14:22:02Z",
+        "page": "https://github.com/mullvad/mullvadvpn-app/releases/tag/android/2026.13",
+        "files": [
+          {
+            "arch": "any",
+            "kind": "apk",
+            "name": "MullvadVPN-2026.13.apk",
+            "size": 40915294,
+            "url": "https://github.com/mullvad/mullvadvpn-app/releases/download/android/2026.13/MullvadVPN-2026.13.apk",
+            "sha256": "f951c950c4b71f0c95521528a8389f11c2b38c1cff7719fd1ef6bc718ca052a3"
+          }
+        ]
+      },
       "mac": {
         "tag": "2026.6",
         "date": "2026-11-25T08:55:08Z",
@@ -2452,21 +2467,6 @@
             "size": 91777989,
             "url": "https://github.com/mullvad/mullvadvpn-app/releases/download/2026.6/MullvadVPN-2026.6_aarch64.rpm",
             "sha256": "60def0d49808baafcf62a7a177b8c6a9d00f6db15d7cdcd7a0d694df8e20fed6"
-          }
-        ]
-      },
-      "android": {
-        "tag": "android/2026.12",
-        "date": "2026-09-30T14:32:59Z",
-        "page": "https://github.com/mullvad/mullvadvpn-app/releases/tag/android/2026.12",
-        "files": [
-          {
-            "arch": "any",
-            "kind": "apk",
-            "name": "MullvadVPN-2026.12.apk",
-            "size": 39008494,
-            "url": "https://github.com/mullvad/mullvadvpn-app/releases/download/android/2026.12/MullvadVPN-2026.12.apk",
-            "sha256": "0ad70b89b2b48bb0b1ae29115eee57d75277ffeccf95a0d3db98945d740a6d9e"
           }
         ]
       }
@@ -2818,17 +2818,17 @@
     },
     "organicmaps/organicmaps": {
       "android": {
-        "tag": "2026.11.11-39-android",
-        "date": "2026-11-11T22:19:00Z",
-        "page": "https://github.com/organicmaps/organicmaps/releases/tag/2026.11.11-39-android",
+        "tag": "2026.12.02-5-android",
+        "date": "2026-12-02T23:48:55Z",
+        "page": "https://github.com/organicmaps/organicmaps/releases/tag/2026.12.02-5-android",
         "files": [
           {
             "arch": "any",
             "kind": "apk",
-            "name": "OrganicMaps-26111139-web-release.apk",
-            "size": 65750108,
-            "url": "https://github.com/organicmaps/organicmaps/releases/download/2026.11.11-39-android/OrganicMaps-26111139-web-release.apk",
-            "sha256": "9dacaec3125d65ab03d803a7285a6ce14211c3a50921defbf78a98f643cbe7d5"
+            "name": "OrganicMaps-26120205-web-release.apk",
+            "size": 66071726,
+            "url": "https://github.com/organicmaps/organicmaps/releases/download/2026.12.02-5-android/OrganicMaps-26120205-web-release.apk",
+            "sha256": "d2cf20e0d4b8b092f7a9fbc693359e41cf4eae48da2b62ee3fdc0d1d38a1f010"
           }
         ]
       }
@@ -3549,111 +3549,111 @@
     },
     "storytold/vectorcraft": {
       "mac": {
-        "tag": "v0.25.1",
-        "date": "2026-11-30T22:27:23Z",
-        "page": "https://github.com/storytold/vectorcraft/releases/tag/v0.25.1",
+        "tag": "v0.25.2",
+        "date": "2026-12-03T07:42:27Z",
+        "page": "https://github.com/storytold/vectorcraft/releases/tag/v0.25.2",
         "files": [
           {
             "arch": "universal",
             "kind": "dmg",
-            "name": "vectorcraft-0.25.1-macos-universal.dmg",
-            "size": 295092536,
-            "url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.1/vectorcraft-0.25.1-macos-universal.dmg",
-            "sha256": "1f6e1e0a9fb894c7653aceb1e9d84ac9cd31b46fcf4d1c6f7f4e10b203c7d13b"
+            "name": "vectorcraft-0.25.2-macos-universal.dmg",
+            "size": 295301754,
+            "url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/vectorcraft-0.25.2-macos-universal.dmg",
+            "sha256": "b19f14d4a61b930f235dee7f519e73d0efd476a261183691e58afdff9e1f2221"
           }
         ]
       },
       "win": {
-        "tag": "v0.25.1",
-        "date": "2026-11-30T22:27:23Z",
-        "page": "https://github.com/storytold/vectorcraft/releases/tag/v0.25.1",
+        "tag": "v0.25.2",
+        "date": "2026-12-03T07:42:27Z",
+        "page": "https://github.com/storytold/vectorcraft/releases/tag/v0.25.2",
         "files": [
           {
             "arch": "x64",
             "kind": "msi",
-            "name": "vectorcraft-0.25.1-windows-x64.msi",
-            "size": 184864768,
-            "url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.1/vectorcraft-0.25.1-windows-x64.msi",
-            "sha256": "68785bcf89405568fe6762124a3a359063706a7c5ab4f74c36238ea6027fb525"
+            "name": "vectorcraft-0.25.2-windows-x64.msi",
+            "size": 185028608,
+            "url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/vectorcraft-0.25.2-windows-x64.msi",
+            "sha256": "cf2aee1b1b611b4503a5c4dc5f4791d4c0067c53429bf3288918a53fb0e01320"
           },
           {
             "arch": "arm64",
             "kind": "msi",
-            "name": "vectorcraft-0.25.1-windows-arm64.msi",
-            "size": 169963520,
-            "url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.1/vectorcraft-0.25.1-windows-arm64.msi",
-            "sha256": "a5aa06826c0d92c3cc6ad3a86e9716460f8c3b32ba958d2a36ad388fb3231e13"
+            "name": "vectorcraft-0.25.2-windows-arm64.msi",
+            "size": 170135552,
+            "url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/vectorcraft-0.25.2-windows-arm64.msi",
+            "sha256": "f924767363ad58ab417250ee998ad18b9f5903ca0d3ead23c2cb6748926636a4"
           },
           {
             "arch": "x64",
             "kind": "zip",
-            "name": "vectorcraft-0.25.1-windows-x64-portable.zip",
-            "size": 240486244,
-            "url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.1/vectorcraft-0.25.1-windows-x64-portable.zip",
-            "sha256": "2b9249c9deec9a300b626adb2a9aede38d83da51439c92c0f3da28e6c1cacd52"
+            "name": "vectorcraft-0.25.2-windows-x64-portable.zip",
+            "size": 240676409,
+            "url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/vectorcraft-0.25.2-windows-x64-portable.zip",
+            "sha256": "f54a1d01ec29655173078e9632f239d7349ba5a1965531bb2ed06c0e414486fe"
           },
           {
             "arch": "arm64",
             "kind": "zip",
-            "name": "vectorcraft-0.25.1-windows-arm64-portable.zip",
-            "size": 224847089,
-            "url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.1/vectorcraft-0.25.1-windows-arm64-portable.zip",
-            "sha256": "d47ef63f62c66cc98316327a77822b8b5fa5cafc1fcf64b7b2886c745b466dd4"
+            "name": "vectorcraft-0.25.2-windows-arm64-portable.zip",
+            "size": 225014172,
+            "url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/vectorcraft-0.25.2-windows-arm64-portable.zip",
+            "sha256": "70b702d205cae659e25ca017956ce9b45a2f404b34fb2a0370c98974c86e6ecb"
           }
         ]
       },
       "linux": {
-        "tag": "v0.25.1",
-        "date": "2026-11-30T22:27:23Z",
-        "page": "https://github.com/storytold/vectorcraft/releases/tag/v0.25.1",
+        "tag": "v0.25.2",
+        "date": "2026-12-03T07:42:27Z",
+        "page": "https://github.com/storytold/vectorcraft/releases/tag/v0.25.2",
         "files": [
           {
             "arch": "x64",
             "kind": "appimage",
-            "name": "vectorcraft-0.25.1-linux-x86_64.AppImage",
-            "size": 212322808,
-            "url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.1/vectorcraft-0.25.1-linux-x86_64.AppImage",
-            "sha256": "a2cb8594bd7f5bbaeb74b39b4a365561027cacdb86b1275ccc7121cebcf7fef4"
+            "name": "vectorcraft-0.25.2-linux-x86_64.AppImage",
+            "size": 212605432,
+            "url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/vectorcraft-0.25.2-linux-x86_64.AppImage",
+            "sha256": "2a20e8d87f79cce96b26d1edef3e5eef44aafa5a687b5db42975dd4465dce539"
           },
           {
             "arch": "arm64",
             "kind": "appimage",
-            "name": "vectorcraft-0.25.1-linux-aarch64.AppImage",
-            "size": 202144264,
-            "url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.1/vectorcraft-0.25.1-linux-aarch64.AppImage",
-            "sha256": "646b6e3f15d865ea79c3b2406f88338e1a540cc08ae065e247c9177b4432baec"
+            "name": "vectorcraft-0.25.2-linux-aarch64.AppImage",
+            "size": 202295816,
+            "url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/vectorcraft-0.25.2-linux-aarch64.AppImage",
+            "sha256": "92bdb02021787a9d75798feb818900d355e21a98afa08d36d32a9d5c519034c7"
           },
           {
             "arch": "x64",
             "kind": "deb",
-            "name": "vectorcraft-0.25.1-linux-x86_64.deb",
-            "size": 232208060,
-            "url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.1/vectorcraft-0.25.1-linux-x86_64.deb",
-            "sha256": "17e8b85c3802245d0083a4a92664b59e315dc81cca6d2f0b5f6dffad30d8359d"
+            "name": "vectorcraft-0.25.2-linux-x86_64.deb",
+            "size": 232353668,
+            "url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/vectorcraft-0.25.2-linux-x86_64.deb",
+            "sha256": "07be8e6ffd83860344ceccbfe59eec3f1c5cb47cd98b1a7ede49ee8bf22d0f26"
           },
           {
             "arch": "arm64",
             "kind": "deb",
-            "name": "vectorcraft-0.25.1-linux-aarch64.deb",
-            "size": 224625484,
-            "url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.1/vectorcraft-0.25.1-linux-aarch64.deb",
-            "sha256": "fe1825cacedac699e42570c31ac7d6ceae9cf79d64ffa899151199bbb70c2b9f"
+            "name": "vectorcraft-0.25.2-linux-aarch64.deb",
+            "size": 224804658,
+            "url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/vectorcraft-0.25.2-linux-aarch64.deb",
+            "sha256": "82fa0c9215da4f4e564383383a73262af4724425d5d2a473ba29a627977d35f0"
           },
           {
             "arch": "x64",
             "kind": "rpm",
-            "name": "vectorcraft-0.25.1-linux-x86_64.rpm",
-            "size": 230503588,
-            "url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.1/vectorcraft-0.25.1-linux-x86_64.rpm",
-            "sha256": "b5441f1cff35e2528d0fd0d169b4491cc9901e1c6f59895504b1520a7756d3d9"
+            "name": "vectorcraft-0.25.2-linux-x86_64.rpm",
+            "size": 230644601,
+            "url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/vectorcraft-0.25.2-linux-x86_64.rpm",
+            "sha256": "aeca19017df6b8770fef39bbd9ddd1a1fde1c9ebfd624d8156b5570ff9584a2e"
           },
           {
             "arch": "arm64",
             "kind": "rpm",
-            "name": "vectorcraft-0.25.1-linux-aarch64.rpm",
-            "size": 222252756,
-            "url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.1/vectorcraft-0.25.1-linux-aarch64.rpm",
-            "sha256": "5fa3e04a9a2671d2a49f29e4c7b91f80cd6b2e2a9fffbeca9bd82f2bd40e7282"
+            "name": "vectorcraft-0.25.2-linux-aarch64.rpm",
+            "size": 222410978,
+            "url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.2/vectorcraft-0.25.2-linux-aarch64.rpm",
+            "sha256": "d55bb6311eaa166148f7bf1c98c020adfe874a6b29174f6c984758336fd59dc1"
           }
         ]
       }
@@ -4262,7 +4262,7 @@
       "cat": "dev",
       "repo": "dbeaver/dbeaver",
       "lic": "Apache-2.0",
-      "stars": 52606,
+      "stars": 52617,
       "glyph": "code",
       "c": [
         "#4AA8FF",
@@ -4273,7 +4273,7 @@
       "os": "mwl",
       "issue": 5,
       "addedAt": "2026-10-26T15:15:07.055Z",
-      "checkedAt": "2026-12-02T17:30:05.911Z"
+      "checkedAt": "2026-12-03T19:34:58.102Z"
     }
   ],
   "candidates": [],
