@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-04T10:17:12.813Z",
+  "updated": "2026-12-04T19:45:04.190Z",
   "home": "NickGBar/VibeMarket",
   "rules": {
     "votesNeeded": 3,
@@ -13,72 +13,72 @@
     "reportsToHide": 3
   },
   "stars": {
-    "00-Evan/shattered-pixel-dungeon": 6918,
-    "ankitects/anki": 33234,
-    "Anuken/Mindustry": 30048,
-    "AppFlowy-IO/AppFlowy": 79939,
-    "audacity/audacity": 19244,
+    "00-Evan/shattered-pixel-dungeon": 6920,
+    "ankitects/anki": 33248,
+    "Anuken/Mindustry": 30052,
+    "AppFlowy-IO/AppFlowy": 79959,
+    "audacity/audacity": 19249,
     "AUTOMATIC1111/stable-diffusion-webui": 165415,
     "bitwarden/clients": 14375,
-    "blender/blender": 23015,
-    "Comfy-Org/ComfyUI": 149887,
-    "dbeaver/dbeaver": 52620,
-    "ente/ente": 30791,
-    "excalidraw/excalidraw": 136887,
-    "FreeTubeApp/FreeTube": 22629,
-    "ggml-org/llama.cpp": 137230,
-    "ggml-org/whisper.cpp": 55871,
+    "blender/blender": 23035,
+    "Comfy-Org/ComfyUI": 149937,
+    "dbeaver/dbeaver": 52622,
+    "ente/ente": 30797,
+    "excalidraw/excalidraw": 136904,
+    "FreeTubeApp/FreeTube": 22631,
+    "ggml-org/llama.cpp": 137292,
+    "ggml-org/whisper.cpp": 55893,
     "GNOME/gimp": 6641,
-    "godotengine/godot": 121440,
-    "HandBrake/HandBrake": 25235,
-    "HeliBorg/HeliBoard": 6748,
-    "immich-app/immich": 120844,
-    "ImranR98/Obtainium": 22249,
-    "inkscape/inkscape": 4180,
-    "janhq/jan": 46398,
-    "jellyfin/jellyfin": 60044,
-    "jesseduffield/lazygit": 84295,
-    "jgraph/drawio-desktop": 64276,
+    "godotengine/godot": 121478,
+    "HandBrake/HandBrake": 25238,
+    "HeliBorg/HeliBoard": 6751,
+    "immich-app/immich": 120871,
+    "ImranR98/Obtainium": 22265,
+    "inkscape/inkscape": 4181,
+    "janhq/jan": 46415,
+    "jellyfin/jellyfin": 60051,
+    "jesseduffield/lazygit": 84310,
+    "jgraph/drawio-desktop": 64283,
     "jitsi/jitsi-meet-electron": 1639,
-    "KDE/krita": 10865,
-    "keepassxreboot/keepassxc": 30374,
-    "laurent22/joplin": 57466,
-    "LibreOffice/core": 4733,
-    "localsend/localsend": 102169,
-    "logseq/logseq": 45785,
-    "luanti-org/luanti": 13928,
-    "mattermost/desktop": 2293,
-    "mltframework/shotcut": 15862,
-    "mpv-player/mpv": 38427,
-    "mullvad/mullvadvpn-app": 7838,
-    "neovim/neovim": 104222,
-    "nomic-ai/gpt4all": 77334,
-    "notepad-plus-plus/notepad-plus-plus": 30059,
-    "obsproject/obs-studio": 80486,
-    "ollama/ollama": 189070,
-    "OpenTTD/OpenTTD": 8558,
+    "KDE/krita": 10868,
+    "keepassxreboot/keepassxc": 30390,
+    "laurent22/joplin": 57469,
+    "LibreOffice/core": 4734,
+    "localsend/localsend": 102224,
+    "logseq/logseq": 45789,
+    "luanti-org/luanti": 13931,
+    "mattermost/desktop": 2294,
+    "mltframework/shotcut": 15863,
+    "mpv-player/mpv": 38438,
+    "mullvad/mullvadvpn-app": 7840,
+    "neovim/neovim": 104248,
+    "nomic-ai/gpt4all": 77332,
+    "notepad-plus-plus/notepad-plus-plus": 30063,
+    "obsproject/obs-studio": 80501,
+    "ollama/ollama": 189124,
+    "OpenTTD/OpenTTD": 8560,
     "organicmaps/organicmaps": 16246,
-    "penpot/penpot": 63136,
-    "PintaProject/Pinta": 4164,
-    "signalapp/Signal-Desktop": 16768,
-    "storytold/designcraft": 5492,
-    "storytold/effectcraft": 9529,
-    "storytold/filmcraft": 19467,
-    "storytold/lightcraft": 16700,
-    "storytold/pdfcraft": 22511,
-    "storytold/photocraft": 82923,
-    "storytold/vectorcraft": 12315,
-    "super-productivity/super-productivity": 24336,
-    "supertuxkart/stk-code": 5506,
-    "syncthing/syncthing": 91277,
-    "tauri-apps/tauri": 113523,
-    "TeamNewPipe/NewPipe": 41124,
+    "penpot/penpot": 63152,
+    "PintaProject/Pinta": 4166,
+    "signalapp/Signal-Desktop": 16769,
+    "storytold/designcraft": 5499,
+    "storytold/effectcraft": 9540,
+    "storytold/filmcraft": 19481,
+    "storytold/lightcraft": 16714,
+    "storytold/pdfcraft": 22530,
+    "storytold/photocraft": 82966,
+    "storytold/vectorcraft": 12319,
+    "super-productivity/super-productivity": 24348,
+    "supertuxkart/stk-code": 5509,
+    "syncthing/syncthing": 91292,
+    "tauri-apps/tauri": 113531,
+    "TeamNewPipe/NewPipe": 41131,
     "thunderbird/thunderbird-android": 14338,
-    "ungoogled-software/ungoogled-chromium": 28423,
-    "videolan/vlc": 20689,
-    "VSCodium/vscodium": 34389,
-    "wesnoth/wesnoth": 7016,
-    "zed-industries/zed": 96369
+    "ungoogled-software/ungoogled-chromium": 28426,
+    "videolan/vlc": 20694,
+    "VSCodium/vscodium": 34400,
+    "wesnoth/wesnoth": 7017,
+    "zed-industries/zed": 96389
   },
   "downloads": {
     "00-Evan/shattered-pixel-dungeon": {
@@ -1808,134 +1808,134 @@
     },
     "logseq/logseq": {
       "mac": {
-        "tag": "2.0.3",
-        "date": "2026-12-03T12:39:10Z",
-        "page": "https://github.com/logseq/logseq/releases/tag/2.0.3",
+        "tag": "2.0.4",
+        "date": "2026-12-04T15:04:03Z",
+        "page": "https://github.com/logseq/logseq/releases/tag/2.0.4",
         "files": [
           {
             "arch": "arm64",
             "kind": "dmg",
-            "name": "Logseq-darwin-arm64-2.0.3.dmg",
-            "size": 181169533,
-            "url": "https://github.com/logseq/logseq/releases/download/2.0.3/Logseq-darwin-arm64-2.0.3.dmg",
-            "sha256": "8c60691da32234584d503d99aebcbc1bd2e606244f2cefc1bcf43c1c4e26dc79"
+            "name": "Logseq-darwin-arm64-2.0.4.dmg",
+            "size": 181463206,
+            "url": "https://github.com/logseq/logseq/releases/download/2.0.4/Logseq-darwin-arm64-2.0.4.dmg",
+            "sha256": "6e91d3d1d6a4700319453cf9e91c641fbda841ed556e111a1d8c7f6a37540693"
           },
           {
             "arch": "x64",
             "kind": "dmg",
-            "name": "Logseq-darwin-x64-2.0.3.dmg",
-            "size": 173526274,
-            "url": "https://github.com/logseq/logseq/releases/download/2.0.3/Logseq-darwin-x64-2.0.3.dmg",
-            "sha256": "54c8ebe48967b56fa9fe4faef258c089a3952e1aec87f23b55458b6d72f179bf"
+            "name": "Logseq-darwin-x64-2.0.4.dmg",
+            "size": 173678984,
+            "url": "https://github.com/logseq/logseq/releases/download/2.0.4/Logseq-darwin-x64-2.0.4.dmg",
+            "sha256": "14b31edcf0bb2fdc098c0f7f9a6941a2fc7f4ec99fae9300ba835ecc3f232aec"
           },
           {
             "arch": "arm64",
             "kind": "zip",
-            "name": "Logseq-darwin-arm64-2.0.3.zip",
-            "size": 175328387,
-            "url": "https://github.com/logseq/logseq/releases/download/2.0.3/Logseq-darwin-arm64-2.0.3.zip",
-            "sha256": "f920605f2cde6ac54bbc4803c2fa6b3a6a60f5f2ef2c25adc853af7c7392b426"
+            "name": "Logseq-darwin-arm64-2.0.4.zip",
+            "size": 175449937,
+            "url": "https://github.com/logseq/logseq/releases/download/2.0.4/Logseq-darwin-arm64-2.0.4.zip",
+            "sha256": "dc06efe8840377d4ce2d96a11acb7409d09b36323a01d9c9056e3b0abbfa365e"
           },
           {
             "arch": "x64",
             "kind": "zip",
-            "name": "Logseq-darwin-x64-2.0.3.zip",
-            "size": 167748067,
-            "url": "https://github.com/logseq/logseq/releases/download/2.0.3/Logseq-darwin-x64-2.0.3.zip",
-            "sha256": "9a61d7c682750f6f436a38a0efbc4734bf779f3ca3584d98e1e7922654c34304"
+            "name": "Logseq-darwin-x64-2.0.4.zip",
+            "size": 167869591,
+            "url": "https://github.com/logseq/logseq/releases/download/2.0.4/Logseq-darwin-x64-2.0.4.zip",
+            "sha256": "72c3cf2b97f53dd629c8e6b58898e75691057d2e29beb47d507cdfd31e3ec7b4"
           }
         ]
       },
       "win": {
-        "tag": "2.0.3",
-        "date": "2026-12-03T12:39:10Z",
-        "page": "https://github.com/logseq/logseq/releases/tag/2.0.3",
+        "tag": "2.0.4",
+        "date": "2026-12-04T15:04:03Z",
+        "page": "https://github.com/logseq/logseq/releases/tag/2.0.4",
         "files": [
           {
             "arch": "x64",
             "kind": "exe",
-            "name": "Logseq-win-x64-2.0.3-nsis.exe",
-            "size": 156778264,
-            "url": "https://github.com/logseq/logseq/releases/download/2.0.3/Logseq-win-x64-2.0.3-nsis.exe",
-            "sha256": "a0a8a801f57440467ff8a4135ad7492da8887c5cf4e2566180b1433ddf135ba8"
+            "name": "Logseq-win-x64-2.0.4-nsis.exe",
+            "size": 156858056,
+            "url": "https://github.com/logseq/logseq/releases/download/2.0.4/Logseq-win-x64-2.0.4-nsis.exe",
+            "sha256": "06e958c0f3b493dfdbcb58307bc80151bee0f63ddb05415c1968ec7ad69021be"
           },
           {
             "arch": "arm64",
             "kind": "exe",
-            "name": "Logseq-win-arm64-2.0.3-nsis.exe",
-            "size": 151907952,
-            "url": "https://github.com/logseq/logseq/releases/download/2.0.3/Logseq-win-arm64-2.0.3-nsis.exe",
-            "sha256": "dd8c255102a0177a548c3588e2629ae67a2e89fdf7f9d1593a87c43f82ac90ee"
+            "name": "Logseq-win-arm64-2.0.4-nsis.exe",
+            "size": 151987768,
+            "url": "https://github.com/logseq/logseq/releases/download/2.0.4/Logseq-win-arm64-2.0.4-nsis.exe",
+            "sha256": "c01b47a0f9583495e989b6c477b84d52388bb079f98248fdd645da213dd08cf3"
           },
           {
             "arch": "x64",
             "kind": "zip",
-            "name": "Logseq-win-x64-2.0.3.zip",
-            "size": 201292485,
-            "url": "https://github.com/logseq/logseq/releases/download/2.0.3/Logseq-win-x64-2.0.3.zip",
-            "sha256": "52448cfb508d8a1fe393437485744c398420cb21631782ec3599afd57936861a"
+            "name": "Logseq-win-x64-2.0.4.zip",
+            "size": 201414794,
+            "url": "https://github.com/logseq/logseq/releases/download/2.0.4/Logseq-win-x64-2.0.4.zip",
+            "sha256": "13fc81b1f1f298a9135d67c19ca30431b88e26b88ca8becadb1bceaafcbe39d2"
           },
           {
             "arch": "arm64",
             "kind": "zip",
-            "name": "Logseq-win-arm64-2.0.3.zip",
-            "size": 199870352,
-            "url": "https://github.com/logseq/logseq/releases/download/2.0.3/Logseq-win-arm64-2.0.3.zip",
-            "sha256": "936086797452632efa676792b77fb2d3207f23e59fc3b83da1daeb636773e3fe"
+            "name": "Logseq-win-arm64-2.0.4.zip",
+            "size": 199992671,
+            "url": "https://github.com/logseq/logseq/releases/download/2.0.4/Logseq-win-arm64-2.0.4.zip",
+            "sha256": "39890ea6c806d91f16b567c2137a5a08bc496c6ed37f7e9973bef311d5c14791"
           }
         ]
       },
       "linux": {
-        "tag": "2.0.3",
-        "date": "2026-12-03T12:39:10Z",
-        "page": "https://github.com/logseq/logseq/releases/tag/2.0.3",
+        "tag": "2.0.4",
+        "date": "2026-12-04T15:04:03Z",
+        "page": "https://github.com/logseq/logseq/releases/tag/2.0.4",
         "files": [
           {
             "arch": "arm64",
             "kind": "appimage",
-            "name": "Logseq-linux-arm64-2.0.3.AppImage",
-            "size": 182663608,
-            "url": "https://github.com/logseq/logseq/releases/download/2.0.3/Logseq-linux-arm64-2.0.3.AppImage",
-            "sha256": "8092101de574fbcd4e4a631f12f845e472dd32a920940eb0688045450e3aa36a"
+            "name": "Logseq-linux-arm64-2.0.4.AppImage",
+            "size": 182756396,
+            "url": "https://github.com/logseq/logseq/releases/download/2.0.4/Logseq-linux-arm64-2.0.4.AppImage",
+            "sha256": "b3e367704ba315bba0c14f44ba3a9b6f6e10138408ff2c0a7930d5e15266d62e"
           },
           {
             "arch": "x64",
             "kind": "appimage",
-            "name": "Logseq-linux-x86_64-2.0.3.AppImage",
-            "size": 182213887,
-            "url": "https://github.com/logseq/logseq/releases/download/2.0.3/Logseq-linux-x86_64-2.0.3.AppImage",
-            "sha256": "d01f5dfc0c0eda998e4b9ce3affc12495735c52f26611dee5b530ca8c5b8d4ac"
+            "name": "Logseq-linux-x86_64-2.0.4.AppImage",
+            "size": 182306797,
+            "url": "https://github.com/logseq/logseq/releases/download/2.0.4/Logseq-linux-x86_64-2.0.4.AppImage",
+            "sha256": "3d470c2b8b765bcbc3632b0b8801f3f7b2a41511283aaa434cd92a9a95748c7b"
           },
           {
             "arch": "arm64",
             "kind": "zip",
-            "name": "Logseq-linux-arm64-2.0.3.zip",
-            "size": 186579976,
-            "url": "https://github.com/logseq/logseq/releases/download/2.0.3/Logseq-linux-arm64-2.0.3.zip",
-            "sha256": "e2f78fe9c5ef19dd9e51f4141c6d0e68a1e19ba58856510c5034aca8aeaa8d19"
+            "name": "Logseq-linux-arm64-2.0.4.zip",
+            "size": 186701527,
+            "url": "https://github.com/logseq/logseq/releases/download/2.0.4/Logseq-linux-arm64-2.0.4.zip",
+            "sha256": "6a835bb463ef075015cf33dcec4b0f508ccdcf5569b70bd2ef4e21bab50226a1"
           },
           {
             "arch": "x64",
             "kind": "zip",
-            "name": "Logseq-linux-x86_64-2.0.3.zip",
-            "size": 185435081,
-            "url": "https://github.com/logseq/logseq/releases/download/2.0.3/Logseq-linux-x86_64-2.0.3.zip",
-            "sha256": "7ddcd94ab916101a6c5552c412a1868a1da5e4a296a0a4ae38280b8030136fc5"
+            "name": "Logseq-linux-x86_64-2.0.4.zip",
+            "size": 185556632,
+            "url": "https://github.com/logseq/logseq/releases/download/2.0.4/Logseq-linux-x86_64-2.0.4.zip",
+            "sha256": "1d21cc4e15040813eb300f1e6be8a187561621a63fd7d9851b4e5763d145f39a"
           }
         ]
       },
       "android": {
-        "tag": "2.0.3",
-        "date": "2026-12-03T12:39:10Z",
-        "page": "https://github.com/logseq/logseq/releases/tag/2.0.3",
+        "tag": "2.0.4",
+        "date": "2026-12-04T15:04:03Z",
+        "page": "https://github.com/logseq/logseq/releases/tag/2.0.4",
         "files": [
           {
             "arch": "any",
             "kind": "apk",
-            "name": "Logseq-android-2.0.3.apk",
-            "size": 44579483,
-            "url": "https://github.com/logseq/logseq/releases/download/2.0.3/Logseq-android-2.0.3.apk",
-            "sha256": "a7f16354b8364933b9417d57ab93a0cb7e3e620fe893245aa2a91dc2d4bf8f14"
+            "name": "Logseq-android-2.0.4.apk",
+            "size": 44604059,
+            "url": "https://github.com/logseq/logseq/releases/download/2.0.4/Logseq-android-2.0.4.apk",
+            "sha256": "804d8e9cd8df8b0f08fbf6f2838c8ae0b9ba37849e51276191fa313b43c25094"
           }
         ]
       }
@@ -4262,7 +4262,7 @@
       "cat": "dev",
       "repo": "dbeaver/dbeaver",
       "lic": "Apache-2.0",
-      "stars": 52620,
+      "stars": 52622,
       "glyph": "code",
       "c": [
         "#4AA8FF",
@@ -4273,7 +4273,7 @@
       "os": "mwl",
       "issue": 5,
       "addedAt": "2026-10-26T15:15:07.055Z",
-      "checkedAt": "2026-12-03T19:34:58.102Z"
+      "checkedAt": "2026-12-04T19:45:04.190Z"
     }
   ],
   "candidates": [],
