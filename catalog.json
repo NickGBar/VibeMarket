@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-06T12:04:02.222Z",
+  "updated": "2026-12-06T20:38:07.921Z",
   "home": "NickGBar/VibeMarket",
   "rules": {
     "votesNeeded": 3,
@@ -13,72 +13,72 @@
     "reportsToHide": 3
   },
   "stars": {
-    "00-Evan/shattered-pixel-dungeon": 6928,
-    "ankitects/anki": 33292,
-    "Anuken/Mindustry": 30059,
-    "AppFlowy-IO/AppFlowy": 80037,
-    "audacity/audacity": 19261,
-    "AUTOMATIC1111/stable-diffusion-webui": 165410,
-    "bitwarden/clients": 14390,
-    "blender/blender": 23123,
-    "Comfy-Org/ComfyUI": 150177,
-    "dbeaver/dbeaver": 52632,
-    "ente/ente": 30873,
-    "excalidraw/excalidraw": 136977,
-    "FreeTubeApp/FreeTube": 22639,
-    "ggml-org/llama.cpp": 137821,
-    "ggml-org/whisper.cpp": 55947,
-    "GNOME/gimp": 6643,
-    "godotengine/godot": 121580,
-    "HandBrake/HandBrake": 25259,
-    "HeliBorg/HeliBoard": 6766,
-    "immich-app/immich": 120958,
-    "ImranR98/Obtainium": 22313,
-    "inkscape/inkscape": 4183,
-    "janhq/jan": 46485,
-    "jellyfin/jellyfin": 60122,
-    "jesseduffield/lazygit": 84357,
-    "jgraph/drawio-desktop": 64299,
+    "00-Evan/shattered-pixel-dungeon": 6930,
+    "ankitects/anki": 33303,
+    "Anuken/Mindustry": 30063,
+    "AppFlowy-IO/AppFlowy": 80055,
+    "audacity/audacity": 19268,
+    "AUTOMATIC1111/stable-diffusion-webui": 165420,
+    "bitwarden/clients": 14393,
+    "blender/blender": 23140,
+    "Comfy-Org/ComfyUI": 150235,
+    "dbeaver/dbeaver": 52636,
+    "ente/ente": 30886,
+    "excalidraw/excalidraw": 137005,
+    "FreeTubeApp/FreeTube": 22643,
+    "ggml-org/llama.cpp": 137916,
+    "ggml-org/whisper.cpp": 55959,
+    "GNOME/gimp": 6645,
+    "godotengine/godot": 121600,
+    "HandBrake/HandBrake": 25264,
+    "HeliBorg/HeliBoard": 6770,
+    "immich-app/immich": 120992,
+    "ImranR98/Obtainium": 22334,
+    "inkscape/inkscape": 4186,
+    "janhq/jan": 46488,
+    "jellyfin/jellyfin": 60172,
+    "jesseduffield/lazygit": 84372,
+    "jgraph/drawio-desktop": 64300,
     "jitsi/jitsi-meet-electron": 1638,
-    "KDE/krita": 10881,
-    "keepassxreboot/keepassxc": 30432,
-    "laurent22/joplin": 57484,
+    "KDE/krita": 10884,
+    "keepassxreboot/keepassxc": 30433,
+    "laurent22/joplin": 57494,
     "LibreOffice/core": 4742,
-    "localsend/localsend": 102463,
-    "logseq/logseq": 45802,
-    "luanti-org/luanti": 13937,
+    "localsend/localsend": 102519,
+    "logseq/logseq": 45809,
+    "luanti-org/luanti": 13938,
     "mattermost/desktop": 2295,
-    "mltframework/shotcut": 15879,
-    "mpv-player/mpv": 38457,
-    "mullvad/mullvadvpn-app": 7846,
-    "neovim/neovim": 104301,
+    "mltframework/shotcut": 15882,
+    "mpv-player/mpv": 38468,
+    "mullvad/mullvadvpn-app": 7847,
+    "neovim/neovim": 104320,
     "nomic-ai/gpt4all": 77333,
-    "notepad-plus-plus/notepad-plus-plus": 30076,
-    "obsproject/obs-studio": 80581,
-    "ollama/ollama": 189330,
-    "OpenTTD/OpenTTD": 8563,
-    "organicmaps/organicmaps": 16254,
-    "penpot/penpot": 63212,
-    "PintaProject/Pinta": 4170,
-    "signalapp/Signal-Desktop": 16774,
-    "storytold/designcraft": 5512,
-    "storytold/effectcraft": 9593,
-    "storytold/filmcraft": 19549,
-    "storytold/lightcraft": 16758,
-    "storytold/pdfcraft": 22598,
-    "storytold/photocraft": 83258,
-    "storytold/vectorcraft": 12361,
-    "super-productivity/super-productivity": 24387,
-    "supertuxkart/stk-code": 5512,
-    "syncthing/syncthing": 91356,
-    "tauri-apps/tauri": 113597,
-    "TeamNewPipe/NewPipe": 41182,
+    "notepad-plus-plus/notepad-plus-plus": 30077,
+    "obsproject/obs-studio": 80622,
+    "ollama/ollama": 189376,
+    "OpenTTD/OpenTTD": 8567,
+    "organicmaps/organicmaps": 16257,
+    "penpot/penpot": 63227,
+    "PintaProject/Pinta": 4172,
+    "signalapp/Signal-Desktop": 16776,
+    "storytold/designcraft": 5519,
+    "storytold/effectcraft": 9601,
+    "storytold/filmcraft": 19570,
+    "storytold/lightcraft": 16772,
+    "storytold/pdfcraft": 22632,
+    "storytold/photocraft": 83329,
+    "storytold/vectorcraft": 12375,
+    "super-productivity/super-productivity": 24395,
+    "supertuxkart/stk-code": 5513,
+    "syncthing/syncthing": 91375,
+    "tauri-apps/tauri": 113637,
+    "TeamNewPipe/NewPipe": 41223,
     "thunderbird/thunderbird-android": 14350,
-    "ungoogled-software/ungoogled-chromium": 28432,
-    "videolan/vlc": 20720,
-    "VSCodium/vscodium": 34411,
-    "wesnoth/wesnoth": 7018,
-    "zed-industries/zed": 96454
+    "ungoogled-software/ungoogled-chromium": 28435,
+    "videolan/vlc": 20730,
+    "VSCodium/vscodium": 34415,
+    "wesnoth/wesnoth": 7019,
+    "zed-industries/zed": 96463
   },
   "downloads": {
     "00-Evan/shattered-pixel-dungeon": {
@@ -3660,134 +3660,134 @@
     },
     "super-productivity/super-productivity": {
       "mac": {
-        "tag": "v20.2.0",
-        "date": "2026-11-28T19:56:28Z",
-        "page": "https://github.com/super-productivity/super-productivity/releases/tag/v20.2.0",
+        "tag": "v20.3.2",
+        "date": "2026-12-06T13:04:37Z",
+        "page": "https://github.com/super-productivity/super-productivity/releases/tag/v20.3.2",
         "files": [
           {
             "arch": "universal",
             "kind": "dmg",
             "name": "superProductivity-universal.dmg",
-            "size": 250670000,
-            "url": "https://github.com/super-productivity/super-productivity/releases/download/v20.2.0/superProductivity-universal.dmg",
-            "sha256": "8d7a5280a06db1fbb1539b628635b49500616841620b92473bfb215100333db9"
+            "size": 250982748,
+            "url": "https://github.com/super-productivity/super-productivity/releases/download/v20.3.2/superProductivity-universal.dmg",
+            "sha256": "3968fc56eeb1618568e4d838fdb0e7ec37ab329e955ddd713b1f2e774586416a"
           },
           {
             "arch": "x64",
             "kind": "dmg",
             "name": "superProductivity-x64.dmg",
-            "size": 154326791,
-            "url": "https://github.com/super-productivity/super-productivity/releases/download/v20.2.0/superProductivity-x64.dmg",
-            "sha256": "c9b7c09345796c1bbb4688867b9e8511bbe9f78879cedeecad94281fa2e102ba"
+            "size": 154596925,
+            "url": "https://github.com/super-productivity/super-productivity/releases/download/v20.3.2/superProductivity-x64.dmg",
+            "sha256": "e940309c55d3a9ccbfcc1821249862aff2142d20fe4882229bfd12a360c8f884"
           },
           {
             "arch": "arm64",
             "kind": "dmg",
             "name": "superProductivity-arm64.dmg",
-            "size": 149020330,
-            "url": "https://github.com/super-productivity/super-productivity/releases/download/v20.2.0/superProductivity-arm64.dmg",
-            "sha256": "a7903af515c1edffdaf03e1a34b7c79c5580b460a986b47fe0f7c67f2f981de3"
+            "size": 149302896,
+            "url": "https://github.com/super-productivity/super-productivity/releases/download/v20.3.2/superProductivity-arm64.dmg",
+            "sha256": "40141028ad844ecf24836584bfcad7595b99bec3e4db174f8b062cc7db50103d"
           }
         ]
       },
       "win": {
-        "tag": "v20.2.0",
-        "date": "2026-11-28T19:56:28Z",
-        "page": "https://github.com/super-productivity/super-productivity/releases/tag/v20.2.0",
+        "tag": "v20.3.2",
+        "date": "2026-12-06T13:04:37Z",
+        "page": "https://github.com/super-productivity/super-productivity/releases/tag/v20.3.2",
         "files": [
-          {
-            "arch": "any",
-            "kind": "exe",
-            "name": "Super-Productivity-Setup.exe",
-            "size": 261884016,
-            "url": "https://github.com/super-productivity/super-productivity/releases/download/v20.2.0/Super-Productivity-Setup.exe",
-            "sha256": "bc6e4dda0aa10be93ad7014f49beb5673a29a2b42ad25e2341ec6c08e6c2b123"
-          },
           {
             "arch": "x64",
             "kind": "exe",
             "name": "Super-Productivity-Setup-x64.exe",
-            "size": 261884016,
-            "url": "https://github.com/super-productivity/super-productivity/releases/download/v20.2.0/Super-Productivity-Setup-x64.exe",
-            "sha256": "bc6e4dda0aa10be93ad7014f49beb5673a29a2b42ad25e2341ec6c08e6c2b123"
+            "size": 262305432,
+            "url": "https://github.com/super-productivity/super-productivity/releases/download/v20.3.2/Super-Productivity-Setup-x64.exe",
+            "sha256": "e79cef55e563a16479b5c38b92e5e61d1a354b083ef5d4d8407567cdb63d0fc9"
           },
           {
             "arch": "arm64",
             "kind": "exe",
             "name": "Super-Productivity-Setup-arm64.exe",
-            "size": 261884016,
-            "url": "https://github.com/super-productivity/super-productivity/releases/download/v20.2.0/Super-Productivity-Setup-arm64.exe",
-            "sha256": "bc6e4dda0aa10be93ad7014f49beb5673a29a2b42ad25e2341ec6c08e6c2b123"
+            "size": 262305432,
+            "url": "https://github.com/super-productivity/super-productivity/releases/download/v20.3.2/Super-Productivity-Setup-arm64.exe",
+            "sha256": "e79cef55e563a16479b5c38b92e5e61d1a354b083ef5d4d8407567cdb63d0fc9"
+          },
+          {
+            "arch": "any",
+            "kind": "exe",
+            "name": "Super-Productivity-Setup.exe",
+            "size": 262305432,
+            "url": "https://github.com/super-productivity/super-productivity/releases/download/v20.3.2/Super-Productivity-Setup.exe",
+            "sha256": "e79cef55e563a16479b5c38b92e5e61d1a354b083ef5d4d8407567cdb63d0fc9"
           },
           {
             "arch": "any",
             "kind": "exe",
             "name": "superProductivity.exe",
-            "size": 261645352,
-            "url": "https://github.com/super-productivity/super-productivity/releases/download/v20.2.0/superProductivity.exe",
-            "sha256": "c622d2128e99dd3aa9be5a9b272bb0683e21c933dbfab50ce9b6a9eafa043d6f"
+            "size": 262066776,
+            "url": "https://github.com/super-productivity/super-productivity/releases/download/v20.3.2/superProductivity.exe",
+            "sha256": "19b7193b06035e4980ae818cf9c1368ee331ac871ea464debc0e29f4d9ed6861"
           },
           {
             "arch": "arm64",
             "kind": "exe",
             "name": "superProductivity-arm64.exe",
-            "size": 261645352,
-            "url": "https://github.com/super-productivity/super-productivity/releases/download/v20.2.0/superProductivity-arm64.exe",
-            "sha256": "c622d2128e99dd3aa9be5a9b272bb0683e21c933dbfab50ce9b6a9eafa043d6f"
+            "size": 262066776,
+            "url": "https://github.com/super-productivity/super-productivity/releases/download/v20.3.2/superProductivity-arm64.exe",
+            "sha256": "19b7193b06035e4980ae818cf9c1368ee331ac871ea464debc0e29f4d9ed6861"
           },
           {
             "arch": "x64",
             "kind": "exe",
             "name": "superProductivity-x64.exe",
-            "size": 261645352,
-            "url": "https://github.com/super-productivity/super-productivity/releases/download/v20.2.0/superProductivity-x64.exe",
-            "sha256": "c622d2128e99dd3aa9be5a9b272bb0683e21c933dbfab50ce9b6a9eafa043d6f"
+            "size": 262066776,
+            "url": "https://github.com/super-productivity/super-productivity/releases/download/v20.3.2/superProductivity-x64.exe",
+            "sha256": "19b7193b06035e4980ae818cf9c1368ee331ac871ea464debc0e29f4d9ed6861"
           }
         ]
       },
       "linux": {
-        "tag": "v20.2.0",
-        "date": "2026-11-28T19:56:28Z",
-        "page": "https://github.com/super-productivity/super-productivity/releases/tag/v20.2.0",
+        "tag": "v20.3.2",
+        "date": "2026-12-06T13:04:37Z",
+        "page": "https://github.com/super-productivity/super-productivity/releases/tag/v20.3.2",
         "files": [
           {
             "arch": "x64",
             "kind": "appimage",
             "name": "superProductivity-x86_64.AppImage",
-            "size": 143001308,
-            "url": "https://github.com/super-productivity/super-productivity/releases/download/v20.2.0/superProductivity-x86_64.AppImage",
-            "sha256": "f7132ee68c7d265a84e674afe976e356b09d403795ef4d5e4a5aedd48207360b"
+            "size": 143329399,
+            "url": "https://github.com/super-productivity/super-productivity/releases/download/v20.3.2/superProductivity-x86_64.AppImage",
+            "sha256": "22d4ff4cbf3e82d1e859f5adb938c952c251870ad08625105bed2f7d83aba0b4"
           },
           {
             "arch": "x64",
             "kind": "deb",
             "name": "superProductivity-amd64.deb",
-            "size": 114812972,
-            "url": "https://github.com/super-productivity/super-productivity/releases/download/v20.2.0/superProductivity-amd64.deb",
-            "sha256": "8f2ad4ed4f78148e2b79115d1184b75b4f110c2b3e4e6f000c160422f5d29be4"
+            "size": 114965024,
+            "url": "https://github.com/super-productivity/super-productivity/releases/download/v20.3.2/superProductivity-amd64.deb",
+            "sha256": "f01cac8cca0a8bd4159bb1ed70c4df49a1c8c40de52c1afaf4f268e4fb9fdada"
           },
           {
             "arch": "x64",
             "kind": "rpm",
             "name": "superProductivity-x86_64.rpm",
-            "size": 101213300,
-            "url": "https://github.com/super-productivity/super-productivity/releases/download/v20.2.0/superProductivity-x86_64.rpm",
-            "sha256": "71f37e411c5ea15a001d7c8d24a8a8a0cc9fad95f1d0edd5a3ce35768f1c2f6b"
+            "size": 101393904,
+            "url": "https://github.com/super-productivity/super-productivity/releases/download/v20.3.2/superProductivity-x86_64.rpm",
+            "sha256": "ba18cb87e64b6b32970b2a4a6e8455ef0e7c007dbd192e8484dfbdacb87fb3ab"
           }
         ]
       },
       "android": {
-        "tag": "v20.2.0",
-        "date": "2026-11-28T19:56:28Z",
-        "page": "https://github.com/super-productivity/super-productivity/releases/tag/v20.2.0",
+        "tag": "v20.3.2",
+        "date": "2026-12-06T13:04:37Z",
+        "page": "https://github.com/super-productivity/super-productivity/releases/tag/v20.3.2",
         "files": [
           {
             "arch": "any",
             "kind": "apk",
             "name": "app-play-release.apk",
-            "size": 24497645,
-            "url": "https://github.com/super-productivity/super-productivity/releases/download/v20.2.0/app-play-release.apk",
-            "sha256": "fd914f59dab83b3ddb872d9421cf6f8f3982749648eb8b45fa73f94cda0130ab"
+            "size": 24760254,
+            "url": "https://github.com/super-productivity/super-productivity/releases/download/v20.3.2/app-play-release.apk",
+            "sha256": "fbd96e612c876730ab6bdfa001fc5963a8f9530a8c0357236ac0aca0ef40c48d"
           }
         ]
       }
@@ -4262,7 +4262,7 @@
       "cat": "dev",
       "repo": "dbeaver/dbeaver",
       "lic": "Apache-2.0",
-      "stars": 52632,
+      "stars": 52636,
       "glyph": "code",
       "c": [
         "#4AA8FF",
@@ -4273,7 +4273,7 @@
       "os": "mwl",
       "issue": 5,
       "addedAt": "2026-10-26T15:15:07.055Z",
-      "checkedAt": "2026-12-05T20:36:45.440Z"
+      "checkedAt": "2026-12-06T20:38:07.921Z"
     }
   ],
   "candidates": [],
