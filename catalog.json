@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-07T02:37:04.325Z",
+  "updated": "2026-12-07T13:40:42.047Z",
   "home": "NickGBar/VibeMarket",
   "rules": {
     "votesNeeded": 3,
@@ -13,72 +13,72 @@
     "reportsToHide": 3
   },
   "stars": {
-    "00-Evan/shattered-pixel-dungeon": 6931,
-    "ankitects/anki": 33306,
-    "Anuken/Mindustry": 30065,
-    "AppFlowy-IO/AppFlowy": 80068,
-    "audacity/audacity": 19268,
-    "AUTOMATIC1111/stable-diffusion-webui": 165420,
-    "bitwarden/clients": 14393,
-    "blender/blender": 23154,
-    "Comfy-Org/ComfyUI": 150260,
-    "dbeaver/dbeaver": 52637,
-    "ente/ente": 30891,
-    "excalidraw/excalidraw": 137013,
-    "FreeTubeApp/FreeTube": 22647,
-    "ggml-org/llama.cpp": 137955,
-    "ggml-org/whisper.cpp": 55963,
+    "00-Evan/shattered-pixel-dungeon": 6932,
+    "ankitects/anki": 33322,
+    "Anuken/Mindustry": 30072,
+    "AppFlowy-IO/AppFlowy": 80092,
+    "audacity/audacity": 19270,
+    "AUTOMATIC1111/stable-diffusion-webui": 165415,
+    "bitwarden/clients": 14398,
+    "blender/blender": 23202,
+    "Comfy-Org/ComfyUI": 150332,
+    "dbeaver/dbeaver": 52639,
+    "ente/ente": 30909,
+    "excalidraw/excalidraw": 137041,
+    "FreeTubeApp/FreeTube": 22655,
+    "ggml-org/llama.cpp": 138001,
+    "ggml-org/whisper.cpp": 55976,
     "GNOME/gimp": 6646,
-    "godotengine/godot": 121611,
-    "HandBrake/HandBrake": 25265,
-    "HeliBorg/HeliBoard": 6772,
-    "immich-app/immich": 121009,
-    "ImranR98/Obtainium": 22341,
-    "inkscape/inkscape": 4186,
-    "janhq/jan": 46488,
-    "jellyfin/jellyfin": 60198,
-    "jesseduffield/lazygit": 84381,
-    "jgraph/drawio-desktop": 64302,
+    "godotengine/godot": 121669,
+    "HandBrake/HandBrake": 25272,
+    "HeliBorg/HeliBoard": 6773,
+    "immich-app/immich": 121031,
+    "ImranR98/Obtainium": 22358,
+    "inkscape/inkscape": 4187,
+    "janhq/jan": 46497,
+    "jellyfin/jellyfin": 60227,
+    "jesseduffield/lazygit": 84389,
+    "jgraph/drawio-desktop": 64317,
     "jitsi/jitsi-meet-electron": 1638,
-    "KDE/krita": 10885,
-    "keepassxreboot/keepassxc": 30437,
-    "laurent22/joplin": 57497,
-    "LibreOffice/core": 4743,
-    "localsend/localsend": 102547,
-    "logseq/logseq": 45812,
-    "luanti-org/luanti": 13940,
+    "KDE/krita": 10891,
+    "keepassxreboot/keepassxc": 30445,
+    "laurent22/joplin": 57502,
+    "LibreOffice/core": 4745,
+    "localsend/localsend": 102655,
+    "logseq/logseq": 45810,
+    "luanti-org/luanti": 13941,
     "mattermost/desktop": 2295,
-    "mltframework/shotcut": 15882,
-    "mpv-player/mpv": 38474,
+    "mltframework/shotcut": 15886,
+    "mpv-player/mpv": 38481,
     "mullvad/mullvadvpn-app": 7848,
-    "neovim/neovim": 104330,
-    "nomic-ai/gpt4all": 77331,
-    "notepad-plus-plus/notepad-plus-plus": 30078,
-    "obsproject/obs-studio": 80635,
-    "ollama/ollama": 189399,
-    "OpenTTD/OpenTTD": 8568,
+    "neovim/neovim": 104342,
+    "nomic-ai/gpt4all": 77328,
+    "notepad-plus-plus/notepad-plus-plus": 30085,
+    "obsproject/obs-studio": 80653,
+    "ollama/ollama": 189463,
+    "OpenTTD/OpenTTD": 8570,
     "organicmaps/organicmaps": 16257,
-    "penpot/penpot": 63234,
-    "PintaProject/Pinta": 4172,
-    "signalapp/Signal-Desktop": 16777,
-    "storytold/designcraft": 5520,
-    "storytold/effectcraft": 9609,
-    "storytold/filmcraft": 19579,
-    "storytold/lightcraft": 16776,
-    "storytold/pdfcraft": 22660,
-    "storytold/photocraft": 83365,
-    "storytold/vectorcraft": 12380,
-    "super-productivity/super-productivity": 24399,
-    "supertuxkart/stk-code": 5514,
-    "syncthing/syncthing": 91389,
-    "tauri-apps/tauri": 113652,
-    "TeamNewPipe/NewPipe": 41250,
-    "thunderbird/thunderbird-android": 14352,
-    "ungoogled-software/ungoogled-chromium": 28436,
-    "videolan/vlc": 20734,
-    "VSCodium/vscodium": 34416,
-    "wesnoth/wesnoth": 7019,
-    "zed-industries/zed": 96472
+    "penpot/penpot": 63251,
+    "PintaProject/Pinta": 4176,
+    "signalapp/Signal-Desktop": 16774,
+    "storytold/designcraft": 5525,
+    "storytold/effectcraft": 9622,
+    "storytold/filmcraft": 19607,
+    "storytold/lightcraft": 16796,
+    "storytold/pdfcraft": 22704,
+    "storytold/photocraft": 83473,
+    "storytold/vectorcraft": 12391,
+    "super-productivity/super-productivity": 24419,
+    "supertuxkart/stk-code": 5516,
+    "syncthing/syncthing": 91432,
+    "tauri-apps/tauri": 113617,
+    "TeamNewPipe/NewPipe": 41263,
+    "thunderbird/thunderbird-android": 14353,
+    "ungoogled-software/ungoogled-chromium": 28440,
+    "videolan/vlc": 20739,
+    "VSCodium/vscodium": 34421,
+    "wesnoth/wesnoth": 7021,
+    "zed-industries/zed": 96503
   },
   "downloads": {
     "00-Evan/shattered-pixel-dungeon": {
@@ -216,118 +216,118 @@
     },
     "AppFlowy-IO/AppFlowy": {
       "mac": {
-        "tag": "0.15.1",
-        "date": "2026-11-15T11:08:51Z",
-        "page": "https://github.com/AppFlowy-IO/AppFlowy/releases/tag/0.15.1",
+        "tag": "0.15.2",
+        "date": "2026-12-07T04:06:47Z",
+        "page": "https://github.com/AppFlowy-IO/AppFlowy/releases/tag/0.15.2",
         "files": [
           {
             "arch": "universal",
             "kind": "dmg",
-            "name": "AppFlowy-0.15.1-macos-universal.dmg",
-            "size": 231711855,
-            "url": "https://github.com/AppFlowy-IO/AppFlowy/releases/download/0.15.1/AppFlowy-0.15.1-macos-universal.dmg",
-            "sha256": "6455a113cb330e109a2a9ef2eb50dd9aa844dd0fbac56a9ed097dc7592f863cb"
+            "name": "AppFlowy-0.15.2-macos-universal.dmg",
+            "size": 233850546,
+            "url": "https://github.com/AppFlowy-IO/AppFlowy/releases/download/0.15.2/AppFlowy-0.15.2-macos-universal.dmg",
+            "sha256": "f9d4a8729564ff8e1a131be8ba470bfc76697de463a2a669db5cbce83d56e2a4"
           },
           {
             "arch": "x64",
             "kind": "dmg",
-            "name": "AppFlowy-0.15.1-macos-x86_64.dmg",
-            "size": 128152318,
-            "url": "https://github.com/AppFlowy-IO/AppFlowy/releases/download/0.15.1/AppFlowy-0.15.1-macos-x86_64.dmg",
-            "sha256": "23d824b3073f66af5b57f3003bb217cacd4fecebdb0a37b4eb45f803445b2700"
+            "name": "AppFlowy-0.15.2-macos-x86_64.dmg",
+            "size": 129370135,
+            "url": "https://github.com/AppFlowy-IO/AppFlowy/releases/download/0.15.2/AppFlowy-0.15.2-macos-x86_64.dmg",
+            "sha256": "fa448d7fd31a3866e35a17aa092c2cd8295ed19a92a5f7f5722b4777e79369c8"
           },
           {
             "arch": "arm64",
             "kind": "dmg",
-            "name": "AppFlowy-0.15.1-macos-arm64.dmg",
-            "size": 119286434,
-            "url": "https://github.com/AppFlowy-IO/AppFlowy/releases/download/0.15.1/AppFlowy-0.15.1-macos-arm64.dmg",
-            "sha256": "132641eb6c28c0399137b058e93cdc748f4416a7b1e012f6a3073850a8786070"
+            "name": "AppFlowy-0.15.2-macos-arm64.dmg",
+            "size": 120378570,
+            "url": "https://github.com/AppFlowy-IO/AppFlowy/releases/download/0.15.2/AppFlowy-0.15.2-macos-arm64.dmg",
+            "sha256": "ed73028449dcc2f20f5a1148c604d65c750172c7d8e9c30ae7936c74bb77983f"
           },
           {
             "arch": "universal",
             "kind": "zip",
-            "name": "AppFlowy-0.15.1-macos-universal.zip",
-            "size": 233544047,
-            "url": "https://github.com/AppFlowy-IO/AppFlowy/releases/download/0.15.1/AppFlowy-0.15.1-macos-universal.zip",
-            "sha256": "d9015b846ea3e3c1ee9ed438b02675352c69fddefb87375021408b2d39047dce"
+            "name": "AppFlowy-0.15.2-macos-universal.zip",
+            "size": 235716382,
+            "url": "https://github.com/AppFlowy-IO/AppFlowy/releases/download/0.15.2/AppFlowy-0.15.2-macos-universal.zip",
+            "sha256": "50422f7be0a2062ac19cab423a48e1db6ee90117bd4679955e3212ca69e0c617"
           },
           {
             "arch": "arm64",
             "kind": "zip",
-            "name": "AppFlowy-0.15.1-macos-arm64.zip",
-            "size": 120560799,
-            "url": "https://github.com/AppFlowy-IO/AppFlowy/releases/download/0.15.1/AppFlowy-0.15.1-macos-arm64.zip",
-            "sha256": "fd4b7c497230aa9e87ff76ff4b371d250e5149c4bc59fbf4d1ef7ffdd9510343"
+            "name": "AppFlowy-0.15.2-macos-arm64.zip",
+            "size": 121656146,
+            "url": "https://github.com/AppFlowy-IO/AppFlowy/releases/download/0.15.2/AppFlowy-0.15.2-macos-arm64.zip",
+            "sha256": "07fa59a7221e2db820003795dd178f2fb0f2507038180660cdc941826c8b7506"
           }
         ]
       },
       "win": {
-        "tag": "0.15.1",
-        "date": "2026-11-15T11:08:51Z",
-        "page": "https://github.com/AppFlowy-IO/AppFlowy/releases/tag/0.15.1",
+        "tag": "0.15.2",
+        "date": "2026-12-07T04:06:47Z",
+        "page": "https://github.com/AppFlowy-IO/AppFlowy/releases/tag/0.15.2",
         "files": [
           {
             "arch": "x64",
             "kind": "exe",
-            "name": "AppFlowy-0.15.1-windows-x86_64.exe",
-            "size": 96723728,
-            "url": "https://github.com/AppFlowy-IO/AppFlowy/releases/download/0.15.1/AppFlowy-0.15.1-windows-x86_64.exe",
-            "sha256": "7ca3952d876b2226b506156131ef390c5130c9372e974011649d90ac15094721"
+            "name": "AppFlowy-0.15.2-windows-x86_64.exe",
+            "size": 97818664,
+            "url": "https://github.com/AppFlowy-IO/AppFlowy/releases/download/0.15.2/AppFlowy-0.15.2-windows-x86_64.exe",
+            "sha256": "f9a235b91b527ea0c88782a1ac2f25670c90db366fcdcb4b5b50a446c3dfe61b"
           },
           {
             "arch": "x64",
             "kind": "zip",
-            "name": "AppFlowy-0.15.1-windows-x86_64.zip",
-            "size": 140087644,
-            "url": "https://github.com/AppFlowy-IO/AppFlowy/releases/download/0.15.1/AppFlowy-0.15.1-windows-x86_64.zip",
-            "sha256": "a039f88bdb191572a3c79053fcbda9d56b5b959873b0bc009384b20fdee11f58"
+            "name": "AppFlowy-0.15.2-windows-x86_64.zip",
+            "size": 138611932,
+            "url": "https://github.com/AppFlowy-IO/AppFlowy/releases/download/0.15.2/AppFlowy-0.15.2-windows-x86_64.zip",
+            "sha256": "451db0f05d635972f0fef78bf44e83c69104a9da177ad38401eeb4ec9ae19309"
           }
         ]
       },
       "linux": {
-        "tag": "0.15.1",
-        "date": "2026-11-15T11:08:51Z",
-        "page": "https://github.com/AppFlowy-IO/AppFlowy/releases/tag/0.15.1",
+        "tag": "0.15.2",
+        "date": "2026-12-07T04:06:47Z",
+        "page": "https://github.com/AppFlowy-IO/AppFlowy/releases/tag/0.15.2",
         "files": [
           {
             "arch": "x64",
             "kind": "appimage",
-            "name": "AppFlowy-0.15.1-linux-x86_64.AppImage",
-            "size": 191187448,
-            "url": "https://github.com/AppFlowy-IO/AppFlowy/releases/download/0.15.1/AppFlowy-0.15.1-linux-x86_64.AppImage",
-            "sha256": "915277d45cd05046e6d6f074d37050af12a9708e88b3b7aa9d350ec48136ca1b"
+            "name": "AppFlowy-0.15.2-linux-x86_64.AppImage",
+            "size": 192289272,
+            "url": "https://github.com/AppFlowy-IO/AppFlowy/releases/download/0.15.2/AppFlowy-0.15.2-linux-x86_64.AppImage",
+            "sha256": "0036180d6ac865d352287bbe9b2f106bbc8c3739fa1d7fda15b8a196c7ca9201"
           },
           {
             "arch": "x64",
             "kind": "deb",
-            "name": "AppFlowy-0.15.1-linux-x86_64.deb",
-            "size": 150423076,
-            "url": "https://github.com/AppFlowy-IO/AppFlowy/releases/download/0.15.1/AppFlowy-0.15.1-linux-x86_64.deb",
-            "sha256": "3580a660bcb0dbe562b5af0feeb51c7b6b30aed212d31c716ddcf3d6f4f10d07"
+            "name": "AppFlowy-0.15.2-linux-x86_64.deb",
+            "size": 151189004,
+            "url": "https://github.com/AppFlowy-IO/AppFlowy/releases/download/0.15.2/AppFlowy-0.15.2-linux-x86_64.deb",
+            "sha256": "340df8863d98eaa7411ad2f5f348f698c2698e88170a308c3fc4b94592914f81"
           },
           {
             "arch": "x64",
             "kind": "rpm",
-            "name": "AppFlowy-0.15.1-linux-x86_64.rpm",
-            "size": 205375887,
-            "url": "https://github.com/AppFlowy-IO/AppFlowy/releases/download/0.15.1/AppFlowy-0.15.1-linux-x86_64.rpm",
-            "sha256": "103936beb4ee8c5880562ec4d7a93ae7888c32e8b592e2f25579cd5ee3acfc37"
+            "name": "AppFlowy-0.15.2-linux-x86_64.rpm",
+            "size": 206567678,
+            "url": "https://github.com/AppFlowy-IO/AppFlowy/releases/download/0.15.2/AppFlowy-0.15.2-linux-x86_64.rpm",
+            "sha256": "a04c094bd4fcb64643917edca3068f5089b27a98126a1e7679bbd5f298c7766f"
           }
         ]
       },
       "android": {
-        "tag": "0.15.1",
-        "date": "2026-11-15T11:08:51Z",
-        "page": "https://github.com/AppFlowy-IO/AppFlowy/releases/tag/0.15.1",
+        "tag": "0.15.2",
+        "date": "2026-12-07T04:06:47Z",
+        "page": "https://github.com/AppFlowy-IO/AppFlowy/releases/tag/0.15.2",
         "files": [
           {
             "arch": "any",
             "kind": "apk",
-            "name": "AppFlowy-0.15.1-android.apk",
-            "size": 249914267,
-            "url": "https://github.com/AppFlowy-IO/AppFlowy/releases/download/0.15.1/AppFlowy-0.15.1-android.apk",
-            "sha256": "9dbbbf5b53b904871ab8d7effe93f06a6f1258bda046c2134a9fdddb5add0a29"
+            "name": "AppFlowy-0.15.2-android.apk",
+            "size": 252209434,
+            "url": "https://github.com/AppFlowy-IO/AppFlowy/releases/download/0.15.2/AppFlowy-0.15.2-android.apk",
+            "sha256": "1372ae58d1c6499c0def8f2d03943af38292ef2a7dd8e498226d31083366a7a6"
           }
         ]
       }
@@ -3105,111 +3105,111 @@
     },
     "storytold/filmcraft": {
       "mac": {
-        "tag": "v0.21.0",
-        "date": "2026-11-28T22:33:36Z",
-        "page": "https://github.com/storytold/filmcraft/releases/tag/v0.21.0",
+        "tag": "v0.21.1",
+        "date": "2026-12-07T05:12:12Z",
+        "page": "https://github.com/storytold/filmcraft/releases/tag/v0.21.1",
         "files": [
           {
             "arch": "universal",
             "kind": "dmg",
-            "name": "filmcraft-0.21.0-macos-universal.dmg",
-            "size": 133971178,
-            "url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-macos-universal.dmg",
-            "sha256": "9dd295d4796fda61bdf1ee44486ee8ab937f78d972087902e06211009e7de48e"
+            "name": "filmcraft-0.21.1-macos-universal.dmg",
+            "size": 133997691,
+            "url": "https://github.com/storytold/filmcraft/releases/download/v0.21.1/filmcraft-0.21.1-macos-universal.dmg",
+            "sha256": "9863884af2e4cb3ef357d5ddd373f62c624d62f8fec9f31d09a136b243d533c3"
           }
         ]
       },
       "win": {
-        "tag": "v0.21.0",
-        "date": "2026-11-28T22:33:36Z",
-        "page": "https://github.com/storytold/filmcraft/releases/tag/v0.21.0",
+        "tag": "v0.21.1",
+        "date": "2026-12-07T05:12:12Z",
+        "page": "https://github.com/storytold/filmcraft/releases/tag/v0.21.1",
         "files": [
           {
             "arch": "x64",
             "kind": "msi",
-            "name": "filmcraft-0.21.0-windows-x64.msi",
-            "size": 100438016,
-            "url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-windows-x64.msi",
-            "sha256": "9e43ee0234aff8a0002077cfa96d56dee9c18e2b8546ba7fad0a3b28781c158f"
+            "name": "filmcraft-0.21.1-windows-x64.msi",
+            "size": 100470784,
+            "url": "https://github.com/storytold/filmcraft/releases/download/v0.21.1/filmcraft-0.21.1-windows-x64.msi",
+            "sha256": "a20b6717396d9cac5393b099df5d7d8067358a57dfed77cbbc69edc7eff36f67"
           },
           {
             "arch": "arm64",
             "kind": "msi",
-            "name": "filmcraft-0.21.0-windows-arm64.msi",
-            "size": 95383552,
-            "url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-windows-arm64.msi",
-            "sha256": "850a2aed5bff6376b3cc3a06184ecbcd43477821f6250ff8169f3b17baa8e669"
+            "name": "filmcraft-0.21.1-windows-arm64.msi",
+            "size": 95416320,
+            "url": "https://github.com/storytold/filmcraft/releases/download/v0.21.1/filmcraft-0.21.1-windows-arm64.msi",
+            "sha256": "5214fd1b8eed49399cdbbd6146e130f2f4bf663da72f57aa06e40a779e8f3a49"
           },
           {
             "arch": "x64",
             "kind": "zip",
-            "name": "filmcraft-0.21.0-windows-x64-portable.zip",
-            "size": 122916385,
-            "url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-windows-x64-portable.zip",
-            "sha256": "59aa7c7f8e4ad2bb14ce58622b4d22d7ed0142172c5597a6a3f81f6eb20862da"
+            "name": "filmcraft-0.21.1-windows-x64-portable.zip",
+            "size": 122961678,
+            "url": "https://github.com/storytold/filmcraft/releases/download/v0.21.1/filmcraft-0.21.1-windows-x64-portable.zip",
+            "sha256": "f30e9b77f48a443ad7a226b2a61e7eae12cb72a7cfa242213a768f46f6a14890"
           },
           {
             "arch": "arm64",
             "kind": "zip",
-            "name": "filmcraft-0.21.0-windows-arm64-portable.zip",
-            "size": 118147539,
-            "url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-windows-arm64-portable.zip",
-            "sha256": "07317c0ea859993c3210efe5cd45de208f0511cb40505183d1d66bddf9b642c2"
+            "name": "filmcraft-0.21.1-windows-arm64-portable.zip",
+            "size": 118184973,
+            "url": "https://github.com/storytold/filmcraft/releases/download/v0.21.1/filmcraft-0.21.1-windows-arm64-portable.zip",
+            "sha256": "2b9a8466bf4b1710b3a3729a2426036050f550fac41f2a0481790a37a314484d"
           }
         ]
       },
       "linux": {
-        "tag": "v0.21.0",
-        "date": "2026-11-28T22:33:36Z",
-        "page": "https://github.com/storytold/filmcraft/releases/tag/v0.21.0",
+        "tag": "v0.21.1",
+        "date": "2026-12-07T05:12:12Z",
+        "page": "https://github.com/storytold/filmcraft/releases/tag/v0.21.1",
         "files": [
           {
             "arch": "x64",
             "kind": "appimage",
-            "name": "filmcraft-0.21.0-linux-x86_64.AppImage",
-            "size": 114694648,
-            "url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-linux-x86_64.AppImage",
-            "sha256": "3479b541325f0ceb6353a8322af85b6e4f14fe035f322190906f8d3cf8a3b9a5"
+            "name": "filmcraft-0.21.1-linux-x86_64.AppImage",
+            "size": 114760184,
+            "url": "https://github.com/storytold/filmcraft/releases/download/v0.21.1/filmcraft-0.21.1-linux-x86_64.AppImage",
+            "sha256": "02e4ac0b63d67caaa941bdebac69408639dcd248995f1a19d525b6bbc90c91c8"
           },
           {
             "arch": "arm64",
             "kind": "appimage",
-            "name": "filmcraft-0.21.0-linux-aarch64.AppImage",
-            "size": 110725640,
-            "url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-linux-aarch64.AppImage",
-            "sha256": "d359f8d38a2734b76ab1c20bf79e20cd1fae20ddc2ae8ae955330ecc770d319f"
+            "name": "filmcraft-0.21.1-linux-aarch64.AppImage",
+            "size": 110737928,
+            "url": "https://github.com/storytold/filmcraft/releases/download/v0.21.1/filmcraft-0.21.1-linux-aarch64.AppImage",
+            "sha256": "3d96acd64d25f8d61690eb72398c55a79d947ef41a67c35d121d1bec9eea71f0"
           },
           {
             "arch": "x64",
             "kind": "deb",
-            "name": "filmcraft-0.21.0-linux-x86_64.deb",
-            "size": 123130378,
-            "url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-linux-x86_64.deb",
-            "sha256": "174305ce955fe9b7c8160488691f66d676ad22d25dd016d1915b3438b8f2dd71"
+            "name": "filmcraft-0.21.1-linux-x86_64.deb",
+            "size": 123171272,
+            "url": "https://github.com/storytold/filmcraft/releases/download/v0.21.1/filmcraft-0.21.1-linux-x86_64.deb",
+            "sha256": "3644393db48d52ce300378ccbae477dd05d0c939b7503cd63b2c588aba8cba81"
           },
           {
             "arch": "arm64",
             "kind": "deb",
-            "name": "filmcraft-0.21.0-linux-aarch64.deb",
-            "size": 120085490,
-            "url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-linux-aarch64.deb",
-            "sha256": "48c96ac79b5ed3471b61f274a464d24968c910a31a31d4b948c40cd65443bbb4"
+            "name": "filmcraft-0.21.1-linux-aarch64.deb",
+            "size": 120121190,
+            "url": "https://github.com/storytold/filmcraft/releases/download/v0.21.1/filmcraft-0.21.1-linux-aarch64.deb",
+            "sha256": "1a232d78903eb30074a908ba59f9702d16f12e9a150defb48b533e0fa551f38e"
           },
           {
             "arch": "x64",
             "kind": "rpm",
-            "name": "filmcraft-0.21.0-linux-x86_64.rpm",
-            "size": 122355452,
-            "url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-linux-x86_64.rpm",
-            "sha256": "a7b77f7d7464e8b4d0a77e0f24a742127314d7cbccc9351ef5b6aaa64054fa19"
+            "name": "filmcraft-0.21.1-linux-x86_64.rpm",
+            "size": 122386614,
+            "url": "https://github.com/storytold/filmcraft/releases/download/v0.21.1/filmcraft-0.21.1-linux-x86_64.rpm",
+            "sha256": "9d940bf37ed7970457d9f640b031ae6f80ea72bccc8c7d125dadd8a67df00a48"
           },
           {
             "arch": "arm64",
             "kind": "rpm",
-            "name": "filmcraft-0.21.0-linux-aarch64.rpm",
-            "size": 119124286,
-            "url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-linux-aarch64.rpm",
-            "sha256": "a396267fb89b1fe5c60000882a2c29a047025852e3514cce1afba3722207154f"
+            "name": "filmcraft-0.21.1-linux-aarch64.rpm",
+            "size": 119165271,
+            "url": "https://github.com/storytold/filmcraft/releases/download/v0.21.1/filmcraft-0.21.1-linux-aarch64.rpm",
+            "sha256": "9c0f9738eb7da651e9b02c143037a981f2af4805a98a58e530c740fe2d2c4ffa"
           }
         ]
       }
@@ -4262,7 +4262,7 @@
       "cat": "dev",
       "repo": "dbeaver/dbeaver",
       "lic": "Apache-2.0",
-      "stars": 52637,
+      "stars": 52639,
       "glyph": "code",
       "c": [
         "#4AA8FF",
