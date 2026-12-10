@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-10T05:44:47.499Z",
+  "updated": "2026-12-10T22:57:44.746Z",
   "home": "NickGBar/VibeMarket",
   "rules": {
     "votesNeeded": 3,
@@ -13,72 +13,72 @@
     "reportsToHide": 3
   },
   "stars": {
-    "00-Evan/shattered-pixel-dungeon": 6938,
-    "ankitects/anki": 33391,
-    "Anuken/Mindustry": 30093,
-    "AppFlowy-IO/AppFlowy": 80197,
-    "audacity/audacity": 19302,
-    "AUTOMATIC1111/stable-diffusion-webui": 165427,
-    "bitwarden/clients": 14417,
-    "blender/blender": 23320,
-    "Comfy-Org/ComfyUI": 150695,
-    "dbeaver/dbeaver": 52662,
-    "ente/ente": 30973,
-    "excalidraw/excalidraw": 137182,
-    "FreeTubeApp/FreeTube": 22666,
-    "ggml-org/llama.cpp": 138478,
-    "ggml-org/whisper.cpp": 56069,
-    "GNOME/gimp": 6654,
-    "godotengine/godot": 121856,
-    "HandBrake/HandBrake": 25313,
-    "HeliBorg/HeliBoard": 6784,
-    "immich-app/immich": 121200,
-    "ImranR98/Obtainium": 22436,
+    "00-Evan/shattered-pixel-dungeon": 6943,
+    "ankitects/anki": 33413,
+    "Anuken/Mindustry": 30095,
+    "AppFlowy-IO/AppFlowy": 80240,
+    "audacity/audacity": 19306,
+    "AUTOMATIC1111/stable-diffusion-webui": 165426,
+    "bitwarden/clients": 14425,
+    "blender/blender": 23345,
+    "Comfy-Org/ComfyUI": 150793,
+    "dbeaver/dbeaver": 52669,
+    "ente/ente": 30988,
+    "excalidraw/excalidraw": 137214,
+    "FreeTubeApp/FreeTube": 22673,
+    "ggml-org/llama.cpp": 138630,
+    "ggml-org/whisper.cpp": 56087,
+    "GNOME/gimp": 6656,
+    "godotengine/godot": 121888,
+    "HandBrake/HandBrake": 25326,
+    "HeliBorg/HeliBoard": 6789,
+    "immich-app/immich": 121250,
+    "ImranR98/Obtainium": 22475,
     "inkscape/inkscape": 4191,
-    "janhq/jan": 46568,
-    "jellyfin/jellyfin": 60344,
-    "jesseduffield/lazygit": 84439,
-    "jgraph/drawio-desktop": 64360,
+    "janhq/jan": 46586,
+    "jellyfin/jellyfin": 60368,
+    "jesseduffield/lazygit": 84443,
+    "jgraph/drawio-desktop": 64368,
     "jitsi/jitsi-meet-electron": 1638,
-    "KDE/krita": 10922,
-    "keepassxreboot/keepassxc": 30502,
-    "laurent22/joplin": 57538,
-    "LibreOffice/core": 4763,
-    "localsend/localsend": 103104,
-    "logseq/logseq": 45841,
-    "luanti-org/luanti": 13949,
+    "KDE/krita": 10924,
+    "keepassxreboot/keepassxc": 30515,
+    "laurent22/joplin": 57545,
+    "LibreOffice/core": 4767,
+    "localsend/localsend": 103228,
+    "logseq/logseq": 45849,
+    "luanti-org/luanti": 13950,
     "mattermost/desktop": 2294,
-    "mltframework/shotcut": 15907,
-    "mpv-player/mpv": 38518,
-    "mullvad/mullvadvpn-app": 7856,
-    "neovim/neovim": 104362,
-    "nomic-ai/gpt4all": 77325,
-    "notepad-plus-plus/notepad-plus-plus": 30108,
-    "obsproject/obs-studio": 80718,
-    "ollama/ollama": 189782,
-    "OpenTTD/OpenTTD": 8577,
-    "organicmaps/organicmaps": 16282,
-    "penpot/penpot": 63348,
-    "PintaProject/Pinta": 4182,
-    "signalapp/Signal-Desktop": 16783,
-    "storytold/designcraft": 5545,
-    "storytold/effectcraft": 9707,
-    "storytold/filmcraft": 19727,
-    "storytold/lightcraft": 16871,
-    "storytold/pdfcraft": 22855,
-    "storytold/photocraft": 83911,
-    "storytold/vectorcraft": 12455,
-    "super-productivity/super-productivity": 24501,
-    "supertuxkart/stk-code": 5521,
-    "syncthing/syncthing": 91591,
-    "tauri-apps/tauri": 113604,
-    "TeamNewPipe/NewPipe": 41310,
-    "thunderbird/thunderbird-android": 14361,
-    "ungoogled-software/ungoogled-chromium": 28472,
-    "videolan/vlc": 20765,
-    "VSCodium/vscodium": 34446,
+    "mltframework/shotcut": 15913,
+    "mpv-player/mpv": 38532,
+    "mullvad/mullvadvpn-app": 7861,
+    "neovim/neovim": 104370,
+    "nomic-ai/gpt4all": 77327,
+    "notepad-plus-plus/notepad-plus-plus": 30113,
+    "obsproject/obs-studio": 80757,
+    "ollama/ollama": 189861,
+    "OpenTTD/OpenTTD": 8578,
+    "organicmaps/organicmaps": 16291,
+    "penpot/penpot": 63379,
+    "PintaProject/Pinta": 4183,
+    "signalapp/Signal-Desktop": 16785,
+    "storytold/designcraft": 5546,
+    "storytold/effectcraft": 9742,
+    "storytold/filmcraft": 19748,
+    "storytold/lightcraft": 16888,
+    "storytold/pdfcraft": 22883,
+    "storytold/photocraft": 84008,
+    "storytold/vectorcraft": 12473,
+    "super-productivity/super-productivity": 24517,
+    "supertuxkart/stk-code": 5522,
+    "syncthing/syncthing": 91618,
+    "tauri-apps/tauri": 113615,
+    "TeamNewPipe/NewPipe": 41323,
+    "thunderbird/thunderbird-android": 14364,
+    "ungoogled-software/ungoogled-chromium": 28477,
+    "videolan/vlc": 20770,
+    "VSCodium/vscodium": 34454,
     "wesnoth/wesnoth": 7032,
-    "zed-industries/zed": 96626
+    "zed-industries/zed": 96668
   },
   "downloads": {
     "00-Evan/shattered-pixel-dungeon": {
@@ -429,111 +429,95 @@
     },
     "bitwarden/clients": {
       "mac": {
-        "tag": "desktop-v2026.11.0",
-        "date": "2026-11-19T20:49:07Z",
-        "page": "https://github.com/bitwarden/clients/releases/tag/desktop-v2026.11.0",
+        "tag": "desktop-v2026.11.1",
+        "date": "2026-12-10T22:52:09Z",
+        "page": "https://github.com/bitwarden/clients/releases/tag/desktop-v2026.11.1",
         "files": [
           {
             "arch": "universal",
             "kind": "dmg",
-            "name": "bit-Bitwarden-2026.11.0-universal.dmg",
-            "size": 310104975,
-            "url": "https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.0/bit-Bitwarden-2026.11.0-universal.dmg",
-            "sha256": "c6d90fe5054874736fb0b59967340f3b911e60cfd502b82d9196c50568bf2bd3"
+            "name": "bit-Bitwarden-2026.11.1-universal.dmg",
+            "size": 311500882,
+            "url": "https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.1/bit-Bitwarden-2026.11.1-universal.dmg",
+            "sha256": "102234b4408734c88aa42a2e9b7eb32f90ea02c3384b1a449a5c34872218b731"
           },
           {
             "arch": "universal",
             "kind": "dmg",
-            "name": "oss-Bitwarden-2026.11.0-universal.dmg",
-            "size": 309204458,
-            "url": "https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.0/oss-Bitwarden-2026.11.0-universal.dmg",
-            "sha256": "25880613506deb2b3df4b1997746b687e9e826d0c6a8df4745429ab55f79b18e"
+            "name": "oss-Bitwarden-2026.11.1-universal.dmg",
+            "size": 310401916,
+            "url": "https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.1/oss-Bitwarden-2026.11.1-universal.dmg",
+            "sha256": "4013b1d61d132b308fd465c87a049f243c761f54971656e8df2976a7b9288d61"
           }
         ]
       },
       "win": {
-        "tag": "desktop-v2026.11.0",
-        "date": "2026-11-19T20:49:07Z",
-        "page": "https://github.com/bitwarden/clients/releases/tag/desktop-v2026.11.0",
+        "tag": "desktop-v2026.11.1",
+        "date": "2026-12-10T22:52:09Z",
+        "page": "https://github.com/bitwarden/clients/releases/tag/desktop-v2026.11.1",
         "files": [
           {
             "arch": "x64",
             "kind": "exe",
-            "name": "oss-Bitwarden-Installer-2026.11.0.exe",
-            "size": 734272,
-            "url": "https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.0/oss-Bitwarden-Installer-2026.11.0.exe",
-            "sha256": "9e1413cc2f2b06bee519c4d6561c2ac6467c289c09094fe6e36d873904d96466"
+            "name": "oss-Bitwarden-Installer-2026.11.1.exe",
+            "size": 733792,
+            "url": "https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.1/oss-Bitwarden-Installer-2026.11.1.exe",
+            "sha256": "69d832faaf44b8205b3d91c02e8edd9e719be1c97faf328be6b3f4c91824e72d"
           },
           {
             "arch": "x64",
             "kind": "exe",
-            "name": "bit-Bitwarden-Installer-2026.11.0.exe",
-            "size": 734264,
-            "url": "https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.0/bit-Bitwarden-Installer-2026.11.0.exe",
-            "sha256": "c8e7ee33b43b9fd6baada11b4355a684bb8944ea58173423fa108d244bcbdf0a"
+            "name": "bit-Bitwarden-Installer-2026.11.1.exe",
+            "size": 733768,
+            "url": "https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.1/bit-Bitwarden-Installer-2026.11.1.exe",
+            "sha256": "371b83d99a8351b1ff3ab017b464c822947b39f2d49e6518734cd37d2c85953b"
           },
           {
             "arch": "arm64",
             "kind": "msix",
-            "name": "bit-Bitwarden-2026.11.0-arm64.appx",
-            "size": 207573707,
-            "url": "https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.0/bit-Bitwarden-2026.11.0-arm64.appx",
-            "sha256": "f6da1c5f2a6f50d50b2784d374dd37e59b5510044dc7c268b6f543e220183b98"
+            "name": "bit-Bitwarden-2026.11.1-arm64.appx",
+            "size": 208466754,
+            "url": "https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.1/bit-Bitwarden-2026.11.1-arm64.appx",
+            "sha256": "f3cb7310db7da8b0d6862773ab4cbd7e72354ad5fc524657f251a1ae777f0f1b"
           },
           {
             "arch": "arm64",
             "kind": "msix",
-            "name": "oss-Bitwarden-2026.11.0-arm64.appx",
-            "size": 206965059,
-            "url": "https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.0/oss-Bitwarden-2026.11.0-arm64.appx",
-            "sha256": "18d38faa1301a1e63a83d195f0dabcebeb440951cb4520091e4b2137a68fbb56"
-          },
-          {
-            "arch": "x86",
-            "kind": "msix",
-            "name": "bit-Bitwarden-2026.11.0-ia32.appx",
-            "size": 187263208,
-            "url": "https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.0/bit-Bitwarden-2026.11.0-ia32.appx",
-            "sha256": "dedc55ff99865aad1da285e95b3a27d9a2503d6dee2b8e53ed49c6e36d4cfd7e"
-          },
-          {
-            "arch": "x86",
-            "kind": "msix",
-            "name": "oss-Bitwarden-2026.11.0-ia32.appx",
-            "size": 186654608,
-            "url": "https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.0/oss-Bitwarden-2026.11.0-ia32.appx",
-            "sha256": "c290e8b7ca0c327425308c7a63d27f54a83c71633a3d967a15a1d7605b20aa0c"
+            "name": "oss-Bitwarden-2026.11.1-arm64.appx",
+            "size": 207809118,
+            "url": "https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.1/oss-Bitwarden-2026.11.1-arm64.appx",
+            "sha256": "d164b57e30538ce78019d68208cd477df2f4cd97294fb3632bf75a008ac134dc"
           }
         ]
       },
       "linux": {
-        "tag": "desktop-v2026.11.0",
-        "date": "2026-11-19T20:49:07Z",
-        "page": "https://github.com/bitwarden/clients/releases/tag/desktop-v2026.11.0",
+        "tag": "desktop-v2026.11.1",
+        "date": "2026-12-10T22:52:09Z",
+        "page": "https://github.com/bitwarden/clients/releases/tag/desktop-v2026.11.1",
         "files": [
           {
             "arch": "x64",
             "kind": "appimage",
-            "name": "bit-Bitwarden-2026.11.0-x86_64.AppImage",
-            "size": 167521841,
-            "url": "https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.0/bit-Bitwarden-2026.11.0-x86_64.AppImage",
-            "sha256": "0b885d6aed20cc2a3ea017d93e1a911f2ff9b42073e541009fd81cd6bb367c4b"
+            "name": "bit-Bitwarden-2026.11.1-x86_64.AppImage",
+            "size": 164796927,
+            "url": "https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.1/bit-Bitwarden-2026.11.1-x86_64.AppImage",
+            "sha256": "169bd1fc8467ed5ca2a04784beca06b04d1e7b413dd36a21c56c84b6ebf51edc"
           },
           {
             "arch": "x64",
             "kind": "appimage",
-            "name": "oss-Bitwarden-2026.11.0-x86_64.AppImage",
-            "size": 166915052,
-            "url": "https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.0/oss-Bitwarden-2026.11.0-x86_64.AppImage",
-            "sha256": "a3a26a08d74577310d499c739026ebfb60864570d5be18d1aecdf43f4127bad2"
+            "name": "oss-Bitwarden-2026.11.1-x86_64.AppImage",
+            "size": 164144187,
+            "url": "https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.1/oss-Bitwarden-2026.11.1-x86_64.AppImage",
+            "sha256": "14092682b55cea6deddcf1b6fe5809d1e6c106aca90134aa236537bea2135bb0"
           },
           {
             "arch": "x64",
             "kind": "deb",
-            "name": "bit-Bitwarden-2026.11.0-amd64.deb",
-            "size": 130010100,
-            "url": "https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.0/bit-Bitwarden-2026.11.0-amd64.deb",
-            "sha256": "e8c95d91a96661ea827fbc0626d76a1ef7825ee54c8f46f23f218d7c1c88c95a"
+            "name": "bit-Bitwarden-2026.11.1-amd64.deb",
+            "size": 130656288,
+            "url": "https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.1/bit-Bitwarden-2026.11.1-amd64.deb",
+            "sha256": "a77faef16477aa9b8cb50df774ee5ac88db9139d02ef4d75eb09a410903bdce5"
           }
         ]
       }
@@ -880,94 +864,102 @@
     },
     "godotengine/godot": {
       "mac": {
-        "tag": "4.7.2-stable",
-        "date": "2026-08-18T16:12:28Z",
-        "page": "https://github.com/godotengine/godot/releases/tag/4.7.2-stable",
+        "tag": "4.8-stable",
+        "date": "2026-12-10T19:16:23Z",
+        "page": "https://github.com/godotengine/godot/releases/tag/4.8-stable",
         "files": [
           {
-            "arch": "universal",
+            "arch": "x64",
             "kind": "zip",
-            "name": "Godot_v4.7.2-stable_macos.universal.zip",
-            "size": 170622178,
-            "url": "https://github.com/godotengine/godot/releases/download/4.7.2-stable/Godot_v4.7.2-stable_macos.universal.zip",
-            "sha256": "c58a24e31d720be9d62f60cb5627c4e695fb72f21b0cfe1bc9ccaa9a3b3ba63e"
+            "name": "Godot_v4.8-stable_macos.x86_64.zip",
+            "size": 73182159,
+            "url": "https://github.com/godotengine/godot/releases/download/4.8-stable/Godot_v4.8-stable_macos.x86_64.zip",
+            "sha256": "257f25b6b488a922db01ada7bb417284d77b8655cde27bb7f52a2835db39fdde"
+          },
+          {
+            "arch": "arm64",
+            "kind": "zip",
+            "name": "Godot_v4.8-stable_macos.arm64.zip",
+            "size": 66346009,
+            "url": "https://github.com/godotengine/godot/releases/download/4.8-stable/Godot_v4.8-stable_macos.arm64.zip",
+            "sha256": "dfeed8673bc0795672fd895cec7ec0b0a7fe11185b1bff75cfe9883af6f1868a"
           }
         ]
       },
       "win": {
-        "tag": "4.7.2-stable",
-        "date": "2026-08-18T16:12:28Z",
-        "page": "https://github.com/godotengine/godot/releases/tag/4.7.2-stable",
+        "tag": "4.8-stable",
+        "date": "2026-12-10T19:16:23Z",
+        "page": "https://github.com/godotengine/godot/releases/tag/4.8-stable",
         "files": [
           {
             "arch": "x86",
             "kind": "zip",
-            "name": "Godot_v4.7.2-stable_win32.exe.zip",
-            "size": 87837088,
-            "url": "https://github.com/godotengine/godot/releases/download/4.7.2-stable/Godot_v4.7.2-stable_win32.exe.zip",
-            "sha256": "187ff56a73e6fc4b82ed22a87d72915a63c74abc9defe8b2e29a0098b5f8eea2"
-          },
-          {
-            "arch": "x64",
-            "kind": "zip",
-            "name": "Godot_v4.7.2-stable_win64.exe.zip",
-            "size": 86013866,
-            "url": "https://github.com/godotengine/godot/releases/download/4.7.2-stable/Godot_v4.7.2-stable_win64.exe.zip",
-            "sha256": "731980f9608d61333e5baf54a2ef17210acc7a538446c0cb9969f002aca1e953"
+            "name": "Godot_v4.8-stable_win32.exe.zip",
+            "size": 72551845,
+            "url": "https://github.com/godotengine/godot/releases/download/4.8-stable/Godot_v4.8-stable_win32.exe.zip",
+            "sha256": "ee28bd0a147e7d05aa3c85353b584f157856daf0f5053f7814fa6aa333b4b9cc"
           },
           {
             "arch": "arm64",
             "kind": "zip",
-            "name": "Godot_v4.7.2-stable_windows_arm64.exe.zip",
-            "size": 84263370,
-            "url": "https://github.com/godotengine/godot/releases/download/4.7.2-stable/Godot_v4.7.2-stable_windows_arm64.exe.zip",
-            "sha256": "2d206e0b1d2366eb3508971c670c52333dcd7218b818102d77ca7ceaa86892ba"
+            "name": "Godot_v4.8-stable_windows_arm64.exe.zip",
+            "size": 70380193,
+            "url": "https://github.com/godotengine/godot/releases/download/4.8-stable/Godot_v4.8-stable_windows_arm64.exe.zip",
+            "sha256": "3fa3b3305fc8b419947a8e08a9cba71dd373ad1787434cc4999577090b633af5"
+          },
+          {
+            "arch": "x64",
+            "kind": "zip",
+            "name": "Godot_v4.8-stable_win64.exe.zip",
+            "size": 70001334,
+            "url": "https://github.com/godotengine/godot/releases/download/4.8-stable/Godot_v4.8-stable_win64.exe.zip",
+            "sha256": "a7e86c1dcbf8a1846f5f26c3d35a2bdd222459b5fc74c52f13f4422941e38001"
           }
         ]
       },
       "linux": {
-        "tag": "4.7.2-stable",
-        "date": "2026-08-18T16:12:28Z",
-        "page": "https://github.com/godotengine/godot/releases/tag/4.7.2-stable",
+        "tag": "4.8-stable",
+        "date": "2026-12-10T19:16:23Z",
+        "page": "https://github.com/godotengine/godot/releases/tag/4.8-stable",
         "files": [
-          {
-            "arch": "x86",
-            "kind": "zip",
-            "name": "Godot_v4.7.2-stable_linux.x86_32.zip",
-            "size": 78111204,
-            "url": "https://github.com/godotengine/godot/releases/download/4.7.2-stable/Godot_v4.7.2-stable_linux.x86_32.zip",
-            "sha256": "05d7b8ef72c1d1f15eee82a585867ec0e18ad31501a4b7ce0974c111720c36b9"
-          },
           {
             "arch": "x64",
             "kind": "zip",
-            "name": "Godot_v4.7.2-stable_linux.x86_64.zip",
-            "size": 77860424,
-            "url": "https://github.com/godotengine/godot/releases/download/4.7.2-stable/Godot_v4.7.2-stable_linux.x86_64.zip",
-            "sha256": "cadd3204e728a35d3f13adb7fd0d7902636b79f6b95c40c265eb73b6c35329e4"
+            "name": "Godot_v4.8-stable_linux.x86_64.zip",
+            "size": 66987858,
+            "url": "https://github.com/godotengine/godot/releases/download/4.8-stable/Godot_v4.8-stable_linux.x86_64.zip",
+            "sha256": "df6cc1aa1dab73ae61bfe9607a4cbcd8e9d8312f1c2792bc7234c2c3bb3b8893"
           },
           {
             "arch": "arm64",
             "kind": "zip",
-            "name": "Godot_v4.7.2-stable_linux.arm64.zip",
-            "size": 77008699,
-            "url": "https://github.com/godotengine/godot/releases/download/4.7.2-stable/Godot_v4.7.2-stable_linux.arm64.zip",
-            "sha256": "5dd0d86405cf7e8adf79fb6377b38ba682a2846cb378ffe5364f38c01ad29b9d"
+            "name": "Godot_v4.8-stable_linux.arm64.zip",
+            "size": 63653579,
+            "url": "https://github.com/godotengine/godot/releases/download/4.8-stable/Godot_v4.8-stable_linux.arm64.zip",
+            "sha256": "0d9b5588338eec74d190e0b48f2c5667a67dbfc6571be2ef1372a1363fdda8eb"
+          },
+          {
+            "arch": "x86",
+            "kind": "zip",
+            "name": "Godot_v4.8-stable_linux.x86_32.zip",
+            "size": 63241332,
+            "url": "https://github.com/godotengine/godot/releases/download/4.8-stable/Godot_v4.8-stable_linux.x86_32.zip",
+            "sha256": "050b01b2f04d2918592e7617eab7f7dfb0ab298152c686e8fb58707448fe07e1"
           }
         ]
       },
       "android": {
-        "tag": "4.7.2-stable",
-        "date": "2026-08-18T16:12:28Z",
-        "page": "https://github.com/godotengine/godot/releases/tag/4.7.2-stable",
+        "tag": "4.8-stable",
+        "date": "2026-12-10T19:16:23Z",
+        "page": "https://github.com/godotengine/godot/releases/tag/4.8-stable",
         "files": [
           {
             "arch": "any",
             "kind": "apk",
-            "name": "Godot_v4.7.2-stable_android_editor.apk",
-            "size": 688166381,
-            "url": "https://github.com/godotengine/godot/releases/download/4.7.2-stable/Godot_v4.7.2-stable_android_editor.apk",
-            "sha256": "7a69ae5645f1a97ac020e6bed3b4e9ce2451b13127f5727f5fb37f6991bf8b3c"
+            "name": "Godot_v4.8-stable_android_editor.apk",
+            "size": 627086184,
+            "url": "https://github.com/godotengine/godot/releases/download/4.8-stable/Godot_v4.8-stable_android_editor.apk",
+            "sha256": "00ca2ea2ba75153bc5177f1a5fb662eacdc58dfab94981d3b712a285dfe08149"
           }
         ]
       }
@@ -3327,111 +3319,111 @@
     },
     "storytold/photocraft": {
       "mac": {
-        "tag": "v0.24.4",
-        "date": "2026-12-09T00:24:16Z",
-        "page": "https://github.com/storytold/photocraft/releases/tag/v0.24.4",
+        "tag": "v0.24.6",
+        "date": "2026-12-10T22:33:27Z",
+        "page": "https://github.com/storytold/photocraft/releases/tag/v0.24.6",
         "files": [
           {
             "arch": "universal",
             "kind": "dmg",
-            "name": "photocraft-0.24.4-macos-universal.dmg",
-            "size": 405325922,
-            "url": "https://github.com/storytold/photocraft/releases/download/v0.24.4/photocraft-0.24.4-macos-universal.dmg",
-            "sha256": "32b91f22983d69f8e74eaa7c5545bb5ebd5568cbb9ac24fb114b7876b54c93e6"
+            "name": "photocraft-0.24.6-macos-universal.dmg",
+            "size": 412383061,
+            "url": "https://github.com/storytold/photocraft/releases/download/v0.24.6/photocraft-0.24.6-macos-universal.dmg",
+            "sha256": "27374a348493300059273cac4b8f62ddc2d732b946b90bec42820eb6f80f2117"
           }
         ]
       },
       "win": {
-        "tag": "v0.24.4",
-        "date": "2026-12-09T00:24:16Z",
-        "page": "https://github.com/storytold/photocraft/releases/tag/v0.24.4",
+        "tag": "v0.24.6",
+        "date": "2026-12-10T22:33:27Z",
+        "page": "https://github.com/storytold/photocraft/releases/tag/v0.24.6",
         "files": [
           {
             "arch": "x64",
             "kind": "msi",
-            "name": "photocraft-0.24.4-windows-x64.msi",
-            "size": 168308736,
-            "url": "https://github.com/storytold/photocraft/releases/download/v0.24.4/photocraft-0.24.4-windows-x64.msi",
-            "sha256": "fcb923fdb0d8678e0ffad670a42fe47d35468454071970200c936b928476d289"
+            "name": "photocraft-0.24.6-windows-x64.msi",
+            "size": 171552768,
+            "url": "https://github.com/storytold/photocraft/releases/download/v0.24.6/photocraft-0.24.6-windows-x64.msi",
+            "sha256": "9a0b652b1088ef3a6f1b3fcea9db8c91bb4d6c5fa9e8a688c9e87dcbd150653d"
           },
           {
             "arch": "arm64",
             "kind": "msi",
-            "name": "photocraft-0.24.4-windows-arm64.msi",
-            "size": 157487104,
-            "url": "https://github.com/storytold/photocraft/releases/download/v0.24.4/photocraft-0.24.4-windows-arm64.msi",
-            "sha256": "c80324711ef8fffa554a3a12a534ded1cb68c6261cbb4b6e2d78e350129efa71"
+            "name": "photocraft-0.24.6-windows-arm64.msi",
+            "size": 160559104,
+            "url": "https://github.com/storytold/photocraft/releases/download/v0.24.6/photocraft-0.24.6-windows-arm64.msi",
+            "sha256": "dbc6fc31dd8e71fce5534af49cfb7a5b1ff531a250776840d3044e04a85e1415"
           },
           {
             "arch": "x64",
             "kind": "zip",
-            "name": "photocraft-0.24.4-windows-x64-portable.zip",
-            "size": 212665411,
-            "url": "https://github.com/storytold/photocraft/releases/download/v0.24.4/photocraft-0.24.4-windows-x64-portable.zip",
-            "sha256": "b10ca07faff8d8440e77485ff96b8916c66fc84d09c518c491e388e57fdd6d1f"
+            "name": "photocraft-0.24.6-windows-x64-portable.zip",
+            "size": 216408913,
+            "url": "https://github.com/storytold/photocraft/releases/download/v0.24.6/photocraft-0.24.6-windows-x64-portable.zip",
+            "sha256": "1ea07afe59fc0e750f3d6bc529fce1834fe36f7985e214e160e84cbe6300b5eb"
           },
           {
             "arch": "arm64",
             "kind": "zip",
-            "name": "photocraft-0.24.4-windows-arm64-portable.zip",
-            "size": 201790964,
-            "url": "https://github.com/storytold/photocraft/releases/download/v0.24.4/photocraft-0.24.4-windows-arm64-portable.zip",
-            "sha256": "a4d13ca7588de0eb344b833ef79c5361de8187fda7b41482ddbee86404b7b35c"
+            "name": "photocraft-0.24.6-windows-arm64-portable.zip",
+            "size": 205355284,
+            "url": "https://github.com/storytold/photocraft/releases/download/v0.24.6/photocraft-0.24.6-windows-arm64-portable.zip",
+            "sha256": "4097142edec8c9ac410a45528dcce4f19daaa99efde74b0f4d66ce4d2c6618cd"
           }
         ]
       },
       "linux": {
-        "tag": "v0.24.4",
-        "date": "2026-12-09T00:24:16Z",
-        "page": "https://github.com/storytold/photocraft/releases/tag/v0.24.4",
+        "tag": "v0.24.6",
+        "date": "2026-12-10T22:33:27Z",
+        "page": "https://github.com/storytold/photocraft/releases/tag/v0.24.6",
         "files": [
           {
             "arch": "x64",
             "kind": "appimage",
-            "name": "photocraft-0.24.4-linux-x86_64.AppImage",
-            "size": 191011320,
-            "url": "https://github.com/storytold/photocraft/releases/download/v0.24.4/photocraft-0.24.4-linux-x86_64.AppImage",
-            "sha256": "f0ee15cde4ca3b9882477d26b6e7445905ee830ebf71e2d6a98f526a674a2c27"
+            "name": "photocraft-0.24.6-linux-x86_64.AppImage",
+            "size": 194345464,
+            "url": "https://github.com/storytold/photocraft/releases/download/v0.24.6/photocraft-0.24.6-linux-x86_64.AppImage",
+            "sha256": "997155e6c0eeec84b90011f5d2e409414d730b9e62dc17b203ffb18edcb899fa"
           },
           {
             "arch": "arm64",
             "kind": "appimage",
-            "name": "photocraft-0.24.4-linux-aarch64.AppImage",
-            "size": 183286280,
-            "url": "https://github.com/storytold/photocraft/releases/download/v0.24.4/photocraft-0.24.4-linux-aarch64.AppImage",
-            "sha256": "fa85534ac2f51153b3c8e567369bf643202af5cb81e61be9bee8929892970e58"
+            "name": "photocraft-0.24.6-linux-aarch64.AppImage",
+            "size": 186853896,
+            "url": "https://github.com/storytold/photocraft/releases/download/v0.24.6/photocraft-0.24.6-linux-aarch64.AppImage",
+            "sha256": "8a06033d0af3b3415565b05b4faa531b386301dc3454eb9b68e73825f921f840"
           },
           {
             "arch": "x64",
             "kind": "deb",
-            "name": "photocraft-0.24.4-linux-x86_64.deb",
-            "size": 208187482,
-            "url": "https://github.com/storytold/photocraft/releases/download/v0.24.4/photocraft-0.24.4-linux-x86_64.deb",
-            "sha256": "9931619ee6a8a76c42841610ec7c2c97ee9f681d91cd4e4fe07b79746fd40b57"
+            "name": "photocraft-0.24.6-linux-x86_64.deb",
+            "size": 211910114,
+            "url": "https://github.com/storytold/photocraft/releases/download/v0.24.6/photocraft-0.24.6-linux-x86_64.deb",
+            "sha256": "56588294050866c4918ef84c8b50f19002ee9f34f5e8e85d787da04f6b72e1c2"
           },
           {
             "arch": "arm64",
             "kind": "deb",
-            "name": "photocraft-0.24.4-linux-aarch64.deb",
-            "size": 202160958,
-            "url": "https://github.com/storytold/photocraft/releases/download/v0.24.4/photocraft-0.24.4-linux-aarch64.deb",
-            "sha256": "0be3c5df2aa8b1c8be72ca54d6a01607ac3f957dcd49abbcb3f61bcdb9018fcc"
+            "name": "photocraft-0.24.6-linux-aarch64.deb",
+            "size": 206071094,
+            "url": "https://github.com/storytold/photocraft/releases/download/v0.24.6/photocraft-0.24.6-linux-aarch64.deb",
+            "sha256": "4a870d51c53feead93eafb32f92f919fcea83ad28442661f7be0c4cf006f5369"
           },
           {
             "arch": "x64",
             "kind": "rpm",
-            "name": "photocraft-0.24.4-linux-x86_64.rpm",
-            "size": 206761344,
-            "url": "https://github.com/storytold/photocraft/releases/download/v0.24.4/photocraft-0.24.4-linux-x86_64.rpm",
-            "sha256": "48e2374593a4f898dee6c9e713fc8c41caad5a5b30bb26717273d26734a75bb7"
+            "name": "photocraft-0.24.6-linux-x86_64.rpm",
+            "size": 210467180,
+            "url": "https://github.com/storytold/photocraft/releases/download/v0.24.6/photocraft-0.24.6-linux-x86_64.rpm",
+            "sha256": "dd301449ace49f33c42809b027ee782f1cd8aa770047279d40b40cdb7b742cdd"
           },
           {
             "arch": "arm64",
             "kind": "rpm",
-            "name": "photocraft-0.24.4-linux-aarch64.rpm",
-            "size": 200265584,
-            "url": "https://github.com/storytold/photocraft/releases/download/v0.24.4/photocraft-0.24.4-linux-aarch64.rpm",
-            "sha256": "7264970e2ce40ab15732ac0835827a61f6f6d9aa510418e5f7ecba171e6f17b1"
+            "name": "photocraft-0.24.6-linux-aarch64.rpm",
+            "size": 204150857,
+            "url": "https://github.com/storytold/photocraft/releases/download/v0.24.6/photocraft-0.24.6-linux-aarch64.rpm",
+            "sha256": "41aac68659aabee76a243612d1fdf7fe0206a384a2ee355275a66c36ea1c6507"
           }
         ]
       }
@@ -4151,7 +4143,7 @@
       "cat": "dev",
       "repo": "dbeaver/dbeaver",
       "lic": "Apache-2.0",
-      "stars": 52662,
+      "stars": 52669,
       "glyph": "code",
       "c": [
         "#4AA8FF",
@@ -4162,7 +4154,7 @@
       "os": "mwl",
       "issue": 5,
       "addedAt": "2026-10-26T15:15:07.055Z",
-      "checkedAt": "2026-12-09T14:58:15.038Z"
+      "checkedAt": "2026-12-10T22:57:44.746Z"
     }
   ],
   "candidates": [],
