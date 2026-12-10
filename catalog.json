@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-09T14:58:15.038Z",
+  "updated": "2026-12-10T05:44:47.499Z",
   "home": "NickGBar/VibeMarket",
   "rules": {
     "votesNeeded": 3,
@@ -14,71 +14,71 @@
   },
   "stars": {
     "00-Evan/shattered-pixel-dungeon": 6938,
-    "ankitects/anki": 33383,
-    "Anuken/Mindustry": 30089,
-    "AppFlowy-IO/AppFlowy": 80174,
-    "audacity/audacity": 19299,
-    "AUTOMATIC1111/stable-diffusion-webui": 165426,
-    "bitwarden/clients": 14420,
-    "blender/blender": 23294,
-    "Comfy-Org/ComfyUI": 150635,
-    "dbeaver/dbeaver": 52660,
-    "ente/ente": 30959,
-    "excalidraw/excalidraw": 137161,
-    "FreeTubeApp/FreeTube": 22663,
-    "ggml-org/llama.cpp": 138448,
-    "ggml-org/whisper.cpp": 56055,
-    "GNOME/gimp": 6653,
-    "godotengine/godot": 121833,
-    "HandBrake/HandBrake": 25301,
-    "HeliBorg/HeliBoard": 6781,
-    "immich-app/immich": 121168,
-    "ImranR98/Obtainium": 22414,
-    "inkscape/inkscape": 4190,
-    "janhq/jan": 46553,
-    "jellyfin/jellyfin": 60326,
-    "jesseduffield/lazygit": 84433,
-    "jgraph/drawio-desktop": 64351,
+    "ankitects/anki": 33391,
+    "Anuken/Mindustry": 30093,
+    "AppFlowy-IO/AppFlowy": 80197,
+    "audacity/audacity": 19302,
+    "AUTOMATIC1111/stable-diffusion-webui": 165427,
+    "bitwarden/clients": 14417,
+    "blender/blender": 23320,
+    "Comfy-Org/ComfyUI": 150695,
+    "dbeaver/dbeaver": 52662,
+    "ente/ente": 30973,
+    "excalidraw/excalidraw": 137182,
+    "FreeTubeApp/FreeTube": 22666,
+    "ggml-org/llama.cpp": 138478,
+    "ggml-org/whisper.cpp": 56069,
+    "GNOME/gimp": 6654,
+    "godotengine/godot": 121856,
+    "HandBrake/HandBrake": 25313,
+    "HeliBorg/HeliBoard": 6784,
+    "immich-app/immich": 121200,
+    "ImranR98/Obtainium": 22436,
+    "inkscape/inkscape": 4191,
+    "janhq/jan": 46568,
+    "jellyfin/jellyfin": 60344,
+    "jesseduffield/lazygit": 84439,
+    "jgraph/drawio-desktop": 64360,
     "jitsi/jitsi-meet-electron": 1638,
-    "KDE/krita": 10915,
-    "keepassxreboot/keepassxc": 30494,
-    "laurent22/joplin": 57535,
-    "LibreOffice/core": 4760,
-    "localsend/localsend": 103017,
-    "logseq/logseq": 45835,
+    "KDE/krita": 10922,
+    "keepassxreboot/keepassxc": 30502,
+    "laurent22/joplin": 57538,
+    "LibreOffice/core": 4763,
+    "localsend/localsend": 103104,
+    "logseq/logseq": 45841,
     "luanti-org/luanti": 13949,
     "mattermost/desktop": 2294,
-    "mltframework/shotcut": 15898,
-    "mpv-player/mpv": 38509,
-    "mullvad/mullvadvpn-app": 7852,
-    "neovim/neovim": 104422,
-    "nomic-ai/gpt4all": 77327,
-    "notepad-plus-plus/notepad-plus-plus": 30101,
-    "obsproject/obs-studio": 80774,
-    "ollama/ollama": 189715,
+    "mltframework/shotcut": 15907,
+    "mpv-player/mpv": 38518,
+    "mullvad/mullvadvpn-app": 7856,
+    "neovim/neovim": 104362,
+    "nomic-ai/gpt4all": 77325,
+    "notepad-plus-plus/notepad-plus-plus": 30108,
+    "obsproject/obs-studio": 80718,
+    "ollama/ollama": 189782,
     "OpenTTD/OpenTTD": 8577,
-    "organicmaps/organicmaps": 16275,
-    "penpot/penpot": 63333,
+    "organicmaps/organicmaps": 16282,
+    "penpot/penpot": 63348,
     "PintaProject/Pinta": 4182,
     "signalapp/Signal-Desktop": 16783,
-    "storytold/designcraft": 5544,
-    "storytold/effectcraft": 9695,
-    "storytold/filmcraft": 19708,
-    "storytold/lightcraft": 16856,
-    "storytold/pdfcraft": 22813,
-    "storytold/photocraft": 83832,
-    "storytold/vectorcraft": 12443,
-    "super-productivity/super-productivity": 24490,
-    "supertuxkart/stk-code": 5520,
-    "syncthing/syncthing": 91566,
-    "tauri-apps/tauri": 113683,
-    "TeamNewPipe/NewPipe": 41296,
-    "thunderbird/thunderbird-android": 14358,
-    "ungoogled-software/ungoogled-chromium": 28464,
-    "videolan/vlc": 20761,
-    "VSCodium/vscodium": 34437,
-    "wesnoth/wesnoth": 7029,
-    "zed-industries/zed": 96610
+    "storytold/designcraft": 5545,
+    "storytold/effectcraft": 9707,
+    "storytold/filmcraft": 19727,
+    "storytold/lightcraft": 16871,
+    "storytold/pdfcraft": 22855,
+    "storytold/photocraft": 83911,
+    "storytold/vectorcraft": 12455,
+    "super-productivity/super-productivity": 24501,
+    "supertuxkart/stk-code": 5521,
+    "syncthing/syncthing": 91591,
+    "tauri-apps/tauri": 113604,
+    "TeamNewPipe/NewPipe": 41310,
+    "thunderbird/thunderbird-android": 14361,
+    "ungoogled-software/ungoogled-chromium": 28472,
+    "videolan/vlc": 20765,
+    "VSCodium/vscodium": 34446,
+    "wesnoth/wesnoth": 7032,
+    "zed-industries/zed": 96626
   },
   "downloads": {
     "00-Evan/shattered-pixel-dungeon": {
@@ -145,71 +145,71 @@
     },
     "ankitects/anki": {
       "mac": {
-        "tag": "26.09.5",
-        "date": "2026-12-02T12:51:45Z",
-        "page": "https://github.com/ankitects/anki/releases/tag/26.09.5",
+        "tag": "26.11",
+        "date": "2026-12-09T16:57:23Z",
+        "page": "https://github.com/ankitects/anki/releases/tag/26.11",
         "files": [
           {
             "arch": "x64",
             "kind": "dmg",
-            "name": "anki-26.09.5-mac-intel.dmg",
-            "size": 247637406,
-            "url": "https://github.com/ankitects/anki/releases/download/26.09.5/anki-26.09.5-mac-intel.dmg",
-            "sha256": "70c0cfba7c292ac9bc038c251c58c04def3edea0e0d4fe33239aa17d93c54988"
+            "name": "anki-26.11-mac-intel.dmg",
+            "size": 238065562,
+            "url": "https://github.com/ankitects/anki/releases/download/26.11/anki-26.11-mac-intel.dmg",
+            "sha256": "eea84c40d4c6067fcec29830d45f2c9524b2214e520c982994c5e1e79b08e553"
           },
           {
             "arch": "arm64",
             "kind": "dmg",
-            "name": "anki-26.09.5-mac-apple.dmg",
-            "size": 227937185,
-            "url": "https://github.com/ankitects/anki/releases/download/26.09.5/anki-26.09.5-mac-apple.dmg",
-            "sha256": "c3212260f790670c3e44ce13e596c79ef26c886797ed8f21d983985d8e1dbe48"
+            "name": "anki-26.11-mac-apple.dmg",
+            "size": 219744056,
+            "url": "https://github.com/ankitects/anki/releases/download/26.11/anki-26.11-mac-apple.dmg",
+            "sha256": "961b20790f26f1f82bd33fb8250071dd9ed4b718bbf110a45c7163a2996cdda0"
           }
         ]
       },
       "win": {
-        "tag": "26.09.5",
-        "date": "2026-12-02T12:51:45Z",
-        "page": "https://github.com/ankitects/anki/releases/tag/26.09.5",
+        "tag": "26.11",
+        "date": "2026-12-09T16:57:23Z",
+        "page": "https://github.com/ankitects/anki/releases/tag/26.11",
         "files": [
           {
             "arch": "x64",
             "kind": "msi",
-            "name": "anki-26.09.5-win-x64.msi",
-            "size": 201641984,
-            "url": "https://github.com/ankitects/anki/releases/download/26.09.5/anki-26.09.5-win-x64.msi",
-            "sha256": "488019b65c9e5c49cf7ae93364ef0add9d6caba45510fff723de68cbdccf8a3a"
+            "name": "anki-26.11-win-x64.msi",
+            "size": 202170368,
+            "url": "https://github.com/ankitects/anki/releases/download/26.11/anki-26.11-win-x64.msi",
+            "sha256": "198418d3356e232533d7bb80c3881fb1b82c20bffc1abe26afcadc17eb5f08d8"
           },
           {
             "arch": "arm64",
             "kind": "msi",
-            "name": "anki-26.09.5-win-arm64.msi",
-            "size": 168230912,
-            "url": "https://github.com/ankitects/anki/releases/download/26.09.5/anki-26.09.5-win-arm64.msi",
-            "sha256": "dd2c508abb6383be06030df1379e8234d8ea3371d2b5c2311cca2f675c14d19c"
+            "name": "anki-26.11-win-arm64.msi",
+            "size": 168800256,
+            "url": "https://github.com/ankitects/anki/releases/download/26.11/anki-26.11-win-arm64.msi",
+            "sha256": "c4c3b75843dde82ed6415a2ae4185e9770ed3151e4e9945aac993e8a1212fbea"
           }
         ]
       },
       "linux": {
-        "tag": "26.09.5",
-        "date": "2026-12-02T12:51:45Z",
-        "page": "https://github.com/ankitects/anki/releases/tag/26.09.5",
+        "tag": "26.11",
+        "date": "2026-12-09T16:57:23Z",
+        "page": "https://github.com/ankitects/anki/releases/tag/26.11",
         "files": [
           {
             "arch": "x64",
             "kind": "tar",
-            "name": "anki-26.09.5-linux-x86_64.tar.zst",
-            "size": 193181205,
-            "url": "https://github.com/ankitects/anki/releases/download/26.09.5/anki-26.09.5-linux-x86_64.tar.zst",
-            "sha256": "fc8a5bfd2bb6cc577f14506378cfa65d1d48ede24fcb8b0d4440cead5f19526d"
+            "name": "anki-26.11-linux-x86_64.tar.zst",
+            "size": 193503232,
+            "url": "https://github.com/ankitects/anki/releases/download/26.11/anki-26.11-linux-x86_64.tar.zst",
+            "sha256": "ebdfa94c7f893c3c45ad9a1de67061350a364f56da3da843406cb65cd9813449"
           },
           {
             "arch": "arm64",
             "kind": "tar",
-            "name": "anki-26.09.5-linux-aarch64.tar.zst",
-            "size": 183480737,
-            "url": "https://github.com/ankitects/anki/releases/download/26.09.5/anki-26.09.5-linux-aarch64.tar.zst",
-            "sha256": "fa232a817ae06247cd6cfcbd244284e52d4cdb4767be032bff0e34ea3000aee0"
+            "name": "anki-26.11-linux-aarch64.tar.zst",
+            "size": 183756922,
+            "url": "https://github.com/ankitects/anki/releases/download/26.11/anki-26.11-linux-aarch64.tar.zst",
+            "sha256": "ee853b82dd9f61c96049759e50d1dba2461af38ad8f50d7a2488b985a7f1a9e3"
           }
         ]
       }
@@ -2473,103 +2473,103 @@
     },
     "neovim/neovim": {
       "mac": {
-        "tag": "v0.12.7",
-        "date": "2026-12-01T13:29:30Z",
-        "page": "https://github.com/neovim/neovim/releases/tag/v0.12.7",
+        "tag": "v0.13.0",
+        "date": "2026-12-09T17:42:01Z",
+        "page": "https://github.com/neovim/neovim/releases/tag/v0.13.0",
         "files": [
           {
             "arch": "x64",
             "kind": "tar",
             "name": "nvim-macos-x86_64.tar.gz",
-            "size": 9845134,
-            "url": "https://github.com/neovim/neovim/releases/download/v0.12.7/nvim-macos-x86_64.tar.gz",
-            "sha256": "1a50e1483158dd5a12e7ebdbdef194848950e25589e948ddfa00ec02fd49c7b5"
+            "size": 10308519,
+            "url": "https://github.com/neovim/neovim/releases/download/v0.13.0/nvim-macos-x86_64.tar.gz",
+            "sha256": "3762e9267659514fd361f3bed754be47ac28b416c4fa83098c88ff2a286eee79"
           },
           {
             "arch": "arm64",
             "kind": "tar",
             "name": "nvim-macos-arm64.tar.gz",
-            "size": 9596369,
-            "url": "https://github.com/neovim/neovim/releases/download/v0.12.7/nvim-macos-arm64.tar.gz",
-            "sha256": "465d836c7a5bf950f026c4f2debc4764f5699a26e56f431da098bcbbfeab2c70"
+            "size": 10047812,
+            "url": "https://github.com/neovim/neovim/releases/download/v0.13.0/nvim-macos-arm64.tar.gz",
+            "sha256": "e7370c530d093f0e3091fb49a0251f541bfa2dcadc09f39acc78521e0f011c47"
           }
         ]
       },
       "win": {
-        "tag": "v0.12.7",
-        "date": "2026-12-01T13:29:30Z",
-        "page": "https://github.com/neovim/neovim/releases/tag/v0.12.7",
+        "tag": "v0.13.0",
+        "date": "2026-12-09T17:42:01Z",
+        "page": "https://github.com/neovim/neovim/releases/tag/v0.13.0",
         "files": [
           {
             "arch": "arm64",
             "kind": "msi",
             "name": "nvim-win-arm64.msi",
-            "size": 13021244,
-            "url": "https://github.com/neovim/neovim/releases/download/v0.12.7/nvim-win-arm64.msi",
-            "sha256": "791903e890e8c7f7787ecdcf2f67461032d3fa249bfed0108636320223786811"
+            "size": 13491160,
+            "url": "https://github.com/neovim/neovim/releases/download/v0.13.0/nvim-win-arm64.msi",
+            "sha256": "14c40122d287e653cef6ca46ec9bf10a2b20830b07d2ae7d3cf6ce0e8e3c5335"
           },
           {
             "arch": "x64",
             "kind": "msi",
             "name": "nvim-win64.msi",
-            "size": 12460092,
-            "url": "https://github.com/neovim/neovim/releases/download/v0.12.7/nvim-win64.msi",
-            "sha256": "b5fed1b8c478602eb83fab2c6cdfaf796a0d9d0d8dfee83abec5cc92961b1ad9"
+            "size": 12942297,
+            "url": "https://github.com/neovim/neovim/releases/download/v0.13.0/nvim-win64.msi",
+            "sha256": "8a6df85c51457e44fb2f779a4591c1e26a9d5463a5e08d031a17a43b9cecafad"
           },
           {
             "arch": "arm64",
             "kind": "zip",
             "name": "nvim-win-arm64.zip",
-            "size": 13191206,
-            "url": "https://github.com/neovim/neovim/releases/download/v0.12.7/nvim-win-arm64.zip",
-            "sha256": "c39f908464ef7b6d9ab2afa8e65b649c336d28b68e9fbe2ffd37a522220fd629"
+            "size": 13702916,
+            "url": "https://github.com/neovim/neovim/releases/download/v0.13.0/nvim-win-arm64.zip",
+            "sha256": "51a78c5ea1efeeb1b2a4c2251f5816dbe59c69aac2579c383e68fe7cc5c20de8"
           },
           {
             "arch": "x64",
             "kind": "zip",
             "name": "nvim-win64.zip",
-            "size": 12625111,
-            "url": "https://github.com/neovim/neovim/releases/download/v0.12.7/nvim-win64.zip",
-            "sha256": "c487a2c4fbbe633b62e2c981dbd775c1fd01e11312043d15ca613532565e54ab"
+            "size": 13140088,
+            "url": "https://github.com/neovim/neovim/releases/download/v0.13.0/nvim-win64.zip",
+            "sha256": "9d740f043722c2c400d36d8ca3fd2e56b8b4438c2dc52e4070111a91194537b8"
           }
         ]
       },
       "linux": {
-        "tag": "v0.12.7",
-        "date": "2026-12-01T13:29:30Z",
-        "page": "https://github.com/neovim/neovim/releases/tag/v0.12.7",
+        "tag": "v0.13.0",
+        "date": "2026-12-09T17:42:01Z",
+        "page": "https://github.com/neovim/neovim/releases/tag/v0.13.0",
         "files": [
           {
             "arch": "x64",
             "kind": "appimage",
             "name": "nvim-linux-x86_64.appimage",
-            "size": 11450872,
-            "url": "https://github.com/neovim/neovim/releases/download/v0.12.7/nvim-linux-x86_64.appimage",
-            "sha256": "597eb0fe95d4d82a7f6042c4acb587453cd9368535f913a18a8b1f0a81c7b7f1"
+            "size": 11917816,
+            "url": "https://github.com/neovim/neovim/releases/download/v0.13.0/nvim-linux-x86_64.appimage",
+            "sha256": "d5858ee18ca10964e5534b07e6f39764aadf437cae98df7d8fbc21f820a7e99d"
           },
           {
             "arch": "arm64",
             "kind": "appimage",
             "name": "nvim-linux-arm64.appimage",
-            "size": 11360776,
-            "url": "https://github.com/neovim/neovim/releases/download/v0.12.7/nvim-linux-arm64.appimage",
-            "sha256": "279b6902e6b83c36a725f63a7462f2809a16083a4e05a3270428023eac33bbc2"
+            "size": 11823624,
+            "url": "https://github.com/neovim/neovim/releases/download/v0.13.0/nvim-linux-arm64.appimage",
+            "sha256": "f25c7ac4b9c8d33d7f502d645db177868c4023b7f82efbbb59dc0372fe0e94c7"
           },
           {
             "arch": "x64",
             "kind": "tar",
             "name": "nvim-linux-x86_64.tar.gz",
-            "size": 11409691,
-            "url": "https://github.com/neovim/neovim/releases/download/v0.12.7/nvim-linux-x86_64.tar.gz",
-            "sha256": "bb488a65a18b75c4bf35f128ac91b962eab845ba0e89685f33609b70f6090a12"
+            "size": 11911366,
+            "url": "https://github.com/neovim/neovim/releases/download/v0.13.0/nvim-linux-x86_64.tar.gz",
+            "sha256": "c5729f72f4e1928b5a986237f6b9e0751471724734389c3d6110dab857a805a0"
           },
           {
             "arch": "arm64",
             "kind": "tar",
             "name": "nvim-linux-arm64.tar.gz",
-            "size": 11366622,
-            "url": "https://github.com/neovim/neovim/releases/download/v0.12.7/nvim-linux-arm64.tar.gz",
-            "sha256": "30a7b798b35426f6d3197c6b780f6f3860125c14f8cc12d10df1d43e60aee4eb"
+            "size": 11865065,
+            "url": "https://github.com/neovim/neovim/releases/download/v0.13.0/nvim-linux-arm64.tar.gz",
+            "sha256": "2b7008f7f7dbf794b5d9e9a21422d629b4e46df98954b67eca1e0700c21f98b8"
           }
         ]
       }
@@ -2877,117 +2877,6 @@
             "size": 57200680,
             "url": "https://github.com/PintaProject/Pinta/releases/download/3.1.2/Pinta-arm64.exe",
             "sha256": "86e8804f6199aaa83674945b098133a5608a661224fa17df0edc89b984c6203e"
-          }
-        ]
-      }
-    },
-    "storytold/designcraft": {
-      "mac": {
-        "tag": "v0.22.0",
-        "date": "2026-11-28T21:18:29Z",
-        "page": "https://github.com/storytold/designcraft/releases/tag/v0.22.0",
-        "files": [
-          {
-            "arch": "universal",
-            "kind": "dmg",
-            "name": "designcraft-0.22.0-macos-universal.dmg",
-            "size": 277520533,
-            "url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-macos-universal.dmg",
-            "sha256": "46ad9c9826ec5915d4682d22b5add6dab96e34b4b1ae77bdaec2284412dd3443"
-          }
-        ]
-      },
-      "win": {
-        "tag": "v0.22.0",
-        "date": "2026-11-28T21:18:29Z",
-        "page": "https://github.com/storytold/designcraft/releases/tag/v0.22.0",
-        "files": [
-          {
-            "arch": "x64",
-            "kind": "msi",
-            "name": "designcraft-0.22.0-windows-x64.msi",
-            "size": 108568576,
-            "url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-windows-x64.msi",
-            "sha256": "f6d3c2f84b63fe16a543b4b8c93b7f2426d7037501a6e1d14f75c768586d177c"
-          },
-          {
-            "arch": "arm64",
-            "kind": "msi",
-            "name": "designcraft-0.22.0-windows-arm64.msi",
-            "size": 103137280,
-            "url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-windows-arm64.msi",
-            "sha256": "9370b339a7d6291cbed7b675b42498513c23869b952763a3d6034f1cf58a0cfc"
-          },
-          {
-            "arch": "x64",
-            "kind": "zip",
-            "name": "designcraft-0.22.0-windows-x64-portable.zip",
-            "size": 140102135,
-            "url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-windows-x64-portable.zip",
-            "sha256": "975b67734e1c8f681d31ee070811d30655d7443ece5dafa2598783af818c2b9c"
-          },
-          {
-            "arch": "arm64",
-            "kind": "zip",
-            "name": "designcraft-0.22.0-windows-arm64-portable.zip",
-            "size": 134165834,
-            "url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-windows-arm64-portable.zip",
-            "sha256": "81528edbc2f425605ef0cbc7510ccd61d2124070d945babf07712468d9294cf2"
-          }
-        ]
-      },
-      "linux": {
-        "tag": "v0.22.0",
-        "date": "2026-11-28T21:18:29Z",
-        "page": "https://github.com/storytold/designcraft/releases/tag/v0.22.0",
-        "files": [
-          {
-            "arch": "x64",
-            "kind": "appimage",
-            "name": "designcraft-0.22.0-linux-x86_64.AppImage",
-            "size": 130800120,
-            "url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-linux-x86_64.AppImage",
-            "sha256": "f848d467e462c408dcab166d70f4c1b4a847cc0d2975e593441f03d752a7efa4"
-          },
-          {
-            "arch": "arm64",
-            "kind": "appimage",
-            "name": "designcraft-0.22.0-linux-aarch64.AppImage",
-            "size": 125950472,
-            "url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-linux-aarch64.AppImage",
-            "sha256": "edce6504ae81846c10c4a28533cde6539ff3484cf69fe767d011dad7835efbd9"
-          },
-          {
-            "arch": "x64",
-            "kind": "deb",
-            "name": "designcraft-0.22.0-linux-x86_64.deb",
-            "size": 140833028,
-            "url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-linux-x86_64.deb",
-            "sha256": "f8f15868641670ca866fa065e2d414d50b9d9c452ddea4ac2a892043c242d4c7"
-          },
-          {
-            "arch": "arm64",
-            "kind": "deb",
-            "name": "designcraft-0.22.0-linux-aarch64.deb",
-            "size": 136963414,
-            "url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-linux-aarch64.deb",
-            "sha256": "535fe2484454c603fd45c8a29a4cbbd2f1a5a843e895a55bbc6bd9019ded4da8"
-          },
-          {
-            "arch": "x64",
-            "kind": "rpm",
-            "name": "designcraft-0.22.0-linux-x86_64.rpm",
-            "size": 140027940,
-            "url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-linux-x86_64.rpm",
-            "sha256": "9024f97743922f747bd0a422551eddaaf4a8ac062c6044e0dae50c2d311c4239"
-          },
-          {
-            "arch": "arm64",
-            "kind": "rpm",
-            "name": "designcraft-0.22.0-linux-aarch64.rpm",
-            "size": 135993045,
-            "url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-linux-aarch64.rpm",
-            "sha256": "17637abbd3650203494035d10cf6a5eba1a3c7fa4ce42fcd6377b3bd958cbfe5"
           }
         ]
       }
@@ -4184,71 +4073,71 @@
     },
     "zed-industries/zed": {
       "mac": {
-        "tag": "v1.31.0",
-        "date": "2026-12-02T16:05:52Z",
-        "page": "https://github.com/zed-industries/zed/releases/tag/v1.31.0",
+        "tag": "v1.32.0",
+        "date": "2026-12-09T16:06:59Z",
+        "page": "https://github.com/zed-industries/zed/releases/tag/v1.32.0",
         "files": [
           {
             "arch": "x64",
             "kind": "dmg",
             "name": "Zed-x86_64.dmg",
-            "size": 99789599,
-            "url": "https://github.com/zed-industries/zed/releases/download/v1.31.0/Zed-x86_64.dmg",
-            "sha256": "98abce659bd96daaa19ede1861fb99db3e6bf6c21dcb7987558375310e846350"
+            "size": 100008260,
+            "url": "https://github.com/zed-industries/zed/releases/download/v1.32.0/Zed-x86_64.dmg",
+            "sha256": "5cd5b054c87d5610102c1a2c62e509c6314a590feb9a3c4b660dd33c132d3f8a"
           },
           {
             "arch": "arm64",
             "kind": "dmg",
             "name": "Zed-aarch64.dmg",
-            "size": 90717172,
-            "url": "https://github.com/zed-industries/zed/releases/download/v1.31.0/Zed-aarch64.dmg",
-            "sha256": "bc101faab896a34f4f10f09ccb39edbbccc06aa4ba8b220703b6173d7284abf0"
+            "size": 90961234,
+            "url": "https://github.com/zed-industries/zed/releases/download/v1.32.0/Zed-aarch64.dmg",
+            "sha256": "93c3534a5947ad3064ea676ffeb36750e98397b0724c9819c8abb07dbb7ceaae"
           }
         ]
       },
       "win": {
-        "tag": "v1.31.0",
-        "date": "2026-12-02T16:05:52Z",
-        "page": "https://github.com/zed-industries/zed/releases/tag/v1.31.0",
+        "tag": "v1.32.0",
+        "date": "2026-12-09T16:06:59Z",
+        "page": "https://github.com/zed-industries/zed/releases/tag/v1.32.0",
         "files": [
           {
             "arch": "x64",
             "kind": "exe",
             "name": "Zed-x86_64.exe",
-            "size": 67076272,
-            "url": "https://github.com/zed-industries/zed/releases/download/v1.31.0/Zed-x86_64.exe",
-            "sha256": "03292dedf0ab8be2e83d5bac0b19a2f17efef2c6df025ec2b741d0cb166aa473"
+            "size": 67214936,
+            "url": "https://github.com/zed-industries/zed/releases/download/v1.32.0/Zed-x86_64.exe",
+            "sha256": "d42f86ec6ee91b26a33cceaea2a2ded8c04dd78fa164cc03e1a4ba40c4d3aa51"
           },
           {
             "arch": "arm64",
             "kind": "exe",
             "name": "Zed-aarch64.exe",
-            "size": 59335488,
-            "url": "https://github.com/zed-industries/zed/releases/download/v1.31.0/Zed-aarch64.exe",
-            "sha256": "10f8d9eabaed49932c0d3a11f0934fbf1d8fa2561a0e1c5d1ff210892a432dec"
+            "size": 59502304,
+            "url": "https://github.com/zed-industries/zed/releases/download/v1.32.0/Zed-aarch64.exe",
+            "sha256": "c2a1fa62d3bd8628017808f07109485a20f7af1bd7aec210951af59ec43c5e37"
           }
         ]
       },
       "linux": {
-        "tag": "v1.31.0",
-        "date": "2026-12-02T16:05:52Z",
-        "page": "https://github.com/zed-industries/zed/releases/tag/v1.31.0",
+        "tag": "v1.32.0",
+        "date": "2026-12-09T16:06:59Z",
+        "page": "https://github.com/zed-industries/zed/releases/tag/v1.32.0",
         "files": [
           {
             "arch": "x64",
             "kind": "tar",
             "name": "zed-linux-x86_64.tar.gz",
-            "size": 93625712,
-            "url": "https://github.com/zed-industries/zed/releases/download/v1.31.0/zed-linux-x86_64.tar.gz",
-            "sha256": "24c3e7d00b06271e9f20d71f4b9bff9809e6a02d84f4dc28c32f9aa89c322bb7"
+            "size": 93778525,
+            "url": "https://github.com/zed-industries/zed/releases/download/v1.32.0/zed-linux-x86_64.tar.gz",
+            "sha256": "ce164b3f1f92cc947379c6c1dad359d0d7ac05fe1439a5ef387f4ddbc2a8221c"
           },
           {
             "arch": "arm64",
             "kind": "tar",
             "name": "zed-linux-aarch64.tar.gz",
-            "size": 88123149,
-            "url": "https://github.com/zed-industries/zed/releases/download/v1.31.0/zed-linux-aarch64.tar.gz",
-            "sha256": "5b211035b3f3cfa699f863bde3af0f84be53ade1be983512a9bc19247035d89a"
+            "size": 88330565,
+            "url": "https://github.com/zed-industries/zed/releases/download/v1.32.0/zed-linux-aarch64.tar.gz",
+            "sha256": "5d173bfe96b879093257d32e0aaa0d4c80911cb9ac553626a10f151d1eae1372"
           }
         ]
       }
@@ -4262,7 +4151,7 @@
       "cat": "dev",
       "repo": "dbeaver/dbeaver",
       "lic": "Apache-2.0",
-      "stars": 52660,
+      "stars": 52662,
       "glyph": "code",
       "c": [
         "#4AA8FF",
