@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-10T22:57:44.746Z",
+  "updated": "2026-12-11T12:04:12.197Z",
   "home": "NickGBar/VibeMarket",
   "rules": {
     "votesNeeded": 3,
@@ -13,72 +13,72 @@
     "reportsToHide": 3
   },
   "stars": {
-    "00-Evan/shattered-pixel-dungeon": 6943,
-    "ankitects/anki": 33413,
-    "Anuken/Mindustry": 30095,
-    "AppFlowy-IO/AppFlowy": 80240,
-    "audacity/audacity": 19306,
-    "AUTOMATIC1111/stable-diffusion-webui": 165426,
-    "bitwarden/clients": 14425,
-    "blender/blender": 23345,
-    "Comfy-Org/ComfyUI": 150793,
-    "dbeaver/dbeaver": 52669,
-    "ente/ente": 30988,
-    "excalidraw/excalidraw": 137214,
-    "FreeTubeApp/FreeTube": 22673,
-    "ggml-org/llama.cpp": 138630,
-    "ggml-org/whisper.cpp": 56087,
-    "GNOME/gimp": 6656,
-    "godotengine/godot": 121888,
-    "HandBrake/HandBrake": 25326,
-    "HeliBorg/HeliBoard": 6789,
-    "immich-app/immich": 121250,
-    "ImranR98/Obtainium": 22475,
-    "inkscape/inkscape": 4191,
-    "janhq/jan": 46586,
-    "jellyfin/jellyfin": 60368,
-    "jesseduffield/lazygit": 84443,
-    "jgraph/drawio-desktop": 64368,
-    "jitsi/jitsi-meet-electron": 1638,
-    "KDE/krita": 10924,
-    "keepassxreboot/keepassxc": 30515,
-    "laurent22/joplin": 57545,
-    "LibreOffice/core": 4767,
-    "localsend/localsend": 103228,
-    "logseq/logseq": 45849,
-    "luanti-org/luanti": 13950,
+    "00-Evan/shattered-pixel-dungeon": 6948,
+    "ankitects/anki": 33427,
+    "Anuken/Mindustry": 30102,
+    "AppFlowy-IO/AppFlowy": 80258,
+    "audacity/audacity": 19311,
+    "AUTOMATIC1111/stable-diffusion-webui": 165425,
+    "bitwarden/clients": 14428,
+    "blender/blender": 23356,
+    "Comfy-Org/ComfyUI": 150872,
+    "dbeaver/dbeaver": 52673,
+    "ente/ente": 31001,
+    "excalidraw/excalidraw": 137247,
+    "FreeTubeApp/FreeTube": 22682,
+    "ggml-org/llama.cpp": 138749,
+    "ggml-org/whisper.cpp": 56102,
+    "GNOME/gimp": 6659,
+    "godotengine/godot": 121927,
+    "HandBrake/HandBrake": 25333,
+    "HeliBorg/HeliBoard": 6794,
+    "immich-app/immich": 121274,
+    "ImranR98/Obtainium": 22489,
+    "inkscape/inkscape": 4193,
+    "janhq/jan": 46602,
+    "jellyfin/jellyfin": 60389,
+    "jesseduffield/lazygit": 84454,
+    "jgraph/drawio-desktop": 64383,
+    "jitsi/jitsi-meet-electron": 1639,
+    "KDE/krita": 10931,
+    "keepassxreboot/keepassxc": 30520,
+    "laurent22/joplin": 57555,
+    "LibreOffice/core": 4773,
+    "localsend/localsend": 103313,
+    "logseq/logseq": 45855,
+    "luanti-org/luanti": 13953,
     "mattermost/desktop": 2294,
-    "mltframework/shotcut": 15913,
-    "mpv-player/mpv": 38532,
-    "mullvad/mullvadvpn-app": 7861,
-    "neovim/neovim": 104370,
-    "nomic-ai/gpt4all": 77327,
-    "notepad-plus-plus/notepad-plus-plus": 30113,
-    "obsproject/obs-studio": 80757,
-    "ollama/ollama": 189861,
-    "OpenTTD/OpenTTD": 8578,
-    "organicmaps/organicmaps": 16291,
-    "penpot/penpot": 63379,
-    "PintaProject/Pinta": 4183,
-    "signalapp/Signal-Desktop": 16785,
-    "storytold/designcraft": 5546,
-    "storytold/effectcraft": 9742,
-    "storytold/filmcraft": 19748,
-    "storytold/lightcraft": 16888,
-    "storytold/pdfcraft": 22883,
-    "storytold/photocraft": 84008,
-    "storytold/vectorcraft": 12473,
-    "super-productivity/super-productivity": 24517,
-    "supertuxkart/stk-code": 5522,
-    "syncthing/syncthing": 91618,
-    "tauri-apps/tauri": 113615,
-    "TeamNewPipe/NewPipe": 41323,
+    "mltframework/shotcut": 15918,
+    "mpv-player/mpv": 38539,
+    "mullvad/mullvadvpn-app": 7864,
+    "neovim/neovim": 104378,
+    "nomic-ai/gpt4all": 77330,
+    "notepad-plus-plus/notepad-plus-plus": 30122,
+    "obsproject/obs-studio": 80781,
+    "ollama/ollama": 189921,
+    "OpenTTD/OpenTTD": 8580,
+    "organicmaps/organicmaps": 16299,
+    "penpot/penpot": 63400,
+    "PintaProject/Pinta": 4184,
+    "signalapp/Signal-Desktop": 16788,
+    "storytold/designcraft": 5550,
+    "storytold/effectcraft": 9757,
+    "storytold/filmcraft": 19763,
+    "storytold/lightcraft": 16900,
+    "storytold/pdfcraft": 22909,
+    "storytold/photocraft": 84101,
+    "storytold/vectorcraft": 12482,
+    "super-productivity/super-productivity": 24530,
+    "supertuxkart/stk-code": 5525,
+    "syncthing/syncthing": 91644,
+    "tauri-apps/tauri": 113622,
+    "TeamNewPipe/NewPipe": 41333,
     "thunderbird/thunderbird-android": 14364,
-    "ungoogled-software/ungoogled-chromium": 28477,
-    "videolan/vlc": 20770,
-    "VSCodium/vscodium": 34454,
-    "wesnoth/wesnoth": 7032,
-    "zed-industries/zed": 96668
+    "ungoogled-software/ungoogled-chromium": 28480,
+    "videolan/vlc": 20778,
+    "VSCodium/vscodium": 34459,
+    "wesnoth/wesnoth": 7031,
+    "zed-industries/zed": 96699
   },
   "downloads": {
     "00-Evan/shattered-pixel-dungeon": {
@@ -216,118 +216,118 @@
     },
     "AppFlowy-IO/AppFlowy": {
       "mac": {
-        "tag": "0.15.2",
-        "date": "2026-12-07T04:06:47Z",
-        "page": "https://github.com/AppFlowy-IO/AppFlowy/releases/tag/0.15.2",
+        "tag": "0.15.3",
+        "date": "2026-12-11T08:25:23Z",
+        "page": "https://github.com/AppFlowy-IO/AppFlowy/releases/tag/0.15.3",
         "files": [
           {
             "arch": "universal",
             "kind": "dmg",
-            "name": "AppFlowy-0.15.2-macos-universal.dmg",
-            "size": 233850546,
-            "url": "https://github.com/AppFlowy-IO/AppFlowy/releases/download/0.15.2/AppFlowy-0.15.2-macos-universal.dmg",
-            "sha256": "f9d4a8729564ff8e1a131be8ba470bfc76697de463a2a669db5cbce83d56e2a4"
+            "name": "AppFlowy-0.15.3-macos-universal.dmg",
+            "size": 235098433,
+            "url": "https://github.com/AppFlowy-IO/AppFlowy/releases/download/0.15.3/AppFlowy-0.15.3-macos-universal.dmg",
+            "sha256": "a7557c853a468d3e3cc1ee4338afd3fe459eb67ed8671c0b3d917ebb2c0c3b75"
           },
           {
             "arch": "x64",
             "kind": "dmg",
-            "name": "AppFlowy-0.15.2-macos-x86_64.dmg",
-            "size": 129370135,
-            "url": "https://github.com/AppFlowy-IO/AppFlowy/releases/download/0.15.2/AppFlowy-0.15.2-macos-x86_64.dmg",
-            "sha256": "fa448d7fd31a3866e35a17aa092c2cd8295ed19a92a5f7f5722b4777e79369c8"
+            "name": "AppFlowy-0.15.3-macos-x86_64.dmg",
+            "size": 130007362,
+            "url": "https://github.com/AppFlowy-IO/AppFlowy/releases/download/0.15.3/AppFlowy-0.15.3-macos-x86_64.dmg",
+            "sha256": "3715de60ae890d39ab2d357a487f6be2742ffcffd1949e5bd897be789c872d77"
           },
           {
             "arch": "arm64",
             "kind": "dmg",
-            "name": "AppFlowy-0.15.2-macos-arm64.dmg",
-            "size": 120378570,
-            "url": "https://github.com/AppFlowy-IO/AppFlowy/releases/download/0.15.2/AppFlowy-0.15.2-macos-arm64.dmg",
-            "sha256": "ed73028449dcc2f20f5a1148c604d65c750172c7d8e9c30ae7936c74bb77983f"
+            "name": "AppFlowy-0.15.3-macos-arm64.dmg",
+            "size": 120954511,
+            "url": "https://github.com/AppFlowy-IO/AppFlowy/releases/download/0.15.3/AppFlowy-0.15.3-macos-arm64.dmg",
+            "sha256": "6ee6f472ba5947fd6d54c2ba0097b8a7d6e9681f0a14e4f54af6ed02567f5bff"
           },
           {
             "arch": "universal",
             "kind": "zip",
-            "name": "AppFlowy-0.15.2-macos-universal.zip",
-            "size": 235716382,
-            "url": "https://github.com/AppFlowy-IO/AppFlowy/releases/download/0.15.2/AppFlowy-0.15.2-macos-universal.zip",
-            "sha256": "50422f7be0a2062ac19cab423a48e1db6ee90117bd4679955e3212ca69e0c617"
+            "name": "AppFlowy-0.15.3-macos-universal.zip",
+            "size": 236979909,
+            "url": "https://github.com/AppFlowy-IO/AppFlowy/releases/download/0.15.3/AppFlowy-0.15.3-macos-universal.zip",
+            "sha256": "e32e9feba36996154f5fe257b7b699e32636a0a914d872a95ae5c7f3c8e8a439"
           },
           {
             "arch": "arm64",
             "kind": "zip",
-            "name": "AppFlowy-0.15.2-macos-arm64.zip",
-            "size": 121656146,
-            "url": "https://github.com/AppFlowy-IO/AppFlowy/releases/download/0.15.2/AppFlowy-0.15.2-macos-arm64.zip",
-            "sha256": "07fa59a7221e2db820003795dd178f2fb0f2507038180660cdc941826c8b7506"
+            "name": "AppFlowy-0.15.3-macos-arm64.zip",
+            "size": 122252344,
+            "url": "https://github.com/AppFlowy-IO/AppFlowy/releases/download/0.15.3/AppFlowy-0.15.3-macos-arm64.zip",
+            "sha256": "b77a8b9b5027e8755ce18fffc4af6fe9427aa146a81fffb6d99c7477aea375f7"
           }
         ]
       },
       "win": {
-        "tag": "0.15.2",
-        "date": "2026-12-07T04:06:47Z",
-        "page": "https://github.com/AppFlowy-IO/AppFlowy/releases/tag/0.15.2",
+        "tag": "0.15.3",
+        "date": "2026-12-11T08:25:23Z",
+        "page": "https://github.com/AppFlowy-IO/AppFlowy/releases/tag/0.15.3",
         "files": [
           {
             "arch": "x64",
             "kind": "exe",
-            "name": "AppFlowy-0.15.2-windows-x86_64.exe",
-            "size": 97818664,
-            "url": "https://github.com/AppFlowy-IO/AppFlowy/releases/download/0.15.2/AppFlowy-0.15.2-windows-x86_64.exe",
-            "sha256": "f9a235b91b527ea0c88782a1ac2f25670c90db366fcdcb4b5b50a446c3dfe61b"
+            "name": "AppFlowy-0.15.3-windows-x86_64.exe",
+            "size": 98118096,
+            "url": "https://github.com/AppFlowy-IO/AppFlowy/releases/download/0.15.3/AppFlowy-0.15.3-windows-x86_64.exe",
+            "sha256": "f85e4313a6c34f5f58d31e4c4701943378eb69a323eb670261787014da957d63"
           },
           {
             "arch": "x64",
             "kind": "zip",
-            "name": "AppFlowy-0.15.2-windows-x86_64.zip",
-            "size": 138611932,
-            "url": "https://github.com/AppFlowy-IO/AppFlowy/releases/download/0.15.2/AppFlowy-0.15.2-windows-x86_64.zip",
-            "sha256": "451db0f05d635972f0fef78bf44e83c69104a9da177ad38401eeb4ec9ae19309"
+            "name": "AppFlowy-0.15.3-windows-x86_64.zip",
+            "size": 139272932,
+            "url": "https://github.com/AppFlowy-IO/AppFlowy/releases/download/0.15.3/AppFlowy-0.15.3-windows-x86_64.zip",
+            "sha256": "e4f309ac4496fd5c41fc9d458263b0edfa3fd7f712d0fb905eaf50cfcde3e44f"
           }
         ]
       },
       "linux": {
-        "tag": "0.15.2",
-        "date": "2026-12-07T04:06:47Z",
-        "page": "https://github.com/AppFlowy-IO/AppFlowy/releases/tag/0.15.2",
+        "tag": "0.15.3",
+        "date": "2026-12-11T08:25:23Z",
+        "page": "https://github.com/AppFlowy-IO/AppFlowy/releases/tag/0.15.3",
         "files": [
           {
             "arch": "x64",
             "kind": "appimage",
-            "name": "AppFlowy-0.15.2-linux-x86_64.AppImage",
-            "size": 192289272,
-            "url": "https://github.com/AppFlowy-IO/AppFlowy/releases/download/0.15.2/AppFlowy-0.15.2-linux-x86_64.AppImage",
-            "sha256": "0036180d6ac865d352287bbe9b2f106bbc8c3739fa1d7fda15b8a196c7ca9201"
+            "name": "AppFlowy-0.15.3-linux-x86_64.AppImage",
+            "size": 192805368,
+            "url": "https://github.com/AppFlowy-IO/AppFlowy/releases/download/0.15.3/AppFlowy-0.15.3-linux-x86_64.AppImage",
+            "sha256": "ac0124c4ea59544bd292d1ec2ad306506d9ca40b2bfc72d63e7b570cce615e1f"
           },
           {
             "arch": "x64",
             "kind": "deb",
-            "name": "AppFlowy-0.15.2-linux-x86_64.deb",
-            "size": 151189004,
-            "url": "https://github.com/AppFlowy-IO/AppFlowy/releases/download/0.15.2/AppFlowy-0.15.2-linux-x86_64.deb",
-            "sha256": "340df8863d98eaa7411ad2f5f348f698c2698e88170a308c3fc4b94592914f81"
+            "name": "AppFlowy-0.15.3-linux-x86_64.deb",
+            "size": 152047476,
+            "url": "https://github.com/AppFlowy-IO/AppFlowy/releases/download/0.15.3/AppFlowy-0.15.3-linux-x86_64.deb",
+            "sha256": "c0507d8d5d9c3000a2095fc5118a836959fba8fb67ae7c108c1afb685a5c864e"
           },
           {
             "arch": "x64",
             "kind": "rpm",
-            "name": "AppFlowy-0.15.2-linux-x86_64.rpm",
-            "size": 206567678,
-            "url": "https://github.com/AppFlowy-IO/AppFlowy/releases/download/0.15.2/AppFlowy-0.15.2-linux-x86_64.rpm",
-            "sha256": "a04c094bd4fcb64643917edca3068f5089b27a98126a1e7679bbd5f298c7766f"
+            "name": "AppFlowy-0.15.3-linux-x86_64.rpm",
+            "size": 207151066,
+            "url": "https://github.com/AppFlowy-IO/AppFlowy/releases/download/0.15.3/AppFlowy-0.15.3-linux-x86_64.rpm",
+            "sha256": "af7cf589a3ccd12fee117a6bb7db28c342442b5309afbc31104e423eb6400118"
           }
         ]
       },
       "android": {
-        "tag": "0.15.2",
-        "date": "2026-12-07T04:06:47Z",
-        "page": "https://github.com/AppFlowy-IO/AppFlowy/releases/tag/0.15.2",
+        "tag": "0.15.3",
+        "date": "2026-12-11T08:25:23Z",
+        "page": "https://github.com/AppFlowy-IO/AppFlowy/releases/tag/0.15.3",
         "files": [
           {
             "arch": "any",
             "kind": "apk",
-            "name": "AppFlowy-0.15.2-android.apk",
-            "size": 252209434,
-            "url": "https://github.com/AppFlowy-IO/AppFlowy/releases/download/0.15.2/AppFlowy-0.15.2-android.apk",
-            "sha256": "1372ae58d1c6499c0def8f2d03943af38292ef2a7dd8e498226d31083366a7a6"
+            "name": "AppFlowy-0.15.3-android.apk",
+            "size": 253537754,
+            "url": "https://github.com/AppFlowy-IO/AppFlowy/releases/download/0.15.3/AppFlowy-0.15.3-android.apk",
+            "sha256": "df52ef64ccc25cece27d4066af1832c293f051c6cd7490a19fa55ca1b2f702c6"
           }
         ]
       }
@@ -729,135 +729,135 @@
     },
     "FreeTubeApp/FreeTube": {
       "mac": {
-        "tag": "v0.26.0-beta",
-        "date": "2026-11-02T08:37:57Z",
-        "page": "https://github.com/FreeTubeApp/FreeTube/releases/tag/v0.26.0-beta",
+        "tag": "v0.26.1-beta",
+        "date": "2026-12-11T07:51:36Z",
+        "page": "https://github.com/FreeTubeApp/FreeTube/releases/tag/v0.26.1-beta",
         "files": [
           {
             "arch": "x64",
             "kind": "dmg",
-            "name": "freetube-0.26.0-beta-mac-x64.dmg",
-            "size": 138116307,
-            "url": "https://github.com/FreeTubeApp/FreeTube/releases/download/v0.26.0-beta/freetube-0.26.0-beta-mac-x64.dmg",
-            "sha256": "2e9343898c6a33acf7e48f81c24d97c7fe45cb7c942ab6e27c509118a03b18cb"
+            "name": "freetube-0.26.1-beta-mac-x64.dmg",
+            "size": 138116415,
+            "url": "https://github.com/FreeTubeApp/FreeTube/releases/download/v0.26.1-beta/freetube-0.26.1-beta-mac-x64.dmg",
+            "sha256": "2950663415b697bceef2e0feff2f92e8502b234cddd00ca2baea789de99e2670"
           },
           {
             "arch": "arm64",
             "kind": "dmg",
-            "name": "freetube-0.26.0-beta-mac-arm64.dmg",
-            "size": 131556841,
-            "url": "https://github.com/FreeTubeApp/FreeTube/releases/download/v0.26.0-beta/freetube-0.26.0-beta-mac-arm64.dmg",
-            "sha256": "16b49e40297e35806aec173d2f2a9f2bf85e1e377207d40ac365c59e7a73a8b2"
+            "name": "freetube-0.26.1-beta-mac-arm64.dmg",
+            "size": 131556931,
+            "url": "https://github.com/FreeTubeApp/FreeTube/releases/download/v0.26.1-beta/freetube-0.26.1-beta-mac-arm64.dmg",
+            "sha256": "cc05eed309ea50005f69e8c082cabe75b94732f434477b77362e20393df0692b"
           },
           {
             "arch": "x64",
             "kind": "zip",
-            "name": "freetube-0.26.0-beta-mac-x64.zip",
-            "size": 133746266,
-            "url": "https://github.com/FreeTubeApp/FreeTube/releases/download/v0.26.0-beta/freetube-0.26.0-beta-mac-x64.zip",
-            "sha256": "102df0402393df90f20ce7532ca3fe24379250d91c727ece99a6b9e81266c469"
+            "name": "freetube-0.26.1-beta-mac-x64.zip",
+            "size": 133746379,
+            "url": "https://github.com/FreeTubeApp/FreeTube/releases/download/v0.26.1-beta/freetube-0.26.1-beta-mac-x64.zip",
+            "sha256": "c8482f8658e938be28eec39d4deb00b99e4fb5dd3ccc9df459f08d78a13ecc9a"
           },
           {
             "arch": "arm64",
             "kind": "zip",
-            "name": "freetube-0.26.0-beta-mac-arm64.zip",
-            "size": 127183281,
-            "url": "https://github.com/FreeTubeApp/FreeTube/releases/download/v0.26.0-beta/freetube-0.26.0-beta-mac-arm64.zip",
-            "sha256": "b1fc5dbe0baf37ee885e7fe8bfbce2c311512ea8465512d14a76b43b5d9d1adf"
+            "name": "freetube-0.26.1-beta-mac-arm64.zip",
+            "size": 127183397,
+            "url": "https://github.com/FreeTubeApp/FreeTube/releases/download/v0.26.1-beta/freetube-0.26.1-beta-mac-arm64.zip",
+            "sha256": "934c6f5937e76eff0b0ad2c163220fa252bffef8454167ff2cbd46000c7e91d5"
           }
         ]
       },
       "win": {
-        "tag": "v0.26.0-beta",
-        "date": "2026-11-02T08:37:57Z",
-        "page": "https://github.com/FreeTubeApp/FreeTube/releases/tag/v0.26.0-beta",
+        "tag": "v0.26.1-beta",
+        "date": "2026-12-11T07:51:36Z",
+        "page": "https://github.com/FreeTubeApp/FreeTube/releases/tag/v0.26.1-beta",
         "files": [
           {
             "arch": "x64",
             "kind": "exe",
-            "name": "freetube-0.26.0-beta-setup-x64.exe",
-            "size": 122447634,
-            "url": "https://github.com/FreeTubeApp/FreeTube/releases/download/v0.26.0-beta/freetube-0.26.0-beta-setup-x64.exe",
-            "sha256": "9a7c4525dd3d64b68a48f274dab27d629da0b590b6d2b1e497c5b38b1a741961"
+            "name": "freetube-0.26.1-beta-setup-x64.exe",
+            "size": 122447465,
+            "url": "https://github.com/FreeTubeApp/FreeTube/releases/download/v0.26.1-beta/freetube-0.26.1-beta-setup-x64.exe",
+            "sha256": "4d502655c94758e2ec75b045fa73af0718d5dcfeb9fe0a58704dc8b77a976b90"
           },
           {
             "arch": "arm64",
             "kind": "exe",
-            "name": "freetube-0.26.0-beta-setup-arm64.exe",
-            "size": 117178405,
-            "url": "https://github.com/FreeTubeApp/FreeTube/releases/download/v0.26.0-beta/freetube-0.26.0-beta-setup-arm64.exe",
-            "sha256": "737cf67a30f312b95a23de69cabd12dd8f86a1bd53127c221ac795a7e71f5673"
+            "name": "freetube-0.26.1-beta-setup-arm64.exe",
+            "size": 117178413,
+            "url": "https://github.com/FreeTubeApp/FreeTube/releases/download/v0.26.1-beta/freetube-0.26.1-beta-setup-arm64.exe",
+            "sha256": "34e48dba3db548c92b03185147428b48d49c69ea5cf0c804a2578ddef4e52acd"
           },
           {
             "arch": "x64",
             "kind": "exe",
-            "name": "freetube-0.26.0-beta-win-x64-portable.exe",
-            "size": 111264306,
-            "url": "https://github.com/FreeTubeApp/FreeTube/releases/download/v0.26.0-beta/freetube-0.26.0-beta-win-x64-portable.exe",
-            "sha256": "ea987e643211bd21473ecb7e55a23d0c316167c933216f2ce0c914269c820ab7"
+            "name": "freetube-0.26.1-beta-win-x64-portable.exe",
+            "size": 111256484,
+            "url": "https://github.com/FreeTubeApp/FreeTube/releases/download/v0.26.1-beta/freetube-0.26.1-beta-win-x64-portable.exe",
+            "sha256": "2878e5fecc22d33177a1b5f32e663463a255c6f94bc2de85442b3856373005d0"
           },
           {
             "arch": "arm64",
             "kind": "exe",
-            "name": "freetube-0.26.0-beta-win-arm64-portable.exe",
-            "size": 106592297,
-            "url": "https://github.com/FreeTubeApp/FreeTube/releases/download/v0.26.0-beta/freetube-0.26.0-beta-win-arm64-portable.exe",
-            "sha256": "2a279e637720f6946ba3abcc87129f88521262ab80356afb707fc860212361f5"
+            "name": "freetube-0.26.1-beta-win-arm64-portable.exe",
+            "size": 106589241,
+            "url": "https://github.com/FreeTubeApp/FreeTube/releases/download/v0.26.1-beta/freetube-0.26.1-beta-win-arm64-portable.exe",
+            "sha256": "1f9dd4c6dcfe8c55b7036c81b4b67ded5b5070aacc13cc4b8a6f28e3ef3f3cd5"
           }
         ]
       },
       "linux": {
-        "tag": "v0.26.0-beta",
-        "date": "2026-11-02T08:37:57Z",
-        "page": "https://github.com/FreeTubeApp/FreeTube/releases/tag/v0.26.0-beta",
+        "tag": "v0.26.1-beta",
+        "date": "2026-12-11T07:51:36Z",
+        "page": "https://github.com/FreeTubeApp/FreeTube/releases/tag/v0.26.1-beta",
         "files": [
           {
             "arch": "arm64",
             "kind": "appimage",
-            "name": "freetube-0.26.0-beta-arm64.AppImage",
-            "size": 119121840,
-            "url": "https://github.com/FreeTubeApp/FreeTube/releases/download/v0.26.0-beta/freetube-0.26.0-beta-arm64.AppImage",
-            "sha256": "0514d590061d3e44d96a88ad2a4b800421c4585bb10141be635bf9998a70e028"
+            "name": "freetube-0.26.1-beta-arm64.AppImage",
+            "size": 119121625,
+            "url": "https://github.com/FreeTubeApp/FreeTube/releases/download/v0.26.1-beta/freetube-0.26.1-beta-arm64.AppImage",
+            "sha256": "1e39593dd850402b2428b46697e6e9a77edbe08ffdca3c6de4de242b699d6ddf"
           },
           {
             "arch": "x64",
             "kind": "appimage",
-            "name": "freetube-0.26.0-beta-amd64.AppImage",
-            "size": 118979002,
-            "url": "https://github.com/FreeTubeApp/FreeTube/releases/download/v0.26.0-beta/freetube-0.26.0-beta-amd64.AppImage",
-            "sha256": "ee61804606b0ed3bbbe9c23e8cd4981a63938901f9bb7f106ca6fac50c6a86b1"
+            "name": "freetube-0.26.1-beta-amd64.AppImage",
+            "size": 118978837,
+            "url": "https://github.com/FreeTubeApp/FreeTube/releases/download/v0.26.1-beta/freetube-0.26.1-beta-amd64.AppImage",
+            "sha256": "2c4c72fc1a587fcd7f3a456f85d03a0bae52a41e6593cdf23e218956e417a6ec"
           },
           {
             "arch": "x64",
             "kind": "deb",
-            "name": "freetube_0.26.0_beta_amd64.deb",
-            "size": 101570648,
-            "url": "https://github.com/FreeTubeApp/FreeTube/releases/download/v0.26.0-beta/freetube_0.26.0_beta_amd64.deb",
-            "sha256": "b8ae0441283843ada8b6506792cb2c872637a26cd73fffaa2ce19c42e617daa3"
+            "name": "freetube_0.26.1_beta_amd64.deb",
+            "size": 101506660,
+            "url": "https://github.com/FreeTubeApp/FreeTube/releases/download/v0.26.1-beta/freetube_0.26.1_beta_amd64.deb",
+            "sha256": "43312993944414c2bb96231268b557d11c9b13d56c0899de1fe60b0cc80ce398"
           },
           {
             "arch": "arm64",
             "kind": "deb",
-            "name": "freetube_0.26.0_beta_arm64.deb",
-            "size": 96648788,
-            "url": "https://github.com/FreeTubeApp/FreeTube/releases/download/v0.26.0-beta/freetube_0.26.0_beta_arm64.deb",
-            "sha256": "a1e28c998b64fe682184a864610959425f63a0e8db87d4c290fb0c127aee5093"
+            "name": "freetube_0.26.1_beta_arm64.deb",
+            "size": 96598700,
+            "url": "https://github.com/FreeTubeApp/FreeTube/releases/download/v0.26.1-beta/freetube_0.26.1_beta_arm64.deb",
+            "sha256": "ce66d59e967bb4c6f7781ad34edb10b9cfa0b6fbd6f2d3cfc811457ad5fa4473"
           },
           {
             "arch": "x64",
             "kind": "rpm",
-            "name": "freetube-0.26.0-beta.amd64.rpm",
-            "size": 90238092,
-            "url": "https://github.com/FreeTubeApp/FreeTube/releases/download/v0.26.0-beta/freetube-0.26.0-beta.amd64.rpm",
-            "sha256": "12cffb3c4049cc4e467edde272c503e69e6a97cf3df459f38015b4b691cbc817"
+            "name": "freetube-0.26.1-beta.amd64.rpm",
+            "size": 90237676,
+            "url": "https://github.com/FreeTubeApp/FreeTube/releases/download/v0.26.1-beta/freetube-0.26.1-beta.amd64.rpm",
+            "sha256": "1e2dc986d6dfc077b497dd68d654fba1ba64f37463c5f97c6220332ebd0e2082"
           },
           {
             "arch": "arm64",
             "kind": "rpm",
-            "name": "freetube-0.26.0-beta.arm64.rpm",
-            "size": 85448152,
-            "url": "https://github.com/FreeTubeApp/FreeTube/releases/download/v0.26.0-beta/freetube-0.26.0-beta.arm64.rpm",
-            "sha256": "a1132511dd04b0bf7d17b97cc1c6cfdbc66ffc9801e3e76c6a70f7cb7adcb9ad"
+            "name": "freetube-0.26.1-beta.arm64.rpm",
+            "size": 85448072,
+            "url": "https://github.com/FreeTubeApp/FreeTube/releases/download/v0.26.1-beta/freetube-0.26.1-beta.arm64.rpm",
+            "sha256": "597c42e914e98ee6bf0db268640511877e1c747cad39470c540bd96132b6f1e2"
           }
         ]
       }
@@ -4143,7 +4143,7 @@
       "cat": "dev",
       "repo": "dbeaver/dbeaver",
       "lic": "Apache-2.0",
-      "stars": 52669,
+      "stars": 52673,
       "glyph": "code",
       "c": [
         "#4AA8FF",
