@@ -1940,6 +1940,10 @@ select.input option { background: var(--surface); color: var(--fg); }
       about: raw.about ? esc(raw.about) : '',
       srcDesc: esc(raw.desc),
       srcAbout: raw.about ? esc(raw.about) : '',
+      // Перевод находки, который робот получил автоматически: только строки, экранируем как остальной текст
+      i18n: Object.fromEntries(Object.entries(raw.i18n && typeof raw.i18n === 'object' ? raw.i18n : {})
+        .filter(([code, tr]) => /^[a-z]{2}$/.test(code) && tr && typeof tr.desc === 'string' && tr.desc)
+        .map(([code, tr]) => [code, { desc: esc(tr.desc), about: typeof tr.about === 'string' ? esc(tr.about) : '' }])),
       lic: esc(raw.lic || 'нет'),
       stars: Number.isFinite(raw.stars) ? raw.stars : 0,
       glyph: GLYPHS[raw.glyph] ? raw.glyph : 'blocks',
@@ -1959,8 +1963,8 @@ select.input option { background: var(--surface); color: var(--fg); }
     }];
   };
   // Тексты находок разведчика на русском. Сами находки робот хранит в catalog.json с описанием из GitHub (по-английски);
-  // переводы лежат здесь и в locales/*.json → picks, чтобы робот их не затирал. Новой находке без перевода
-  // остаётся английский текст из catalog.json.
+  // переводы лежат здесь и в locales/*.json → picks, чтобы робот их не затирал. Новые находки робот переводит сам
+  // (scripts/translate.mjs) и кладёт перевод в catalog.json → i18n. Без перевода остаётся текст из catalog.json.
   const PICK_RU = {
     "dbeaver": { desc: "Универсальный клиент баз данных и редактор SQL.", about: "DBeaver подключается к PostgreSQL, MySQL, SQLite, Oracle, SQL Server и десяткам других баз. В нём редактор SQL с автодополнением, просмотр и правка данных и ER-диаграммы." },
     "ab-download-manager": { desc: "Менеджер загрузок, который ускоряет скачивание.", about: "AB Download Manager делит файл на части и качает их параллельно, ставит загрузки на паузу и в очередь. Ссылки из браузера передаёт расширение." },
@@ -2064,12 +2068,13 @@ select.input option { background: var(--surface); color: var(--fg); }
     desc: Object.fromEntries(APPS.map(a => [a.id, a.desc])),
     details: Object.fromEntries(Object.entries(DETAILS).map(([id, d]) => [id, { about: d.about, captions: d.shots.map(shot => shot[1]) }])),
   };
-  // Находка разведчика на языке страницы: перевод, если он есть, иначе текст из catalog.json
+  // Находка разведчика на языке страницы: ручной перевод, затем перевод робота, иначе текст из catalog.json
   const localizePick = app => {
     if (!app.picked) return;
     const tr = lang === 'ru' ? PICK_RU[app.id] : LOCALE.picks?.[app.id];
-    app.desc = tr?.desc ? esc(tr.desc) : app.srcDesc;
-    app.about = tr?.about ? esc(tr.about) : app.srcAbout;
+    const auto = app.i18n[lang];
+    app.desc = tr?.desc ? esc(tr.desc) : auto?.desc || app.srcDesc;
+    app.about = tr?.about ? esc(tr.about) : auto?.about || app.srcAbout;
   };
   const localizeData = () => {
     CATS.forEach(c => {

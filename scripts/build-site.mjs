@@ -97,8 +97,9 @@ const t = (lang, key, vars = {}) => {
 };
 const catName = (lang, id) => (lang === 'ru' ? CATS.find(c => c.id === id)?.name : LOCALES[lang].cats?.[id]?.name) || id;
 const appText = (lang, app) => {
-  // Находки разведчика переведены отдельно: русский в PICK_RU (index.html), остальные в locales/*.json → picks
-  const tr = lang === 'ru' ? PICK_RU[app.id] : LOCALES[lang].apps?.[app.id] || LOCALES[lang].picks?.[app.id];
+  // Находки разведчика переведены отдельно: русский в PICK_RU (index.html), остальные в locales/*.json → picks.
+  // Новые находки робот переводит сам и хранит перевод в catalog.json → i18n.
+  const tr = (lang === 'ru' ? PICK_RU[app.id] : LOCALES[lang].apps?.[app.id] || LOCALES[lang].picks?.[app.id]) || app.i18n?.[lang];
   const d = DETAILS[app.id];
   return {
     desc: tr?.desc || app.desc,

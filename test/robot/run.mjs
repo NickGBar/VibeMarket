@@ -43,9 +43,9 @@ const scoutRun = now => {
   });
   console.log(out.trim().split('\n').map(l => `    | ${l}`).join('\n'));
 };
-const tick = now => {
+const tick = (now, extra = {}) => {
   const out = execFileSync('node', [`${SITE}/scripts/robot.mjs`], {
-    env: { ...process.env, ROBOT_NOW: now, GITHUB_API_URL: M, GITHUB_TOKEN: 'test', GITHUB_REPOSITORY: 'NickGBar/VibeMarket' },
+    env: { ...process.env, ROBOT_NOW: now, GITHUB_API_URL: M, GITHUB_TOKEN: 'test', GITHUB_REPOSITORY: 'NickGBar/VibeMarket', ...extra },
     encoding: 'utf8',
   });
   console.log(out.trim().split('\n').map(l => `    | ${l}`).join('\n'));
@@ -194,10 +194,12 @@ check('робот не принял находку за заявку и не д�
 console.log('== Проход 11: мейнтейнер одобряет находку');
 await post('/__label', { issue: notes.number, name: 'approved' });
 await post('/__issue', { number: 40, login: 'nick', title: 'Находка: вручную', labels: ['scout', 'approved'], body: '### Репозиторий\n\nneo/notes\n\n### Название\n\nX\n\n### Категория\n\nwork\n\n### Коротко о приложении\n\nкоротко' });
-tick(at(17 * 24 + 3));
+// Ключ Claude API задан, а пакета @anthropic-ai/sdk рядом нет: перевод выключается, находка добавляется как раньше
+tick(at(17 * 24 + 3), { ANTHROPIC_API_KEY: 'test' });
 s = await state();
 c = catalog();
 const pick = (c.picks || []).find(a => a.repo === 'neo/notes');
+check('без пакета Claude API находка добавлена без перевода', pick && !('i18n' in pick) && !('translateTriedAt' in pick), JSON.stringify(pick));
 check('находка в каталоге с полями из задачи', pick?.id === 'notes' && pick.name === 'Notes' && pick.cat === 'work' && pick.os === 'mwl' && pick.lic === 'MIT' && pick.issue === notes.number, JSON.stringify(c.picks));
 check('задача находки закрыта со ссылкой на страницу', s.issues.find(i => i.number === notes.number).state === 'closed' && robotText(s, notes.number).includes('https://nickgbar.github.io/VibeMarket/ru/app/notes/'), robotText(s, notes.number));
 check('у находки сразу есть файлы для скачивания и звёзды', c.downloads?.['neo/notes']?.mac?.files[0]?.name === 'Notes-2.dmg' && c.stars?.['neo/notes'] === 5000, JSON.stringify(c.downloads?.['neo/notes']));

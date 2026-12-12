@@ -26,6 +26,7 @@ The market runs without a server and without day-to-day moderators. The site is 
 | `scripts/scout.mjs` | The scout: finds new open-source apps on GitHub every week |
 | `scripts/build-site.mjs` | Builds the site for GitHub Pages: a page for every app in four languages and `sitemap.xml` |
 | `scripts/github.mjs` | GitHub API requests shared by the robot and the scout |
+| `scripts/translate.mjs` | Translation of new finds into the site languages through the Claude API |
 | `scripts/mcp.mjs` | MCP server for AI agents, see below |
 | `scripts/check-locales.mjs` | Checks translations against the Russian source |
 | `.github/workflows/robot.yml` | Runs the robot and publishes the site |
@@ -101,6 +102,14 @@ For every find the scout opens an issue labeled `scout` with the card fields alr
 3. **Or close the issue** if the app doesn't fit. The scout won't suggest it again.
 
 An approved find is removed with the `blocked` label, and the daily re-check applies to it just like to sandbox apps. You can also add an app by hand: open an issue with the same fields and add the `scout` and `approved` labels.
+
+### Translating finds
+
+A find's description comes from GitHub, usually in English. The robot can translate it into all four site languages right away (`scripts/translate.mjs`): it sends the name and both descriptions to the Claude API and saves the answer to `catalog.json` → `i18n`. The page, the app pages and the MCP servers then show the text in the visitor's language.
+
+Translation is off until you add the repository secret `ANTHROPIC_API_KEY` (**Settings → Secrets and variables → Actions → Secrets**). Without it nothing changes: new finds keep the English text. A key is created in the [Claude Console](https://platform.claude.com/); the API is paid per use, and one find is a single short request. The model is `claude-opus-5-5` by default; a cheaper one can be set in the repository variable `VIBEMARKET_TRANSLATE_MODEL` (for example `claude-haiku-5-5`).
+
+The robot translates up to 5 finds per run and retries a failed one after a week. A hand-written translation (`PICK_RU` in `index.html` and `picks` in `locales/*.json`) always wins over the robot's.
 
 ## Pages for search engines
 
@@ -248,7 +257,7 @@ The scout runs on Mondays and manually: **Actions → Разведчик VibeMar
 - `GH_TOKEN=$(gh auth token) npm run robot`: a full robot run without writing to GitHub. Only `catalog.json` on disk changes.
 - `npm run stars`: update the star snapshot built into `index.html`. It's used when `catalog.json` is unavailable.
 - `npm run locales`: check translations against the Russian source.
-- `npm test`: robot, scout, site build (replacement pages, IndexNow) and both MCP servers, against a fake GitHub API and fake IndexNow, no network needed.
+- `npm test`: robot, scout, translation of finds, site build (replacement pages, IndexNow) and both MCP servers, against a fake GitHub API, a fake Claude API client and fake IndexNow, no network needed.
 - `npm run mcp`: start the MCP server from the repository, for example to connect a local copy to an agent.
 - `npm run worker:dev`: start the remote MCP server locally in the Cloudflare runtime.
 - `GH_TOKEN=$(gh auth token) npm run scout`: show what the scout would find right now, without opening issues.

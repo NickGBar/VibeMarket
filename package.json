@@ -41,7 +41,7 @@
     "locales": "node scripts/check-locales.mjs",
     "scout": "node scripts/scout.mjs --dry-run",
     "site": "node scripts/build-site.mjs _site",
-    "test": "node test/robot/run.mjs && node test/site/run.mjs && node test/mcp/run.mjs && node test/mcp/remote.mjs",
+    "test": "node test/robot/run.mjs && node test/robot/translate.mjs && node test/site/run.mjs && node test/mcp/run.mjs && node test/mcp/remote.mjs",
     "mcp": "node scripts/mcp.mjs",
     "worker:dev": "npx -y wrangler@4 dev -c worker/wrangler.jsonc",
     "worker:deploy": "npx -y wrangler@4 deploy -c worker/wrangler.jsonc"

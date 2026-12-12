@@ -28,6 +28,8 @@ jobs:
       issues: write
     outputs:
       changed: ${{ steps.save.outputs.changed }}
+    env:
+      TRANSLATE: ${{ secrets.ANTHROPIC_API_KEY != '' }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
@@ -35,11 +37,18 @@ jobs:
       - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
         with:
           node-version: 24
+      # Перевод новых находок на языки сайта идёт через Claude API (scripts/translate.mjs).
+      # Без секрета ANTHROPIC_API_KEY шаг пропускается, а находки остаются с текстом из GitHub.
+      - name: Пакет Claude API для перевода находок
+        if: ${{ env.TRANSLATE == 'true' }}
+        run: npm install --no-save --no-package-lock --ignore-scripts --no-audit --no-fund @anthropic-ai/sdk@1.20.0
       # Текст заявок робот читает через API сам. В shell попадает только этот скрипт из main.
       - name: Проход робота
         run: node scripts/robot.mjs
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          VIBEMARKET_TRANSLATE_MODEL: ${{ vars.VIBEMARKET_TRANSLATE_MODEL }}
       - name: Сохранить каталог
         id: save
         run: |

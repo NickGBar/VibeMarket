@@ -17,6 +17,7 @@ import { fileURLToPath } from 'node:url';
 import { FORM_LABELS, formatDate, msg } from './robot-i18n.mjs';
 import { fetchReleases, pickDownloads } from './downloads.mjs';
 import { gh, ghAll, graphqlRepos, hasToken, requestCount } from './github.mjs';
+import { createTranslator } from './translate.mjs';
 
 const ROOT = fileURLToPath(new URL('..', import.meta.url));
 const HOME = process.env.GITHUB_REPOSITORY || 'NickGBar/VibeMarket';
@@ -131,6 +132,8 @@ async function loadSite() {
   return {
     repos: [...new Set([...html.matchAll(/repo: '([^']+)', stars: \d+, lic:/g)].map(m => m[1]))],
     ids: new Set([...html.matchAll(/\{ id: '([a-z0-9-]+)', name:/g)].map(m => m[1])),
+    // Находки, переведённые вручную (PICK_RU в index.html и picks в locales/*.json)
+    pickRu: new Set([.../const PICK_RU = \{([\s\S]*?)\n  \};/.exec(html)?.[1].matchAll(/^\s+"([a-z0-9-]+)": \{/gm) || []].map(m => m[1])),
     cats,
     catNames: names(Object.entries(cats).flatMap(([id, label]) => [[id, id], [label, id], ...dictionaries.map(d => [d.cats?.[id]?.name, id])])),
     colorNames: names(PALETTE.flatMap(([id], i) => [[id, i], ...dictionaries.map(d => [d.ui?.[`color.${i}`], i])])),
@@ -529,6 +532,25 @@ async function main() {
   };
   catalog.sandbox = await recheck(catalog.sandbox);
   catalog.picks = await recheck(catalog.picks);
+
+  // 5а. Перевод находок на языки сайта (scripts/translate.mjs). Только если задан ANTHROPIC_API_KEY.
+  // Неудачную попытку повторяем через неделю, чтобы не платить за один и тот же отказ каждый час.
+  const translate = await createTranslator();
+  if (translate) {
+    const waiting = catalog.picks.filter(app => !app.i18n && !site.pickRu.has(app.id)
+      && !(app.translateTriedAt && age(app.translateTriedAt) < 7)).slice(0, 5);
+    for (const app of waiting) {
+      if (DRY) { console.log(`[dry-run] перевести находку ${app.id}`); continue; }
+      try {
+        app.i18n = await translate(app);
+        delete app.translateTriedAt;
+        console.log(`находка переведена: ${app.id}`);
+      } catch (error) {
+        app.translateTriedAt = NOW.toISOString();
+        console.warn(`находку ${app.id} перевести не удалось: ${error.message}`);
+      }
+    }
+  }
 
   // 6. Жалобы: приложение скрывается, пока открыто достаточно жалоб от разных аккаунтов
   const reporters = new Map();
