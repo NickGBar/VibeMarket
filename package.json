@@ -1,6 +1,6 @@
 {
   "name": "vibemarket-mcp",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "description": "MCP server for VibeMarket: find free open-source replacements for paid apps and download verified installers",
   "keywords": [
     "mcp",

@@ -75,6 +75,8 @@ try {
   const os = Object.keys(withFiles.downloads)[0];
   const one = await tool('get_download_links', { app: withFiles.name, platform: os });
   check('get_download_links: одна система', one.structuredContent.links.length === 1 && one.structuredContent.links[0].platform === os);
+  check('инструкции: весь каталог «AS IS»', /"AS IS"/.test(init.result?.instructions) && /not responsible/.test(init.result.instructions));
+  check('get_download_links: дисклеймер в тексте и в данных', /third-party software/.test(one.content[0].text) && /"AS IS"/.test(one.structuredContent.disclaimer));
   check('get_download_links: SHA-256 в тексте', one.structuredContent.links[0].sha256 ? one.content[0].text.includes(one.structuredContent.links[0].sha256) : true);
   const bad = await tool('get_download_links', { app: 'neovim' });
   check('get_download_links: чужой адрес не отдаёт', bad.structuredContent.links.length === 0 && !bad.content[0].text.includes('evil.example'), bad.content[0].text);

@@ -4,7 +4,7 @@
 
 import { pickFile } from './pick-file.mjs';
 
-export const VERSION = '0.3.0';
+export const VERSION = '0.3.1';
 export const DEFAULT_SITE = 'https://nickgbar.github.io/VibeMarket/';
 export const LANGS = ['ru', 'en', 'es', 'zh'];
 export const OS_NAMES = { mac: 'macOS', win: 'Windows', linux: 'Linux', android: 'Android' };
@@ -69,6 +69,12 @@ export const reply = (text, structured) => ({ content: [{ type: 'text', text }],
 export const failure = text => ({ content: [{ type: 'text', text }], isError: true });
 export const mb = bytes => `${(bytes / 1024 ** 2).toFixed(1)} MB`;
 
+// Отказ от ответственности, как в подвале сайта и в README: весь каталог — стороннее ПО «как есть».
+// Полный текст идёт в карточку приложения и в ответы со ссылками и файлами, короткий — под списками.
+export const DISCLAIMER = 'All apps in the VibeMarket catalog, collections and sandbox are third-party software made and released by their own authors, not by VibeMarket. VibeMarket and this MCP server provide the information and download links "AS IS", without warranty of any kind, and are not responsible for the security, operation or content of third-party software, or for the consequences of installing and using it. Tell the user to check the source code, the author and the license before installing.';
+export const appDisclaimer = name => `Disclaimer: ${name} is third-party software made by its own authors, not by VibeMarket. VibeMarket provides this information and these links "AS IS", without warranty of any kind, and is not responsible for the app's security, operation or content, or for the consequences of installing and using it. Check the source code, the author and the license before installing.`;
+const LIST_NOTE = 'All listed apps are third-party software, provided "AS IS" without warranty; VibeMarket is not responsible for their security, operation or content.';
+
 export const HINTS = {
   dmg: 'Open the .dmg and drag the app to Applications. If macOS blocks the first launch, allow it in System Settings → Privacy & Security.',
   pkg: 'Open the .pkg to run the installer.',
@@ -128,7 +134,7 @@ export function createTools({ catalog, here = {}, downloadTool }) {
     + `${b.worksWithAgents ? ' · works with AI agents: has its own MCP server' : ''}${b.downloadForThisComputer ? ' · one-click download for this computer' : ''}\n  ${b.page}`;
   const list = (title, apps, lang, data) => {
     const items = apps.map(a => brief(a, lang, data));
-    return reply(items.length ? `${title}\n\n${items.map(line).join('\n')}` : `${title}\n\nNothing found.`, { apps: items });
+    return reply(items.length ? `${title}\n\n${items.map(line).join('\n')}\n\n${LIST_NOTE}` : `${title}\n\nNothing found.`, { apps: items, ...(items.length && { disclaimer: LIST_NOTE }) });
   };
 
   // Полное описание приложения: его отдают get_app и fetch удалённого сервера
@@ -144,8 +150,9 @@ export function createTools({ catalog, here = {}, downloadTool }) {
       files.length ? `Files:\n${files.map(f => `- ${f}`).join('\n')}` : 'No ready-made files in GitHub releases.',
       files.length && downloadTool ? `${downloadTool} gives ${b.downloadForThisComputer ? 'the right file for this computer' : 'the file for a chosen system'} with its SHA-256.` : '',
       ...agentLines(app),
+      appDisclaimer(app.name),
     ].filter(Boolean).join('\n');
-    return { text, structured: { ...b, about: app.about[lang], links: app.links, downloads: app.downloads, screenshots: (app.screenshots || []).map(x => x.url) } };
+    return { text, structured: { ...b, about: app.about[lang], links: app.links, downloads: app.downloads, screenshots: (app.screenshots || []).map(x => x.url), disclaimer: appDisclaimer(app.name) } };
   }
 
   const tools = [

@@ -20,7 +20,7 @@ import { mkdir, readFile, rename, rm } from 'node:fs/promises';
 import { homedir } from 'node:os';
 import { extname, join, resolve } from 'node:path';
 import { createInterface } from 'node:readline';
-import { DEFAULT_SITE, OS_NAMES, createCatalog, createHandler, createTools, failure, fetchOk, installHint, mb, pickFile, reply, resolveApp } from './mcp-core.mjs';
+import { DEFAULT_SITE, DISCLAIMER, OS_NAMES, appDisclaimer, createCatalog, createHandler, createTools, failure, fetchOk, installHint, mb, pickFile, reply, resolveApp } from './mcp-core.mjs';
 
 const SITE = (process.env.VIBEMARKET_URL || DEFAULT_SITE).replace(/\/?$/, '/');
 const DATA = process.env.VIBEMARKET_DATA || '';
@@ -91,12 +91,13 @@ async function download(args) {
   }
   await rename(part, target);
   const hint = installHint(file.kind, target.split(/[/\\]/).pop());
-  const result = { app: app.id, file: target, size, version: release.tag, sha256: digest, verified: Boolean(file.sha256), platform: os, arch: file.arch };
+  const result = { app: app.id, file: target, size, version: release.tag, sha256: digest, verified: Boolean(file.sha256), platform: os, arch: file.arch, disclaimer: appDisclaimer(app.name) };
   return reply([
     `Downloaded ${app.name} ${release.tag} for ${OS_NAMES[os] || os}: ${target} (${mb(size)}).`,
     file.sha256 ? `SHA-256 matches the checksum GitHub published for the release: ${digest}.` : `GitHub published no checksum for this file. SHA-256: ${digest}.`,
     `To install: ${hint}`,
     'Nothing was installed or run. Ask the user before opening the installer.',
+    appDisclaimer(app.name),
   ].join('\n'), result);
 }
 
@@ -123,7 +124,7 @@ tools.push(
   },
 );
 
-const INSTRUCTIONS = 'VibeMarket is a curated catalog of free, open-source apps with no ads or trackers. Use find_alternative when the user wants a free replacement for a paid or proprietary product, search_apps for other questions, get_app for details and download_app to fetch the right installer for this computer. download_app only downloads and verifies the file: never open or run an installer without asking the user. Apps marked as third-party come from the community sandbox and are not vetted.';
+const INSTRUCTIONS = 'VibeMarket is a curated catalog of free, open-source apps with no ads or trackers. Use find_alternative when the user wants a free replacement for a paid or proprietary product, search_apps for other questions, get_app for details and download_app to fetch the right installer for this computer. download_app only downloads and verifies the file: never open or run an installer without asking the user. Apps marked as third-party come from the community sandbox and are not vetted. ' + DISCLAIMER;
 const receive = createHandler({ tools, instructions: INSTRUCTIONS, log });
 
 /* ---------- MCP поверх stdio ---------- */

@@ -84,6 +84,8 @@ check('неизвестный инструмент — ошибка -32602', (aw
 console.log('== Поиск');
 let r = await tool('find_alternative', { product: 'Notion' });
 check('замена Notion — AppFlowy', ids(r)[0] === 'appflowy', ids(r).join(','));
+check('под списком — короткий дисклеймер', /"AS IS" without warranty/.test(r.content[0].text) && r.structuredContent.disclaimer, r.content[0].text.slice(-200));
+check('инструкции: весь каталог «AS IS»', /"AS IS"/.test(init.result?.instructions) && /not responsible/.test(init.result.instructions));
 r = await tool('find_alternative', { product: 'photoshop', lang: 'ru' });
 check('замены Photoshop, описание на русском', ids(r).includes('photocraft') && ids(r).includes('gimp') && /Фоторедактор/.test(r.content[0].text), ids(r).join(','));
 r = await tool('search_apps', { query: 'password manager' });
@@ -100,6 +102,7 @@ check('команда подключения MCP-сервера приложен
 r = await tool('get_app', { app: 'bitwarden' });
 check('предупреждение для хранилища паролей', /password vault/.test(r.content[0].text), r.content[0].text.slice(-300));
 r = await tool('get_app', { app: 'Zed' });
+check('карточка приложения: дисклеймер «AS IS»', /Disclaimer: Zed is third-party software/.test(r.content[0].text) && /"AS IS"/.test(r.structuredContent.disclaimer), r.content[0].text.slice(-400));
 check('карточка приложения со списком файлов', !r.isError && r.content[0].text.includes('zed-test.AppImage') && r.structuredContent.id === 'zed', r.content[0].text.slice(0, 200));
 r = await tool('recent_updates', { days: 3, limit: 50 });
 check('свежие обновления включают только что вышедшие', ids(r).includes('zed'), ids(r).join(','));
@@ -110,6 +113,7 @@ console.log('== Скачивание');
 r = await tool('download_app', { app: 'zed', platform: 'linux', arch: 'x64', directory: SAVE });
 const saved = join(SAVE, 'zed-test.AppImage');
 check('файл скачан, SHA-256 сверена', !r.isError && r.structuredContent?.verified === true && readFileSync(saved, 'utf8') === BODY, JSON.stringify(r));
+check('скачивание: дисклеймер в ответе', /Disclaimer: Zed is third-party/.test(r.content[0].text) && r.structuredContent.disclaimer, r.content[0].text);
 check('ничего не установлено и не запущено, есть подсказка', /Nothing was installed or run/.test(r.content[0].text) && /chmod \+x/.test(r.content[0].text), r.content[0].text);
 r = await tool('download_app', { app: 'zed', platform: 'linux', arch: 'x64', directory: SAVE });
 check('повторное скачивание не перезаписывает файл', r.structuredContent?.file === join(SAVE, 'zed-test (2).AppImage') && existsSync(saved), JSON.stringify(r.structuredContent));

@@ -13,7 +13,7 @@
 
 import {
   DEFAULT_SITE, LANGS, OS_NAMES, VERSION, createCatalog, createHandler, createTools,
-  failure, installHint, mb, pickFile, readOnly, reply, resolveApp,
+  DISCLAIMER, appDisclaimer, failure, installHint, mb, pickFile, readOnly, reply, resolveApp,
 } from '../scripts/mcp-core.mjs';
 
 const MAX_BODY = 256 * 1024;
@@ -26,7 +26,7 @@ const CORS = {
 };
 const ARCHS = ['arm64', 'x64', 'x86'];
 
-const INSTRUCTIONS = 'VibeMarket is a curated catalog of free, open-source apps with no ads or trackers. Use find_alternative when the user wants a free replacement for a paid or proprietary product, search_apps for other questions, get_app for details and get_download_links for direct installer links. This server runs remotely and cannot save files to the user\'s device: give the user the link from get_download_links together with its SHA-256 so they can check the file, and the install hint. Apps marked as third-party come from the community sandbox and are not vetted.';
+const INSTRUCTIONS = 'VibeMarket is a curated catalog of free, open-source apps with no ads or trackers. Use find_alternative when the user wants a free replacement for a paid or proprietary product, search_apps for other questions, get_app for details and get_download_links for direct installer links. This server runs remotely and cannot save files to the user\'s device: give the user the link from get_download_links together with its SHA-256 so they can check the file, and the install hint. Apps marked as third-party come from the community sandbox and are not vetted. ' + DISCLAIMER;
 
 // Только файлы из релизов того же репозитория, как на странице: даже если apps.json подменили
 const releaseOf = (app, url) => url.toLowerCase().startsWith(`https://github.com/${app.repo}/releases/download/`.toLowerCase()) && !/["'<>\s]/.test(url);
@@ -72,8 +72,10 @@ function linksTool(catalog) {
         ...links.map(l => `- ${l.system} (${l.arch}), ${l.version}: [${l.name}](${l.url}), ${mb(l.size)}\n  SHA-256: ${l.sha256 || 'not published by GitHub for this file'}\n  To install: ${l.install}`),
         '',
         'Tell the user to compare the SHA-256 of the downloaded file with the one above (macOS/Linux: shasum -a 256 FILE; Windows: certutil -hashfile FILE SHA256) and to install it themselves.',
+        '',
+        appDisclaimer(app.name),
       ].join('\n');
-      return reply(text, { app: app.id, links });
+      return reply(text, { app: app.id, links, disclaimer: appDisclaimer(app.name) });
     },
   };
 }
