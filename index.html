@@ -1938,6 +1938,8 @@ select.input option { background: var(--surface); color: var(--fg); }
       nameText: String(raw.name),
       desc: esc(raw.desc),
       about: raw.about ? esc(raw.about) : '',
+      srcDesc: esc(raw.desc),
+      srcAbout: raw.about ? esc(raw.about) : '',
       lic: esc(raw.lic || 'нет'),
       stars: Number.isFinite(raw.stars) ? raw.stars : 0,
       glyph: GLYPHS[raw.glyph] ? raw.glyph : 'blocks',
@@ -1955,6 +1957,30 @@ select.input option { background: var(--surface); color: var(--fg); }
       promoted: raw.promoted === true || raw.picked === true,
       thirdParty: raw.picked !== true,
     }];
+  };
+  // Тексты находок разведчика на русском. Сами находки робот хранит в catalog.json с описанием из GitHub (по-английски);
+  // переводы лежат здесь и в locales/*.json → picks, чтобы робот их не затирал. Новой находке без перевода
+  // остаётся английский текст из catalog.json.
+  const PICK_RU = {
+    "dbeaver": { desc: "Универсальный клиент баз данных и редактор SQL.", about: "DBeaver подключается к PostgreSQL, MySQL, SQLite, Oracle, SQL Server и десяткам других баз. В нём редактор SQL с автодополнением, просмотр и правка данных и ER-диаграммы." },
+    "ab-download-manager": { desc: "Менеджер загрузок, который ускоряет скачивание.", about: "AB Download Manager делит файл на части и качает их параллельно, ставит загрузки на паузу и в очередь. Ссылки из браузера передаёт расширение." },
+    "activitywatch": { desc: "Автоматический учёт времени, данные остаются на компьютере.", about: "ActivityWatch записывает, какими программами и сайтами вы пользуетесь и сколько времени, и показывает это на графиках. Данные не покидают компьютер, а учёт расширяется модулями и скриптами." },
+    "readest": { desc: "Читалка электронных книг с синхронизацией, заметками и выделениями.", about: "Readest открывает EPUB, PDF, MOBI и другие форматы, хранит выделения и заметки и синхронизирует место чтения между устройствами. Работает на компьютере и телефоне." },
+    "gopeed": { desc: "Быстрый менеджер загрузок для HTTP, BitTorrent и magnet-ссылок.", about: "Gopeed качает по HTTP, BitTorrent, magnet-ссылкам и ed2k на компьютере и телефоне. Он написан на Go и Flutter и расширяется плагинами." },
+    "flameshot": { desc: "Скриншоты с пометками.", about: "Flameshot выделяет область экрана, рисует стрелки, рамки и текст, размывает лишнее и копирует или сохраняет результат. Им можно управлять из командной строки." },
+    "monitorcontrol": { desc: "Яркость и громкость внешних мониторов на Mac.", about: "MonitorControl даёт менять яркость и громкость внешних мониторов клавишами Mac или своими сочетаниями, как у дисплея Apple, со штатными индикаторами macOS." },
+    "etcher": { desc: "Безопасная запись образов систем на SD-карты и флешки.", about: "balenaEtcher записывает образ системы на SD-карту или флешку в три шага, проверяет записанное и прячет системные диски компьютера, чтобы их не стереть по ошибке." },
+    "trilium": { desc: "Личная база знаний с деревом заметок.", about: "Trilium Notes хранит заметки в глубокой иерархии, связывает их между собой и поддерживает форматированный текст, код, диаграммы и скрипты. Заметки синхронизируются через свой сервер." },
+    "insomnia": { desc: "Клиент API для REST, GraphQL, WebSocket и gRPC.", about: "Insomnia отправляет запросы к REST, GraphQL, WebSocket, SSE и gRPC, тестирует и документирует API. Проекты хранятся локально, в Git или в облаке." },
+    "sniffnet": { desc: "Наблюдение за сетевым трафиком в простом окне.", about: "Sniffnet показывает, с какими адресами и сервисами общается компьютер и сколько данных куда уходит, и предупреждает о трафике, который вы зададите. Написан на Rust." },
+    "moonlight-qt": { desc: "Стриминг игр с игрового ПК на другой компьютер.", about: "Moonlight подключается к ПК с NVIDIA GameStream или Sunshine и передаёт его игры на Windows, macOS, Linux или Steam Link с малой задержкой." },
+    "cutter": { desc: "Платформа для реверс-инжиниринга на основе rizin.", about: "Cutter дизассемблирует и декомпилирует программы, строит граф потока управления и показывает функции, строки и импорты. Это графический интерфейс к фреймворку rizin." },
+    "superfile": { desc: "Современный файловый менеджер для терминала.", about: "Superfile показывает несколько панелей рядом, открывает предпросмотр файлов и даёт копировать, перемещать и переименовывать их с клавиатуры прямо в терминале." },
+    "micro": { desc: "Простой современный текстовый редактор для терминала.", about: "micro работает с привычными сочетаниями вроде Ctrl+S и Ctrl+C, понимает мышь, подсвечивает синтаксис, расширяется плагинами и поставляется одним файлом без зависимостей." },
+    "dbx": { desc: "Лёгкий клиент для 100+ баз данных.", about: "dbx подключается к MySQL, PostgreSQL, SQLite, Redis, MongoDB, DuckDB, SQL Server и многим другим базам. Весит около 25 МБ, а ещё в нём есть встроенный ИИ-помощник, MCP-сервер и инструмент для командной строки." },
+    "pear": { desc: "Приложение для YouTube Music с расширениями.", about: "Pear Desktop превращает YouTube Music в приложение для компьютера и добавляет плагины: тексты песен, мини-плеер, скачивание и многое другое." },
+    "handy": { desc: "Распознавание речи без интернета, прямо на компьютере.", about: "Handy по сочетанию клавиш превращает речь в текст в любом приложении. Распознавание идёт целиком на компьютере с помощью Whisper и других моделей, без интернета." },
+    "yazi": { desc: "Очень быстрый файловый менеджер для терминала на Rust.", about: "Yazi работает асинхронно, поэтому не зависает на больших папках, показывает картинки и видео прямо в терминале и расширяется плагинами на Lua." },
   };
   const buildSandbox = list => {
     seenIds = new Set(APPS.map(a => a.id));
@@ -2038,12 +2064,20 @@ select.input option { background: var(--surface); color: var(--fg); }
     desc: Object.fromEntries(APPS.map(a => [a.id, a.desc])),
     details: Object.fromEntries(Object.entries(DETAILS).map(([id, d]) => [id, { about: d.about, captions: d.shots.map(shot => shot[1]) }])),
   };
+  // Находка разведчика на языке страницы: перевод, если он есть, иначе текст из catalog.json
+  const localizePick = app => {
+    if (!app.picked) return;
+    const tr = lang === 'ru' ? PICK_RU[app.id] : LOCALE.picks?.[app.id];
+    app.desc = tr?.desc ? esc(tr.desc) : app.srcDesc;
+    app.about = tr?.about ? esc(tr.about) : app.srcAbout;
+  };
   const localizeData = () => {
     CATS.forEach(c => {
       c.name = LOCALE.cats?.[c.id]?.name || BASE.cats[c.id].name;
       c.sub = LOCALE.cats?.[c.id]?.sub || BASE.cats[c.id].sub;
     });
     APPS.forEach(a => { a.desc = LOCALE.apps?.[a.id]?.desc || BASE.desc[a.id]; });
+    SANDBOX_APPS.forEach(localizePick);
     Object.entries(DETAILS).forEach(([id, d]) => {
       const tr = LOCALE.apps?.[id];
       d.about = tr?.about || BASE.details[id].about;
@@ -3509,6 +3543,7 @@ select.input option { background: var(--surface); color: var(--fg); }
     downloadsReady = true;
     const picks = (Array.isArray(data.picks) ? data.picks : []).map(p => ({ ...p, picked: true }));
     SANDBOX_APPS = buildSandbox([...SANDBOX, ...(Array.isArray(data.sandbox) ? data.sandbox : []), ...picks]);
+    SANDBOX_APPS.forEach(localizePick);
     ALL = [...APPS, ...SANDBOX_APPS];
     byId = Object.fromEntries(ALL.map(a => [a.id, a]));
     rebuildHaystack();

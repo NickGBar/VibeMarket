@@ -5,11 +5,12 @@
 //   node scripts/check-locales.mjs --strict   то же, но с кодом ошибки, если что-то не так
 //
 // Проверяет: все ключи интерфейса на месте и нет лишних, формы множественного числа заданы,
-// переменные вида {name} совпадают с русскими, у всех категорий и приложений есть тексты,
+// переменные вида {name} совпадают с русскими, у всех категорий, приложений и переведённых находок есть тексты,
 // а в переводах нет HTML (строки вставляются в страницу как есть).
 
 import { readdir, readFile } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
+import vm from 'node:vm';
 
 const ROOT = fileURLToPath(new URL('..', import.meta.url));
 const STRICT = process.argv.includes('--strict');
@@ -19,6 +20,8 @@ const html = await readFile(`${ROOT}index.html`, 'utf8');
 const ru = JSON.parse(html.match(/<script type="application\/json" id="i18n-ru">([\s\S]*?)<\/script>/)[1]);
 const cats = [...html.matchAll(/\{ id: '([a-z]+)',\s+name: '[^']+',\s+sub: '/g)].map(m => m[1]);
 const apps = [...html.matchAll(/\{ id: '([a-z0-9-]+)', name: '[^']+', cat: '/g)].map(m => m[1]);
+// Находки разведчика с русским текстом в PICK_RU: у каждой должен быть перевод на все языки
+const picks = Object.keys(vm.runInNewContext(`(${/const PICK_RU = (\{[\s\S]*?\n  \});/.exec(html)?.[1] || '{}'})`));
 const shotCounts = Object.fromEntries([...html.matchAll(/^ {4}([a-z0-9]+): \{ os: '[a-z]*', about: '.*', shots: \[(.*)\] \},?$/gm)]
   .map(m => [m[1], (m[2].match(/\['/g) || []).length]));
 
@@ -54,7 +57,9 @@ for (const file of (await readdir(`${ROOT}locales`)).filter(f => f.endsWith('.js
       if (!app?.desc || !app?.about) problems.push(`нет описания приложения ${id}`);
       else if (!Array.isArray(app.shots) || app.shots.length !== shotCounts[id]) problems.push(`${id}: нужно ${shotCounts[id]} подписей к скриншотам`);
     }
-    for (const text of strings({ ui, cats: data.cats, apps: data.apps })) {
+    for (const id of picks) if (!data.picks?.[id]?.desc || !data.picks?.[id]?.about) problems.push(`нет перевода находки ${id}`);
+    for (const id of Object.keys(data.picks || {})) if (!picks.includes(id)) problems.push(`перевод находки ${id}, которой нет в PICK_RU`);
+    for (const text of strings({ ui, cats: data.cats, apps: data.apps, picks: data.picks })) {
       if (typeof text === 'string' && /[<>]/.test(text)) problems.push(`HTML в переводе: «${text.slice(0, 60)}»`);
     }
   }
@@ -66,5 +71,5 @@ for (const file of (await readdir(`${ROOT}locales`)).filter(f => f.endsWith('.js
   console.log(`${file}: расхождений ${problems.length}`);
   for (const p of problems) console.log(IN_ACTIONS ? `::warning file=locales/${file}::${p}` : `  - ${p}`);
 }
-console.log(`Ключей интерфейса: ${Object.keys(ru).length}, категорий: ${cats.length}, приложений: ${apps.length}.`);
+console.log(`Ключей интерфейса: ${Object.keys(ru).length}, категорий: ${cats.length}, приложений: ${apps.length}, переведённых находок: ${picks.length}.`);
 if (STRICT && total) process.exit(1);

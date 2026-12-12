@@ -952,5 +952,83 @@
         "通知和未读标记"
       ]
     }
+  },
+  "picks": {
+    "dbeaver": {
+      "desc": "通用数据库客户端和 SQL 编辑器。",
+      "about": "DBeaver 可连接 PostgreSQL、MySQL、SQLite、Oracle、SQL Server 等数十种数据库，提供带自动补全的 SQL 编辑器、数据查看与编辑以及 ER 图。"
+    },
+    "ab-download-manager": {
+      "desc": "加速下载的下载管理器。",
+      "about": "AB Download Manager 将文件分段并行下载，支持暂停、续传和下载队列，浏览器扩展可把链接直接交给它。"
+    },
+    "activitywatch": {
+      "desc": "自动记录时间，数据只保存在你的电脑上。",
+      "about": "ActivityWatch 记录你使用了哪些应用和网站、用了多久，并用图表展示。数据不会离开你的电脑，还可以用插件和脚本扩展。"
+    },
+    "readest": {
+      "desc": "支持同步、笔记和高亮的电子书阅读器。",
+      "about": "Readest 可打开 EPUB、PDF、MOBI 等格式，保存高亮和笔记，并在设备之间同步阅读进度，支持电脑和手机。"
+    },
+    "gopeed": {
+      "desc": "支持 HTTP、BitTorrent 和磁力链接的快速下载管理器。",
+      "about": "Gopeed 支持 HTTP、BitTorrent、磁力链接和 ed2k 下载，可在电脑和手机上使用，基于 Go 和 Flutter 开发，可通过插件扩展。"
+    },
+    "flameshot": {
+      "desc": "带标注功能的截图工具。",
+      "about": "Flameshot 可框选屏幕区域，绘制箭头、方框和文字，模糊敏感内容，再复制或保存结果，也可以通过命令行控制。"
+    },
+    "monitorcontrol": {
+      "desc": "在 Mac 上调节外接显示器的亮度和音量。",
+      "about": "MonitorControl 让你用 Mac 键盘按键或自定义快捷键调节外接显示器的亮度和音量，就像 Apple 显示器一样，并显示 macOS 原生提示。"
+    },
+    "etcher": {
+      "desc": "安全地把系统镜像写入 SD 卡和 U 盘。",
+      "about": "balenaEtcher 三步即可把系统镜像写入 SD 卡或 U 盘，写入后会校验数据，并隐藏电脑的系统盘，避免误操作覆盖。"
+    },
+    "trilium": {
+      "desc": "树状结构的个人知识库。",
+      "about": "Trilium Notes 以多层级结构保存笔记，支持笔记互相链接，以及富文本、代码、图表和脚本，可通过自建服务器同步。"
+    },
+    "insomnia": {
+      "desc": "支持 REST、GraphQL、WebSocket 和 gRPC 的 API 客户端。",
+      "about": "Insomnia 可向 REST、GraphQL、WebSocket、SSE 和 gRPC 接口发送请求，并进行测试和文档编写，项目可保存在本地、Git 或云端。"
+    },
+    "sniffnet": {
+      "desc": "在简洁的窗口中查看网络流量。",
+      "about": "Sniffnet 显示你的电脑与哪些主机和服务通信、数据流向哪里，并可在出现你指定的流量时提醒你，使用 Rust 编写。"
+    },
+    "moonlight-qt": {
+      "desc": "把游戏电脑上的游戏串流到另一台电脑。",
+      "about": "Moonlight 连接运行 NVIDIA GameStream 或 Sunshine 的电脑，以低延迟把游戏串流到 Windows、macOS、Linux 或 Steam Link。"
+    },
+    "cutter": {
+      "desc": "基于 rizin 的逆向工程平台。",
+      "about": "Cutter 可反汇编和反编译程序，绘制控制流图，并浏览函数、字符串和导入表，是 rizin 框架的图形界面。"
+    },
+    "superfile": {
+      "desc": "现代化的终端文件管理器。",
+      "about": "Superfile 可并排显示多个面板、预览文件，并直接在终端中用键盘复制、移动和重命名文件。"
+    },
+    "micro": {
+      "desc": "简单现代的终端文本编辑器。",
+      "about": "micro 使用 Ctrl+S、Ctrl+C 等熟悉的快捷键，支持鼠标、语法高亮和插件，只有一个文件，无需任何依赖。"
+    },
+    "dbx": {
+      "desc": "支持 100 多种数据库的轻量客户端。",
+      "about": "dbx 可连接 MySQL、PostgreSQL、SQLite、Redis、MongoDB、DuckDB、SQL Server 等多种数据库，体积约 25 MB，内置 AI 助手、MCP 服务器和命令行工具。"
+    },
+    "pear": {
+      "desc": "带扩展功能的 YouTube Music 桌面应用。",
+      "about": "Pear Desktop 把 YouTube Music 变成桌面应用，并提供歌词、迷你播放器、下载等插件。"
+    },
+    "handy": {
+      "desc": "完全离线、在本机运行的语音转文字。",
+      "about": "Handy 通过快捷键在任意应用中把语音转成文字，识别完全在你的电脑上运行，使用 Whisper 等模型，无需联网。"
+    },
+    "yazi": {
+      "desc": "用 Rust 编写的极速终端文件管理器。",
+      "about": "Yazi 采用异步设计，打开大文件夹也不会卡顿，可在终端中直接预览图片和视频，并支持 Lua 插件扩展。"
+    }
   }
 }

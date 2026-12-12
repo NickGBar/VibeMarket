@@ -64,6 +64,7 @@ const LINKS = literal('LINKS');
 const REPLACES = literal('REPLACES');
 const AGENT = literal('AGENT');
 const SCREENS = literal('SCREENS');
+const PICK_RU = literal('PICK_RU');
 // Снимки экрана приложения абсолютными адресами: для og:image, schema.org, карты сайта и apps.json
 const screensOf = id => (SCREENS[id] || []).map(([file, width, height]) => ({ url: new URL(`screens/${file}`, SITE).href, width, height }));
 // Подборки «Вместо …»: const ADOBE_PICKS = ['photocraft', …]
@@ -96,7 +97,8 @@ const t = (lang, key, vars = {}) => {
 };
 const catName = (lang, id) => (lang === 'ru' ? CATS.find(c => c.id === id)?.name : LOCALES[lang].cats?.[id]?.name) || id;
 const appText = (lang, app) => {
-  const tr = lang === 'ru' ? null : LOCALES[lang].apps?.[app.id];
+  // Находки разведчика переведены отдельно: русский в PICK_RU (index.html), остальные в locales/*.json → picks
+  const tr = lang === 'ru' ? PICK_RU[app.id] : LOCALES[lang].apps?.[app.id] || LOCALES[lang].picks?.[app.id];
   const d = DETAILS[app.id];
   return {
     desc: tr?.desc || app.desc,

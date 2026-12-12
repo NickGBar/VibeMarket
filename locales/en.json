@@ -961,5 +961,83 @@
         "Notifications and unread badges"
       ]
     }
+  },
+  "picks": {
+    "dbeaver": {
+      "desc": "A universal database client and SQL editor.",
+      "about": "DBeaver connects to PostgreSQL, MySQL, SQLite, Oracle, SQL Server and dozens of other databases. It has an SQL editor with autocompletion, a data viewer and editor, and ER diagrams."
+    },
+    "ab-download-manager": {
+      "desc": "A download manager that speeds up downloads.",
+      "about": "AB Download Manager splits files into parts and downloads them in parallel, pauses and resumes, and queues downloads. A browser extension sends links to it."
+    },
+    "activitywatch": {
+      "desc": "An automatic time tracker that keeps your data on your computer.",
+      "about": "ActivityWatch records which apps and websites you use and for how long, and shows it on charts. Your data never leaves your computer, and the tracker can be extended with watchers and scripts."
+    },
+    "readest": {
+      "desc": "An ebook reader with sync, notes and highlights.",
+      "about": "Readest opens EPUB, PDF, MOBI and other formats, keeps highlights and notes, and syncs your reading position between devices. It runs on desktop and mobile."
+    },
+    "gopeed": {
+      "desc": "A fast download manager for HTTP, BitTorrent and magnet links.",
+      "about": "Gopeed downloads over HTTP, BitTorrent, magnet links and ed2k, on desktop and mobile. It is written in Go and Flutter and can be extended with plugins."
+    },
+    "flameshot": {
+      "desc": "Screenshots with annotations.",
+      "about": "Flameshot lets you select an area, draw arrows, boxes and text, blur sensitive parts, and copy or save the result. It can also be controlled from the command line."
+    },
+    "monitorcontrol": {
+      "desc": "Brightness and volume for external displays on a Mac.",
+      "about": "MonitorControl lets the Mac's keyboard keys or your own shortcuts change the brightness and volume of external monitors, as on an Apple display, with the native macOS indicators."
+    },
+    "etcher": {
+      "desc": "Writes OS images to SD cards and USB drives safely.",
+      "about": "balenaEtcher writes a system image to an SD card or USB drive in three steps, verifies what was written, and hides the computer's system disks so you don't overwrite them by mistake."
+    },
+    "trilium": {
+      "desc": "A personal knowledge base with a tree of notes.",
+      "about": "Trilium Notes keeps notes in a deep hierarchy, links them to each other and supports rich text, code, diagrams and scripts. Notes sync through your own server."
+    },
+    "insomnia": {
+      "desc": "An API client for REST, GraphQL, WebSockets and gRPC.",
+      "about": "Insomnia sends requests to REST, GraphQL, WebSocket, SSE and gRPC APIs, tests and documents them. Projects can be stored locally, in Git or in the cloud."
+    },
+    "sniffnet": {
+      "desc": "Watch your network traffic in a simple window.",
+      "about": "Sniffnet shows which hosts and services your computer talks to and how much data goes where, and can notify you about traffic you choose. It is written in Rust."
+    },
+    "moonlight-qt": {
+      "desc": "Stream games from your gaming PC to another computer.",
+      "about": "Moonlight connects to a PC running NVIDIA GameStream or Sunshine and streams its games to Windows, macOS, Linux or Steam Link with low latency."
+    },
+    "cutter": {
+      "desc": "A reverse engineering platform powered by rizin.",
+      "about": "Cutter disassembles and decompiles programs, draws the control flow graph and lets you browse functions, strings and imports. It is a graphical interface for the rizin framework."
+    },
+    "superfile": {
+      "desc": "A modern file manager for the terminal.",
+      "about": "Superfile shows several panels side by side, previews files and lets you copy, move and rename them from the keyboard, right in the terminal."
+    },
+    "micro": {
+      "desc": "A simple, modern text editor for the terminal.",
+      "about": "micro uses familiar shortcuts like Ctrl+S and Ctrl+C, supports the mouse, syntax highlighting and plugins, and ships as a single file with no dependencies."
+    },
+    "dbx": {
+      "desc": "A lightweight client for 100+ databases.",
+      "about": "dbx connects to MySQL, PostgreSQL, SQLite, Redis, MongoDB, DuckDB, SQL Server and many other databases. It weighs about 25 MB and also has a built-in AI assistant, an MCP server and a command-line tool."
+    },
+    "pear": {
+      "desc": "A desktop app for YouTube Music with extensions.",
+      "about": "Pear Desktop turns YouTube Music into a desktop app and adds plugins such as lyrics, a mini player and downloads."
+    },
+    "handy": {
+      "desc": "Offline speech-to-text that runs on your computer.",
+      "about": "Handy turns your speech into text in any app with a keyboard shortcut. Recognition runs entirely on your computer with Whisper and other models, without the internet."
+    },
+    "yazi": {
+      "desc": "A very fast terminal file manager written in Rust.",
+      "about": "Yazi works asynchronously, so large folders don't freeze it, previews images and videos right in the terminal and can be extended with Lua plugins."
+    }
   }
 }
