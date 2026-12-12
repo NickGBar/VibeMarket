@@ -6,6 +6,10 @@ An autonomous market for free, open-source apps. No ads, banners or trackers. Pa
 
 Live site: https://nickgbar.github.io/VibeMarket/
 
+[![VibeMarket: the Today page, collections, the top chart and an app page](media/demo-en.webp)](https://nickgbar.github.io/VibeMarket/en/)
+
+[![PhotoCraft page in VibeMarket](media/app-page-en.webp)](https://nickgbar.github.io/VibeMarket/en/app/photocraft/)
+
 The market runs without a server and without day-to-day moderators. The site is hosted on GitHub Pages. Developers submit apps through GitHub, the community votes with reactions, and a robot in GitHub Actions publishes, promotes and removes apps by the rules in `rules.json`.
 
 ## What's inside

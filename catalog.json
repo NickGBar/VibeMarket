@@ -6028,7 +6028,7 @@
     },
     {
       "id": "ab-download-manager",
-      "name": "Ab Download Manager",
+      "name": "AB Download Manager",
       "cat": "work",
       "repo": "amir1376/ab-download-manager",
       "lic": "Apache-2.0",
@@ -6047,7 +6047,7 @@
     },
     {
       "id": "activitywatch",
-      "name": "Activitywatch",
+      "name": "ActivityWatch",
       "cat": "work",
       "repo": "ActivityWatch/activitywatch",
       "lic": "MPL-2.0",
@@ -6057,7 +6057,7 @@
         "#4AA8FF",
         "#0A5BD6"
       ],
-      "desc": "The best free and open-source automated time tracker. Cross-platform, extensible…",
+      "desc": "Automatic time tracker that keeps your data on your computer",
       "about": "The best free and open-source automated time tracker. Cross-platform, extensible, privacy-focused.",
       "os": "mwl",
       "issue": 40,
@@ -6076,7 +6076,7 @@
         "#4AA8FF",
         "#0A5BD6"
       ],
-      "desc": "Readest is a modern, feature-rich ebook reader designed for avid readers offering…",
+      "desc": "Modern ebook reader with sync, notes and highlights",
       "about": "Readest is a modern, feature-rich ebook reader designed for avid readers offering seamless cross-platform access, powerful tools, and an intuitive interface to elevate your reading experience.",
       "os": "mwla",
       "issue": 32,
@@ -6114,8 +6114,8 @@
         "#4AA8FF",
         "#0A5BD6"
       ],
-      "desc": "Powerful yet simple to use screenshot software :desktop_computer: :camera_flash:",
-      "about": "Powerful yet simple to use screenshot software :desktop_computer: :camera_flash:",
+      "desc": "Powerful yet simple screenshot tool with annotations",
+      "about": "Powerful yet simple to use screenshot software",
       "os": "mwl",
       "issue": 22,
       "addedAt": "2026-12-12T09:21:24.052Z",
@@ -6133,8 +6133,8 @@
         "#4AA8FF",
         "#0A5BD6"
       ],
-      "desc": "🖥 Control your display's brightness & volume on your Mac as if it was a native Apple…",
-      "about": "🖥 Control your display's brightness & volume on your Mac as if it was a native Apple Display. Use Apple Keyboard keys or custom shortcuts. Shows the native macOS OSDs.",
+      "desc": "Control the brightness and volume of external displays on a Mac",
+      "about": "Control your display's brightness & volume on your Mac as if it was a native Apple Display. Use Apple Keyboard keys or custom shortcuts. Shows the native macOS OSDs.",
       "os": "m",
       "issue": 20,
       "addedAt": "2026-12-12T09:21:24.052Z",
@@ -6142,7 +6142,7 @@
     },
     {
       "id": "etcher",
-      "name": "Etcher",
+      "name": "balenaEtcher",
       "cat": "work",
       "repo": "balena-io/etcher",
       "lic": "Apache-2.0",
@@ -6161,7 +6161,7 @@
     },
     {
       "id": "trilium",
-      "name": "Trilium",
+      "name": "Trilium Notes",
       "cat": "work",
       "repo": "TriliumNext/Trilium",
       "lic": "AGPL-3.0",
@@ -6209,8 +6209,8 @@
         "#4AA8FF",
         "#0A5BD6"
       ],
-      "desc": "Comfortably monitor your network traffic 🕵️‍♂️",
-      "about": "Comfortably monitor your network traffic 🕵️‍♂️",
+      "desc": "Comfortably monitor your network traffic",
+      "about": "Comfortably monitor your network traffic",
       "os": "mwl",
       "issue": 14,
       "addedAt": "2026-12-12T09:21:24.052Z",
@@ -6218,8 +6218,8 @@
     },
     {
       "id": "moonlight-qt",
-      "name": "Moonlight Qt",
-      "cat": "work",
+      "name": "Moonlight",
+      "cat": "games",
       "repo": "moonlight-stream/moonlight-qt",
       "lic": "GPL-3.0",
       "stars": 20156,
@@ -6238,7 +6238,7 @@
     {
       "id": "cutter",
       "name": "Cutter",
-      "cat": "privacy",
+      "cat": "dev",
       "repo": "rizinorg/cutter",
       "lic": "GPL-3.0",
       "stars": 20388,
@@ -6275,7 +6275,7 @@
     },
     {
       "id": "micro",
-      "name": "Micro",
+      "name": "micro",
       "cat": "dev",
       "repo": "micro-editor/micro",
       "lic": "MIT",
@@ -6294,7 +6294,7 @@
     },
     {
       "id": "dbx",
-      "name": "Dbx",
+      "name": "dbx",
       "cat": "dev",
       "repo": "t8y2/dbx",
       "lic": "Apache-2.0",
@@ -6304,7 +6304,7 @@
         "#4AA8FF",
         "#0A5BD6"
       ],
-      "desc": "25 MB lightweight cross-platform database client for 100+ databases, including MySQL…",
+      "desc": "Lightweight cross-platform client for 100+ databases",
       "about": "25 MB lightweight cross-platform database client for 100+ databases, including MySQL, PostgreSQL, SQLite, Redis, MongoDB, DuckDB, SQL Server, and Dameng. Built-in AI, MCP Server, CLI, desktop and Docker. | 轻量级跨平台数据库管理工具，支持 MySQL、PostgreSQL、SQLite、Redis、MongoDB、达梦等 100+ 数据库，提供桌面端、Docker、CLI、内置 AI 助手和 MCP。",
       "os": "mwl",
       "issue": 23,
@@ -6313,7 +6313,7 @@
     },
     {
       "id": "pear",
-      "name": "Pear",
+      "name": "Pear Desktop",
       "cat": "media",
       "repo": "pear-devs/pear-desktop",
       "lic": "MIT",
@@ -6323,8 +6323,8 @@
         "#4AA8FF",
         "#0A5BD6"
       ],
-      "desc": "Pear 🍐 is extension for music player",
-      "about": "Pear 🍐 is extension for music player",
+      "desc": "Desktop client for YouTube Music with extensions",
+      "about": "Desktop client for YouTube Music with extensions",
       "os": "mwl",
       "issue": 21,
       "addedAt": "2026-12-12T09:22:33.898Z",
@@ -6333,7 +6333,7 @@
     {
       "id": "handy",
       "name": "Handy",
-      "cat": "work",
+      "cat": "ai",
       "repo": "cjpais/Handy",
       "lic": "MIT",
       "stars": 42262,
@@ -6342,7 +6342,7 @@
         "#4AA8FF",
         "#0A5BD6"
       ],
-      "desc": "A free, open source, and extensible speech-to-text application that works completely…",
+      "desc": "Offline speech-to-text that runs entirely on your computer",
       "about": "A free, open source, and extensible speech-to-text application that works completely offline.",
       "os": "mwl",
       "issue": 18,
@@ -6361,8 +6361,8 @@
         "#4AA8FF",
         "#0A5BD6"
       ],
-      "desc": "💥 Blazing fast terminal file manager written in Rust, based on async I/O.",
-      "about": "💥 Blazing fast terminal file manager written in Rust, based on async I/O.",
+      "desc": "Blazing fast terminal file manager written in Rust",
+      "about": "Blazing fast terminal file manager written in Rust, based on async I/O.",
       "os": "mwl",
       "issue": 13,
       "addedAt": "2026-12-12T09:22:33.898Z",

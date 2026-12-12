@@ -6,6 +6,10 @@
 
 Сайт: https://nickgbar.github.io/VibeMarket/
 
+[![VibeMarket: раздел «Сегодня», подборки, топ и страница приложения](media/demo-ru.webp)](https://nickgbar.github.io/VibeMarket/ru/)
+
+[![Страница PhotoCraft в VibeMarket](media/app-page-ru.webp)](https://nickgbar.github.io/VibeMarket/ru/app/photocraft/)
+
 Маркет работает без сервера и без модераторов в ежедневной работе. Сайт лежит на GitHub Pages. Разработчики подают заявки через GitHub, сообщество голосует реакциями, а робот в GitHub Actions по правилам из `rules.json` публикует, переносит и снимает приложения.
 
 ## Из чего состоит

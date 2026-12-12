@@ -205,6 +205,15 @@ a.tile:focus-visible { border-radius: var(--radius); }
     radial-gradient(120% 90% at 0% 0%, color-mix(in srgb, var(--c1) 55%, transparent), transparent 60%),
     linear-gradient(160deg, color-mix(in srgb, var(--c1) 35%, #000), color-mix(in srgb, var(--c2) 45%, #000));
 }
+/* Настоящие снимки из SCREENS поднимаются из нижнего края так же, как макет; телефонные стоят рядом по два-три */
+.hero-shots { position: absolute; top: 7cqw; left: 8cqw; right: 8cqw; bottom: -1px; display: flex; justify-content: center; gap: 3cqw; }
+.hero-shots img {
+  display: block; min-width: 0; flex: 1; height: max(54cqw, 100%);
+  object-fit: cover; object-position: top;
+  border-radius: 1.6cqw 1.6cqw 0 0;
+  box-shadow: 0 2cqw 6cqw rgba(0, 0, 0, 0.5), 0 0 0 1px rgba(255, 255, 255, 0.08);
+}
+.hero-shots.is-portrait img { flex: none; width: auto; height: max(100%, 40cqw); border-radius: 2.4cqw 2.4cqw 0 0; }
 .hero-art.is-shot .win { top: 7cqw; bottom: auto; left: 8cqw; right: 8cqw; height: max(54cqw, calc(100% - 7cqw + 1px)); border-radius: 1.6cqw 1.6cqw 0 0; }
 .art path, .art ellipse { fill: none; stroke: var(--fg); stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
 .art .ghost { stroke-width: 1.3; opacity: 0.45; }
@@ -2602,7 +2611,8 @@ select.input option { background: var(--surface); color: var(--fg); }
   };
 
   // Приложение дня: подборка по кругу, одно приложение на календарный день, отсчёт с 22 октября 2026.
-  // Заголовок и текст лежат в словаре (daily.<id>.title и .text), картинка — первый макет со страницы приложения.
+  // Заголовок и текст лежат в словаре (daily.<id>.title и .text), картинка — настоящие снимки из SCREENS,
+  // а без них первый макет со страницы приложения.
   // У Excalidraw вместо макета свой рисунок от руки.
   const DAILY = ['photocraft', 'localsend', 'whispercpp', 'godot', 'shpd', 'obs', 'keepassxc', 'excalidraw', 'zed', 'anki', 'filmcraft', 'syncthing', 'luanti', 'logseq'];
   const DAILY_START = Date.UTC(2026, 9, 22);
@@ -2630,7 +2640,14 @@ select.input option { background: var(--surface); color: var(--fg); }
     document.getElementById('hero-text').textContent = own ? t(`daily.${app.id}.text`) : app.desc;
     document.getElementById('hero-lockup').innerHTML = lockupHTML(app, 52, '', true) + getHTML(app);
     const shot = DETAILS[app.id]?.shots[0];
-    if (app.id === 'excalidraw' || !shot) {
+    const screens = SCREENS[app.id] || [];
+    if (app.id !== 'excalidraw' && screens.length) {
+      const portrait = screens[0][2] > screens[0][1];
+      heroArt.className = 'hero-art is-shot';
+      heroArt.setAttribute('style', appVars(app));
+      heroArt.innerHTML = `<div class="hero-shots${portrait ? ' is-portrait' : ''}">${screens.slice(0, portrait ? 3 : 1)
+        .map(([file, w, h]) => `<img src="${siteURL(`screens/${file}`)}" width="${w}" height="${h}" alt="" decoding="async" draggable="false">`).join('')}</div>`;
+    } else if (app.id === 'excalidraw' || !shot) {
       heroArt.className = 'hero-art';
       heroArt.removeAttribute('style');
       heroArt.innerHTML = SKETCH;
