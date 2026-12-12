@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-12T05:55:29.010Z",
+  "updated": "2026-12-12T09:21:24.052Z",
   "home": "NickGBar/VibeMarket",
   "rules": {
     "votesNeeded": 3,
@@ -13,72 +13,82 @@
     "reportsToHide": 3
   },
   "stars": {
-    "00-Evan/shattered-pixel-dungeon": 6951,
-    "ankitects/anki": 33444,
-    "Anuken/Mindustry": 30109,
-    "AppFlowy-IO/AppFlowy": 80282,
-    "audacity/audacity": 19318,
+    "00-Evan/shattered-pixel-dungeon": 6952,
+    "ActivityWatch/activitywatch": 20031,
+    "amir1376/ab-download-manager": 19832,
+    "ankitects/anki": 33451,
+    "Anuken/Mindustry": 30112,
+    "AppFlowy-IO/AppFlowy": 80290,
+    "audacity/audacity": 19320,
     "AUTOMATIC1111/stable-diffusion-webui": 165423,
-    "bitwarden/clients": 14431,
-    "blender/blender": 23381,
-    "Comfy-Org/ComfyUI": 150950,
-    "dbeaver/dbeaver": 52672,
-    "ente/ente": 31021,
-    "excalidraw/excalidraw": 137287,
-    "FreeTubeApp/FreeTube": 22688,
-    "ggml-org/llama.cpp": 138849,
-    "ggml-org/whisper.cpp": 56095,
-    "GNOME/gimp": 6658,
-    "godotengine/godot": 121964,
-    "HandBrake/HandBrake": 25345,
-    "HeliBorg/HeliBoard": 6800,
-    "immich-app/immich": 121236,
-    "ImranR98/Obtainium": 22518,
-    "inkscape/inkscape": 4190,
-    "janhq/jan": 46617,
-    "jellyfin/jellyfin": 60406,
-    "jesseduffield/lazygit": 84450,
-    "jgraph/drawio-desktop": 64387,
+    "balena-io/etcher": 34863,
+    "bitwarden/clients": 14430,
+    "blender/blender": 23387,
+    "Comfy-Org/ComfyUI": 150978,
+    "dbeaver/dbeaver": 52675,
+    "ente/ente": 31022,
+    "excalidraw/excalidraw": 137294,
+    "flameshot-org/flameshot": 31886,
+    "FreeTubeApp/FreeTube": 22687,
+    "ggml-org/llama.cpp": 138879,
+    "ggml-org/whisper.cpp": 56097,
+    "GNOME/gimp": 6659,
+    "godotengine/godot": 121977,
+    "GopeedLab/gopeed": 29702,
+    "GyulyVGC/sniffnet": 43827,
+    "HandBrake/HandBrake": 25346,
+    "HeliBorg/HeliBoard": 6801,
+    "immich-app/immich": 121238,
+    "ImranR98/Obtainium": 22526,
+    "inkscape/inkscape": 4192,
+    "janhq/jan": 46618,
+    "jellyfin/jellyfin": 60410,
+    "jesseduffield/lazygit": 84452,
+    "jgraph/drawio-desktop": 64392,
     "jitsi/jitsi-meet-electron": 1639,
-    "KDE/krita": 10936,
-    "keepassxreboot/keepassxc": 30534,
-    "laurent22/joplin": 57564,
+    "KDE/krita": 10939,
+    "keepassxreboot/keepassxc": 30537,
+    "Kong/insomnia": 40225,
+    "laurent22/joplin": 57568,
     "LibreOffice/core": 4776,
-    "localsend/localsend": 103406,
-    "logseq/logseq": 45859,
+    "localsend/localsend": 103437,
+    "logseq/logseq": 45863,
     "luanti-org/luanti": 13957,
     "mattermost/desktop": 2294,
-    "mltframework/shotcut": 15921,
-    "mpv-player/mpv": 38553,
-    "mullvad/mullvadvpn-app": 7865,
-    "neovim/neovim": 104304,
-    "nomic-ai/gpt4all": 77324,
-    "notepad-plus-plus/notepad-plus-plus": 30126,
-    "obsproject/obs-studio": 80811,
-    "ollama/ollama": 189911,
+    "mltframework/shotcut": 15927,
+    "MonitorControl/MonitorControl": 34990,
+    "mpv-player/mpv": 38555,
+    "mullvad/mullvadvpn-app": 7866,
+    "neovim/neovim": 104301,
+    "nomic-ai/gpt4all": 77325,
+    "notepad-plus-plus/notepad-plus-plus": 30127,
+    "obsproject/obs-studio": 80823,
+    "ollama/ollama": 189922,
     "OpenTTD/OpenTTD": 8579,
-    "organicmaps/organicmaps": 16303,
-    "penpot/penpot": 63413,
-    "PintaProject/Pinta": 4184,
-    "signalapp/Signal-Desktop": 16785,
-    "storytold/designcraft": 5554,
-    "storytold/effectcraft": 9776,
-    "storytold/filmcraft": 19791,
-    "storytold/lightcraft": 16918,
-    "storytold/pdfcraft": 22944,
-    "storytold/photocraft": 84188,
-    "storytold/vectorcraft": 12489,
-    "super-productivity/super-productivity": 24551,
+    "organicmaps/organicmaps": 16305,
+    "penpot/penpot": 63416,
+    "PintaProject/Pinta": 4185,
+    "readest/readest": 27257,
+    "signalapp/Signal-Desktop": 16786,
+    "storytold/designcraft": 5555,
+    "storytold/effectcraft": 9781,
+    "storytold/filmcraft": 19796,
+    "storytold/lightcraft": 16923,
+    "storytold/pdfcraft": 22957,
+    "storytold/photocraft": 84210,
+    "storytold/vectorcraft": 12494,
+    "super-productivity/super-productivity": 24553,
     "supertuxkart/stk-code": 5524,
-    "syncthing/syncthing": 91577,
-    "tauri-apps/tauri": 113560,
-    "TeamNewPipe/NewPipe": 41352,
+    "syncthing/syncthing": 91587,
+    "tauri-apps/tauri": 113564,
+    "TeamNewPipe/NewPipe": 41356,
     "thunderbird/thunderbird-android": 14369,
+    "TriliumNext/Trilium": 39422,
     "ungoogled-software/ungoogled-chromium": 28486,
     "videolan/vlc": 20787,
-    "VSCodium/vscodium": 34470,
+    "VSCodium/vscodium": 34472,
     "wesnoth/wesnoth": 7032,
-    "zed-industries/zed": 96646
+    "zed-industries/zed": 96656
   },
   "downloads": {
     "00-Evan/shattered-pixel-dungeon": {
@@ -139,6 +149,259 @@
             "size": 30529891,
             "url": "https://github.com/00-Evan/shattered-pixel-dungeon/releases/download/v4.0.3/ShatteredPD-v4.0.3-Android.apk",
             "sha256": "acfdc61aabd69ce02d75b21c5b07eb1519f6a001f1c65b13e876e6ce5ac2961d"
+          }
+        ]
+      }
+    },
+    "ActivityWatch/activitywatch": {
+      "mac": {
+        "tag": "v0.14.3",
+        "date": "2026-11-15T18:37:58Z",
+        "page": "https://github.com/ActivityWatch/activitywatch/releases/tag/v0.14.3",
+        "files": [
+          {
+            "arch": "x64",
+            "kind": "dmg",
+            "name": "activitywatch-v0.14.3-macos-x86_64.dmg",
+            "size": 73139758,
+            "url": "https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.3/activitywatch-v0.14.3-macos-x86_64.dmg",
+            "sha256": "6560ab224e21f004cc8b1b9cf0db523810cf00477a04aab9d5baf831076d18fe"
+          },
+          {
+            "arch": "arm64",
+            "kind": "dmg",
+            "name": "activitywatch-v0.14.3-macos-arm64.dmg",
+            "size": 67250584,
+            "url": "https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.3/activitywatch-v0.14.3-macos-arm64.dmg",
+            "sha256": "5462f3b90f9e1c0352061888d5f041029abb2ccfbe05e42c6dc63d91ff26bd4a"
+          },
+          {
+            "arch": "x64",
+            "kind": "dmg",
+            "name": "activitywatch-tauri-v0.14.3-macos-x86_64.dmg",
+            "size": 57384881,
+            "url": "https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.3/activitywatch-tauri-v0.14.3-macos-x86_64.dmg",
+            "sha256": "ea30a60f30391d7bcb78af2ab76f660b0270e1816c3d0f1bdd7a1288439e909d"
+          },
+          {
+            "arch": "arm64",
+            "kind": "dmg",
+            "name": "activitywatch-tauri-v0.14.3-macos-arm64.dmg",
+            "size": 53640218,
+            "url": "https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.3/activitywatch-tauri-v0.14.3-macos-arm64.dmg",
+            "sha256": "2e505f987be6ba8f5accd82c4c8c6f0e65cc8b128038613b8fd50c504b370a87"
+          }
+        ]
+      },
+      "win": {
+        "tag": "v0.14.3",
+        "date": "2026-11-15T18:37:58Z",
+        "page": "https://github.com/ActivityWatch/activitywatch/releases/tag/v0.14.3",
+        "files": [
+          {
+            "arch": "x64",
+            "kind": "exe",
+            "name": "activitywatch-v0.14.3-windows-x86_64-setup.exe",
+            "size": 84463590,
+            "url": "https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.3/activitywatch-v0.14.3-windows-x86_64-setup.exe",
+            "sha256": "6ce8b3d3b0e5a143047d56489c56423d234b90a41681f3a42724902a7e9653c1"
+          },
+          {
+            "arch": "arm64",
+            "kind": "exe",
+            "name": "activitywatch-tauri-v0.14.3-windows-aarch64-setup.exe",
+            "size": 49998720,
+            "url": "https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.3/activitywatch-tauri-v0.14.3-windows-aarch64-setup.exe",
+            "sha256": "8da7f6427969fca5db8a00ae2d51e2f78628af33db6b969c60e857786397bbc1"
+          },
+          {
+            "arch": "x64",
+            "kind": "exe",
+            "name": "activitywatch-tauri-v0.14.3-windows-x86_64-setup.exe",
+            "size": 44261204,
+            "url": "https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.3/activitywatch-tauri-v0.14.3-windows-x86_64-setup.exe",
+            "sha256": "8b805abf933f1a57b8944f8af8515667cee61ffb82daac8f19e1740a363a5e88"
+          },
+          {
+            "arch": "arm64",
+            "kind": "zip",
+            "name": "activitywatch-tauri-v0.14.3-windows-aarch64.zip",
+            "size": 63283802,
+            "url": "https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.3/activitywatch-tauri-v0.14.3-windows-aarch64.zip",
+            "sha256": "97c5203ec27026a3d80743ef19d393f846f3b6ce3c9906dca2598c263e989e12"
+          }
+        ]
+      },
+      "linux": {
+        "tag": "v0.14.3",
+        "date": "2026-11-15T18:37:58Z",
+        "page": "https://github.com/ActivityWatch/activitywatch/releases/tag/v0.14.3",
+        "files": [
+          {
+            "arch": "x64",
+            "kind": "appimage",
+            "name": "activitywatch-linux-x86_64.AppImage",
+            "size": 110492152,
+            "url": "https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.3/activitywatch-linux-x86_64.AppImage",
+            "sha256": "875aa539e81006e26695675dc55a14496d5a14fa7730495bda6a2e08ea92e59d"
+          },
+          {
+            "arch": "x64",
+            "kind": "appimage",
+            "name": "activitywatch-tauri-v0.14.3-linux-x86_64.AppImage",
+            "size": 104843768,
+            "url": "https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.3/activitywatch-tauri-v0.14.3-linux-x86_64.AppImage",
+            "sha256": "471d79933bf6573941e43484f9778a72c2ba895a41ca56543de9f7e300db3734"
+          },
+          {
+            "arch": "x64",
+            "kind": "appimage",
+            "name": "activitywatch-tauri-0.14.3-linux-x86_64.AppImage",
+            "size": 104843768,
+            "url": "https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.3/activitywatch-tauri-0.14.3-linux-x86_64.AppImage",
+            "sha256": "471d79933bf6573941e43484f9778a72c2ba895a41ca56543de9f7e300db3734"
+          },
+          {
+            "arch": "arm64",
+            "kind": "appimage",
+            "name": "activitywatch-tauri-v0.14.3-linux-aarch64.AppImage",
+            "size": 103930376,
+            "url": "https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.3/activitywatch-tauri-v0.14.3-linux-aarch64.AppImage",
+            "sha256": "532906796cce1a84a6dcc6bfa1ba8e34b08445e00f6ee9f1fe048bb064a99ee8"
+          },
+          {
+            "arch": "arm64",
+            "kind": "appimage",
+            "name": "activitywatch-tauri-0.14.3-linux-aarch64.AppImage",
+            "size": 103930376,
+            "url": "https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.3/activitywatch-tauri-0.14.3-linux-aarch64.AppImage",
+            "sha256": "532906796cce1a84a6dcc6bfa1ba8e34b08445e00f6ee9f1fe048bb064a99ee8"
+          },
+          {
+            "arch": "arm64",
+            "kind": "deb",
+            "name": "activitywatch-tauri-v0.14.3-linux-aarch64.deb",
+            "size": 33635838,
+            "url": "https://github.com/ActivityWatch/activitywatch/releases/download/v0.14.3/activitywatch-tauri-v0.14.3-linux-aarch64.deb",
+            "sha256": "8cd13cfaa8f17180b56f8497356eeaa19046260cceebaa0fe3cf428d997d37e0"
+          }
+        ]
+      }
+    },
+    "amir1376/ab-download-manager": {
+      "mac": {
+        "tag": "v1.12.0",
+        "date": "2026-12-11T10:10:45Z",
+        "page": "https://github.com/amir1376/ab-download-manager/releases/tag/v1.12.0",
+        "files": [
+          {
+            "arch": "x64",
+            "kind": "dmg",
+            "name": "ABDownloadManager_1.12.0_mac_x64.dmg",
+            "size": 92854207,
+            "url": "https://github.com/amir1376/ab-download-manager/releases/download/v1.12.0/ABDownloadManager_1.12.0_mac_x64.dmg",
+            "sha256": "750ce023fdfb241a876546f8c9e0836392254ad73b306eb561aa95f5e13173f1"
+          },
+          {
+            "arch": "arm64",
+            "kind": "dmg",
+            "name": "ABDownloadManager_1.12.0_mac_arm64.dmg",
+            "size": 91482840,
+            "url": "https://github.com/amir1376/ab-download-manager/releases/download/v1.12.0/ABDownloadManager_1.12.0_mac_arm64.dmg",
+            "sha256": "0051ea99facc05ff8d1618ceb5b225f4abd0cdd102bdb664a97c9f49f124b799"
+          },
+          {
+            "arch": "x64",
+            "kind": "tar",
+            "name": "ABDownloadManager_1.12.0_mac_x64.tar.gz",
+            "size": 91428927,
+            "url": "https://github.com/amir1376/ab-download-manager/releases/download/v1.12.0/ABDownloadManager_1.12.0_mac_x64.tar.gz",
+            "sha256": "23001843af6056d200e8efa6d7d091234748c97ba1c9f0a616cb784fd3794d94"
+          },
+          {
+            "arch": "arm64",
+            "kind": "tar",
+            "name": "ABDownloadManager_1.12.0_mac_arm64.tar.gz",
+            "size": 90008226,
+            "url": "https://github.com/amir1376/ab-download-manager/releases/download/v1.12.0/ABDownloadManager_1.12.0_mac_arm64.tar.gz",
+            "sha256": "92de347d8d94dd6d660d3c1b8317029f87af4e8f1b35a1647aed5a06281a9ee9"
+          }
+        ]
+      },
+      "win": {
+        "tag": "v1.12.0",
+        "date": "2026-12-11T10:10:45Z",
+        "page": "https://github.com/amir1376/ab-download-manager/releases/tag/v1.12.0",
+        "files": [
+          {
+            "arch": "x64",
+            "kind": "exe",
+            "name": "ABDownloadManager_1.12.0_windows_x64.exe",
+            "size": 78746114,
+            "url": "https://github.com/amir1376/ab-download-manager/releases/download/v1.12.0/ABDownloadManager_1.12.0_windows_x64.exe",
+            "sha256": "a687ef48e2903308279023b8b04adc71bfd3938e767a4dfd86c8bb69d0cfb1a9"
+          },
+          {
+            "arch": "arm64",
+            "kind": "exe",
+            "name": "ABDownloadManager_1.12.0_windows_arm64.exe",
+            "size": 76340874,
+            "url": "https://github.com/amir1376/ab-download-manager/releases/download/v1.12.0/ABDownloadManager_1.12.0_windows_arm64.exe",
+            "sha256": "39a1a9fd09e7bc2e6e7bd02d7436f363e4d78d909f9acf87554de6511662c921"
+          },
+          {
+            "arch": "x64",
+            "kind": "zip",
+            "name": "ABDownloadManager_1.12.0_windows_x64.zip",
+            "size": 91093721,
+            "url": "https://github.com/amir1376/ab-download-manager/releases/download/v1.12.0/ABDownloadManager_1.12.0_windows_x64.zip",
+            "sha256": "af84f28988f1d0b76a3064ab205de7317f8cc7ec5fc329aa49abd48d1e3e445c"
+          },
+          {
+            "arch": "arm64",
+            "kind": "zip",
+            "name": "ABDownloadManager_1.12.0_windows_arm64.zip",
+            "size": 88552956,
+            "url": "https://github.com/amir1376/ab-download-manager/releases/download/v1.12.0/ABDownloadManager_1.12.0_windows_arm64.zip",
+            "sha256": "3dfc8bf70ae33ad8b130fed4cdb8f6d273a5b6ab0ebf4f6b3f005a85a30f09bc"
+          }
+        ]
+      },
+      "linux": {
+        "tag": "v1.12.0",
+        "date": "2026-12-11T10:10:45Z",
+        "page": "https://github.com/amir1376/ab-download-manager/releases/tag/v1.12.0",
+        "files": [
+          {
+            "arch": "x64",
+            "kind": "tar",
+            "name": "ABDownloadManager_1.12.0_linux_x64.tar.gz",
+            "size": 99119894,
+            "url": "https://github.com/amir1376/ab-download-manager/releases/download/v1.12.0/ABDownloadManager_1.12.0_linux_x64.tar.gz",
+            "sha256": "62fdb6e8e4d64a000c693aad22ff68d94c6e5c077548f5ba8ad42d918d7ff4b8"
+          },
+          {
+            "arch": "arm64",
+            "kind": "tar",
+            "name": "ABDownloadManager_1.12.0_linux_arm64.tar.gz",
+            "size": 98159540,
+            "url": "https://github.com/amir1376/ab-download-manager/releases/download/v1.12.0/ABDownloadManager_1.12.0_linux_arm64.tar.gz",
+            "sha256": "4ef955d298c952a1d8ae56fb5beb5284e4840c1bd44c113b6d7815b569bced85"
+          }
+        ]
+      },
+      "android": {
+        "tag": "v1.12.0",
+        "date": "2026-12-11T10:10:45Z",
+        "page": "https://github.com/amir1376/ab-download-manager/releases/tag/v1.12.0",
+        "files": [
+          {
+            "arch": "universal",
+            "kind": "apk",
+            "name": "ABDownloadManager_1.12.0_android_universal.apk",
+            "size": 14775645,
+            "url": "https://github.com/amir1376/ab-download-manager/releases/download/v1.12.0/ABDownloadManager_1.12.0_android_universal.apk",
+            "sha256": "df0ec85ebb799928f3b875773ea7efc25a8935ae947e5572ad5d9e6a95a776e8"
           }
         ]
       }
@@ -423,6 +686,101 @@
             "size": 70670856,
             "url": "https://github.com/audacity/audacity/releases/download/Audacity-4.0.2/audacity-linux-4.0.2-aarch64.AppImage",
             "sha256": "88b1e16dd40a5b7d36bec5789b03f66bda34a7b964e19f338951bf6034d9db9c"
+          }
+        ]
+      }
+    },
+    "balena-io/etcher": {
+      "mac": {
+        "tag": "v2.1.12",
+        "date": "2026-12-07T13:48:05Z",
+        "page": "https://github.com/balena-io/etcher/releases/tag/v2.1.12",
+        "files": [
+          {
+            "arch": "x64",
+            "kind": "dmg",
+            "name": "Etcher-2.1.12-x64.dmg",
+            "size": 210903344,
+            "url": "https://github.com/balena-io/etcher/releases/download/v2.1.12/Etcher-2.1.12-x64.dmg",
+            "sha256": "f3b5c747450109a90482262349600f92196f9961f8f1554ca0112e8697caf043"
+          },
+          {
+            "arch": "arm64",
+            "kind": "dmg",
+            "name": "Etcher-2.1.12-arm64.dmg",
+            "size": 201357364,
+            "url": "https://github.com/balena-io/etcher/releases/download/v2.1.12/Etcher-2.1.12-arm64.dmg",
+            "sha256": "93e01f2fc970e8f6d6fd3a5eded7c3e3bf102a31514476868a9dd72113691ebf"
+          },
+          {
+            "arch": "x64",
+            "kind": "zip",
+            "name": "Etcher-darwin-x64-2.1.12.zip",
+            "size": 210877394,
+            "url": "https://github.com/balena-io/etcher/releases/download/v2.1.12/Etcher-darwin-x64-2.1.12.zip",
+            "sha256": "7a12532e47acf2b44c6d9bff9011470233c5eb0ea1be0aa82351bfe2106f31ce"
+          },
+          {
+            "arch": "arm64",
+            "kind": "zip",
+            "name": "Etcher-darwin-arm64-2.1.12.zip",
+            "size": 201222873,
+            "url": "https://github.com/balena-io/etcher/releases/download/v2.1.12/Etcher-darwin-arm64-2.1.12.zip",
+            "sha256": "30c106ba545e63580599e0ab5cc8392f83fff6a5365ada78f812e2ee425ca100"
+          }
+        ]
+      },
+      "win": {
+        "tag": "v2.1.12",
+        "date": "2026-12-07T13:48:05Z",
+        "page": "https://github.com/balena-io/etcher/releases/tag/v2.1.12",
+        "files": [
+          {
+            "arch": "x64",
+            "kind": "exe",
+            "name": "Etcher-2.1.12.Setup.exe",
+            "size": 273744536,
+            "url": "https://github.com/balena-io/etcher/releases/download/v2.1.12/Etcher-2.1.12.Setup.exe",
+            "sha256": "6d05593b1b08ae886ff85c4bb70db494d7c628538b18aecd54a436fcb19c078e"
+          },
+          {
+            "arch": "x64",
+            "kind": "zip",
+            "name": "Etcher-win32-x64-2.1.12.zip",
+            "size": 284059842,
+            "url": "https://github.com/balena-io/etcher/releases/download/v2.1.12/Etcher-win32-x64-2.1.12.zip",
+            "sha256": "97c7f1b4cd1892d804e6e12cc833d35f1fddce114459ae3cf652e80461621738"
+          }
+        ]
+      },
+      "linux": {
+        "tag": "v2.1.12",
+        "date": "2026-12-07T13:48:05Z",
+        "page": "https://github.com/balena-io/etcher/releases/tag/v2.1.12",
+        "files": [
+          {
+            "arch": "x64",
+            "kind": "deb",
+            "name": "balena-etcher_2.1.12_amd64.deb",
+            "size": 149878298,
+            "url": "https://github.com/balena-io/etcher/releases/download/v2.1.12/balena-etcher_2.1.12_amd64.deb",
+            "sha256": "1210dd4c708746e1760575f0c65cfa600bc435a759471165eda8c36e308b4629"
+          },
+          {
+            "arch": "x64",
+            "kind": "rpm",
+            "name": "balena-etcher-2.1.12-1.x86_64.rpm",
+            "size": 158203125,
+            "url": "https://github.com/balena-io/etcher/releases/download/v2.1.12/balena-etcher-2.1.12-1.x86_64.rpm",
+            "sha256": "4a842aee3d1130a85da4c893d2e298c5e00ab10b4b078222965e7a0dccdcabd0"
+          },
+          {
+            "arch": "x64",
+            "kind": "zip",
+            "name": "Etcher-linux-x64-2.1.12.zip",
+            "size": 200080239,
+            "url": "https://github.com/balena-io/etcher/releases/download/v2.1.12/Etcher-linux-x64-2.1.12.zip",
+            "sha256": "6062c6e50e7716d602506fa0568557e2c66d97f839a0f0c80b7b1dc4891ad7db"
           }
         ]
       }
@@ -727,6 +1085,109 @@
         ]
       }
     },
+    "flameshot-org/flameshot": {
+      "mac": {
+        "tag": "v15.0.0",
+        "date": "2026-11-07T16:42:38Z",
+        "page": "https://github.com/flameshot-org/flameshot/releases/tag/v15.0.0",
+        "files": [
+          {
+            "arch": "x64",
+            "kind": "dmg",
+            "name": "Flameshot-15.0.0-macos-intel.dmg",
+            "size": 43497495,
+            "url": "https://github.com/flameshot-org/flameshot/releases/download/v15.0.0/Flameshot-15.0.0-macos-intel.dmg",
+            "sha256": "bb3ba6c0f556c32051795d7007409e4d5ec2d810adb6c4e6e58498eeb1b51204"
+          },
+          {
+            "arch": "arm64",
+            "kind": "dmg",
+            "name": "Flameshot-15.0.0-macos-arm64.dmg",
+            "size": 38997972,
+            "url": "https://github.com/flameshot-org/flameshot/releases/download/v15.0.0/Flameshot-15.0.0-macos-arm64.dmg",
+            "sha256": "ff2f63fb630992385a8738f45fb819051dd6a30ff87909a8e98bfbf21170df3d"
+          }
+        ]
+      },
+      "win": {
+        "tag": "v15.0.0",
+        "date": "2026-11-07T16:42:38Z",
+        "page": "https://github.com/flameshot-org/flameshot/releases/tag/v15.0.0",
+        "files": [
+          {
+            "arch": "x64",
+            "kind": "msi",
+            "name": "Flameshot-15.0.0-win64.msi",
+            "size": 19062784,
+            "url": "https://github.com/flameshot-org/flameshot/releases/download/v15.0.0/Flameshot-15.0.0-win64.msi",
+            "sha256": "69b8245ab4cb060e70716f493a7b2319e0421649d3e1b194a1b81503f3199a2d"
+          },
+          {
+            "arch": "x64",
+            "kind": "zip",
+            "name": "flameshot-15.0.0-win64.zip",
+            "size": 55691917,
+            "url": "https://github.com/flameshot-org/flameshot/releases/download/v15.0.0/flameshot-15.0.0-win64.zip",
+            "sha256": "c07506aafb5a4af6a31177b9e4d001f6d14abbb112dd43a21ff7e636f9958a95"
+          }
+        ]
+      },
+      "linux": {
+        "tag": "v15.0.0",
+        "date": "2026-11-07T16:42:38Z",
+        "page": "https://github.com/flameshot-org/flameshot/releases/tag/v15.0.0",
+        "files": [
+          {
+            "arch": "x64",
+            "kind": "zip",
+            "name": "flameshot-v15.0.0+git0.f4f2e4e-artifact-debian-13-amd64.zip",
+            "size": 869860,
+            "url": "https://github.com/flameshot-org/flameshot/releases/download/v15.0.0/flameshot-v15.0.0%2Bgit0.f4f2e4e-artifact-debian-13-amd64.zip",
+            "sha256": "a28e1eb85ee2e4a9829d81c762ce293fdfd2a8c05f2aafc077e8567c9321eac9"
+          },
+          {
+            "arch": "x64",
+            "kind": "zip",
+            "name": "flameshot-v15.0.0+git0.f4f2e4e-artifact-fedora-44-x86_64.zip",
+            "size": 836056,
+            "url": "https://github.com/flameshot-org/flameshot/releases/download/v15.0.0/flameshot-v15.0.0%2Bgit0.f4f2e4e-artifact-fedora-44-x86_64.zip",
+            "sha256": "e256a1469b0c61bfd3a56d62efddfe15ac9b304585a66577edc8ad907e1f90c2"
+          },
+          {
+            "arch": "x64",
+            "kind": "zip",
+            "name": "flameshot-v15.0.0+git0.f4f2e4e-artifact-fedora-43-x86_64.zip",
+            "size": 829991,
+            "url": "https://github.com/flameshot-org/flameshot/releases/download/v15.0.0/flameshot-v15.0.0%2Bgit0.f4f2e4e-artifact-fedora-43-x86_64.zip",
+            "sha256": "91521ed92efd6ae257fd1521fc10fc61a3dbd0444098563b7ca60bc751164387"
+          },
+          {
+            "arch": "arm64",
+            "kind": "zip",
+            "name": "flameshot-v15.0.0+git0.f4f2e4e-artifact-debian-13-arm64.zip",
+            "size": 810888,
+            "url": "https://github.com/flameshot-org/flameshot/releases/download/v15.0.0/flameshot-v15.0.0%2Bgit0.f4f2e4e-artifact-debian-13-arm64.zip",
+            "sha256": "363f4a6524adb6eea29c56333d272a231626cc562ec3e5a55454d53ee469382a"
+          },
+          {
+            "arch": "arm64",
+            "kind": "zip",
+            "name": "flameshot-v15.0.0+git0.f4f2e4e-artifact-ubuntu-26.04-arm64.zip",
+            "size": 768348,
+            "url": "https://github.com/flameshot-org/flameshot/releases/download/v15.0.0/flameshot-v15.0.0%2Bgit0.f4f2e4e-artifact-ubuntu-26.04-arm64.zip",
+            "sha256": "c46ccbc16a4f022a2f529e8796bdf846b3a48cb03f31c1756302511580826d97"
+          },
+          {
+            "arch": "arm64",
+            "kind": "zip",
+            "name": "flameshot-v15.0.0+git0.f4f2e4e-artifact-ubuntu-24.04-arm64.zip",
+            "size": 765041,
+            "url": "https://github.com/flameshot-org/flameshot/releases/download/v15.0.0/flameshot-v15.0.0%2Bgit0.f4f2e4e-artifact-ubuntu-24.04-arm64.zip",
+            "sha256": "d60ec36840a9cb31614ae18c340041e48df0914e6aa60ea61fa9f008de3bcd52"
+          }
+        ]
+      }
+    },
     "FreeTubeApp/FreeTube": {
       "mac": {
         "tag": "v0.26.1-beta",
@@ -960,6 +1421,315 @@
             "size": 627086184,
             "url": "https://github.com/godotengine/godot/releases/download/4.8-stable/Godot_v4.8-stable_android_editor.apk",
             "sha256": "00ca2ea2ba75153bc5177f1a5fb662eacdc58dfab94981d3b712a285dfe08149"
+          }
+        ]
+      }
+    },
+    "GopeedLab/gopeed": {
+      "mac": {
+        "tag": "v2.0.0",
+        "date": "2026-11-25T23:38:28Z",
+        "page": "https://github.com/GopeedLab/gopeed/releases/tag/v2.0.0",
+        "files": [
+          {
+            "arch": "x64",
+            "kind": "dmg",
+            "name": "Gopeed-v2.0.0-macos.dmg",
+            "size": 84364581,
+            "url": "https://github.com/GopeedLab/gopeed/releases/download/v2.0.0/Gopeed-v2.0.0-macos.dmg",
+            "sha256": "2917947317f5faa1e0dfdd57e593ce33889c93e67c8604a94cd4abe76658ecb0"
+          },
+          {
+            "arch": "x64",
+            "kind": "dmg",
+            "name": "Gopeed-v2.0.0-macos-amd64.dmg",
+            "size": 57026960,
+            "url": "https://github.com/GopeedLab/gopeed/releases/download/v2.0.0/Gopeed-v2.0.0-macos-amd64.dmg",
+            "sha256": "8a248934f3a432cc42a2c3c56eaf76950d5f3c287f37b32d2a5725722a3c6165"
+          },
+          {
+            "arch": "arm64",
+            "kind": "dmg",
+            "name": "Gopeed-v2.0.0-macos-arm64.dmg",
+            "size": 54678006,
+            "url": "https://github.com/GopeedLab/gopeed/releases/download/v2.0.0/Gopeed-v2.0.0-macos-arm64.dmg",
+            "sha256": "f82fc70fbbe7c36079d4a43a5f0a2f17345e5f3a55a4a2a7c6ac5964551c2ffd"
+          },
+          {
+            "arch": "arm64",
+            "kind": "zip",
+            "name": "gopeed-web-v2.0.0-macos-arm64.zip",
+            "size": 55492129,
+            "url": "https://github.com/GopeedLab/gopeed/releases/download/v2.0.0/gopeed-web-v2.0.0-macos-arm64.zip",
+            "sha256": "9cd6c74a62ab3c250b1f89807cc612ecfe8f1ad655084107e8db38af8aa66b6b"
+          }
+        ]
+      },
+      "win": {
+        "tag": "v2.0.0",
+        "date": "2026-11-25T23:38:28Z",
+        "page": "https://github.com/GopeedLab/gopeed/releases/tag/v2.0.0",
+        "files": [
+          {
+            "arch": "x64",
+            "kind": "exe",
+            "name": "Gopeed-v2.0.0-windows-amd64.exe",
+            "size": 39683597,
+            "url": "https://github.com/GopeedLab/gopeed/releases/download/v2.0.0/Gopeed-v2.0.0-windows-amd64.exe",
+            "sha256": "afd8283bf34c9532f5033a29b5838d80652dfdbd8a932b4111404c18e36b9307"
+          },
+          {
+            "arch": "arm64",
+            "kind": "exe",
+            "name": "Gopeed-v2.0.0-windows-arm64.exe",
+            "size": 36943710,
+            "url": "https://github.com/GopeedLab/gopeed/releases/download/v2.0.0/Gopeed-v2.0.0-windows-arm64.exe",
+            "sha256": "39b03bd24386349ac28dce27b33d043474389fee3b4355ad0bb8f63b87654960"
+          },
+          {
+            "arch": "x64",
+            "kind": "zip",
+            "name": "gopeed-web-v2.0.0-windows-amd64.zip",
+            "size": 56362952,
+            "url": "https://github.com/GopeedLab/gopeed/releases/download/v2.0.0/gopeed-web-v2.0.0-windows-amd64.zip",
+            "sha256": "6c0399d34416b67044dbdd03c486efb19b6b93255202c427663f6a08438a3cc5"
+          },
+          {
+            "arch": "x86",
+            "kind": "zip",
+            "name": "gopeed-web-v2.0.0-windows-386.zip",
+            "size": 55473861,
+            "url": "https://github.com/GopeedLab/gopeed/releases/download/v2.0.0/gopeed-web-v2.0.0-windows-386.zip",
+            "sha256": "cab5e3b0952dd1447d25b9c35ca4900224a65db4cdd26f1f06e8b95bcc09a4b2"
+          },
+          {
+            "arch": "arm64",
+            "kind": "zip",
+            "name": "gopeed-web-v2.0.0-windows-arm64.zip",
+            "size": 54377966,
+            "url": "https://github.com/GopeedLab/gopeed/releases/download/v2.0.0/gopeed-web-v2.0.0-windows-arm64.zip",
+            "sha256": "51dc0b7cca9ed1b5c72cf04b3e5bf59f01002a90a025a0879bdb25a1d14e3dd4"
+          }
+        ]
+      },
+      "linux": {
+        "tag": "v2.0.0",
+        "date": "2026-11-25T23:38:28Z",
+        "page": "https://github.com/GopeedLab/gopeed/releases/tag/v2.0.0",
+        "files": [
+          {
+            "arch": "x64",
+            "kind": "appimage",
+            "name": "Gopeed-v2.0.0-linux-amd64.AppImage",
+            "size": 122665464,
+            "url": "https://github.com/GopeedLab/gopeed/releases/download/v2.0.0/Gopeed-v2.0.0-linux-amd64.AppImage",
+            "sha256": "bd36351e9733c5d5ea238cd470265d402a1692c5848e05be2917a3280ead4670"
+          },
+          {
+            "arch": "arm64",
+            "kind": "appimage",
+            "name": "Gopeed-v2.0.0-linux-arm64.AppImage",
+            "size": 117832184,
+            "url": "https://github.com/GopeedLab/gopeed/releases/download/v2.0.0/Gopeed-v2.0.0-linux-arm64.AppImage",
+            "sha256": "4920b36d121e9d60a16787a9bf9caa44ac1e32aec2a368123c8061b7228c19c5"
+          },
+          {
+            "arch": "x64",
+            "kind": "deb",
+            "name": "Gopeed-v2.0.0-linux-amd64.deb",
+            "size": 45659886,
+            "url": "https://github.com/GopeedLab/gopeed/releases/download/v2.0.0/Gopeed-v2.0.0-linux-amd64.deb",
+            "sha256": "7cead8afab4f9ce1ce17502f8336540c80e21e9ff2bc0cd4a40bf2b3a13d15d1"
+          },
+          {
+            "arch": "arm64",
+            "kind": "deb",
+            "name": "Gopeed-v2.0.0-linux-arm64.deb",
+            "size": 43701238,
+            "url": "https://github.com/GopeedLab/gopeed/releases/download/v2.0.0/Gopeed-v2.0.0-linux-arm64.deb",
+            "sha256": "f1e39994b79448235b6e1e125cdd21215fb45c0cd8a752921c5b2c9df8bf5840"
+          },
+          {
+            "arch": "x64",
+            "kind": "rpm",
+            "name": "Gopeed-v2.0.0-linux-amd64.rpm",
+            "size": 47345637,
+            "url": "https://github.com/GopeedLab/gopeed/releases/download/v2.0.0/Gopeed-v2.0.0-linux-amd64.rpm",
+            "sha256": "15c9ef3dfeeae5ca4893a60298e453f2fb37b89c19b3ee1c51b9567ba6b57a13"
+          },
+          {
+            "arch": "arm64",
+            "kind": "rpm",
+            "name": "Gopeed-v2.0.0-linux-arm64.rpm",
+            "size": 45001200,
+            "url": "https://github.com/GopeedLab/gopeed/releases/download/v2.0.0/Gopeed-v2.0.0-linux-arm64.rpm",
+            "sha256": "80498f2da493bd28e1499f569b55ac3c6f3ad36d5cedc913a5904a020e64721d"
+          },
+          {
+            "arch": "x86",
+            "kind": "zip",
+            "name": "gopeed-web-v2.0.0-linux-386.zip",
+            "size": 54830870,
+            "url": "https://github.com/GopeedLab/gopeed/releases/download/v2.0.0/gopeed-web-v2.0.0-linux-386.zip",
+            "sha256": "d6206c4dd7bb54ed1cc39f2c069da656c0469b0b63622bf92da867450f98401b"
+          }
+        ]
+      },
+      "android": {
+        "tag": "v2.0.0",
+        "date": "2026-11-25T23:38:28Z",
+        "page": "https://github.com/GopeedLab/gopeed/releases/tag/v2.0.0",
+        "files": [
+          {
+            "arch": "any",
+            "kind": "apk",
+            "name": "Gopeed-v2.0.0-android.apk",
+            "size": 106212878,
+            "url": "https://github.com/GopeedLab/gopeed/releases/download/v2.0.0/Gopeed-v2.0.0-android.apk",
+            "sha256": "8004870f301c0684f38dbb6f62fdb749670ba1eeb720b90cef78713b180ea1ab"
+          },
+          {
+            "arch": "x64",
+            "kind": "apk",
+            "name": "Gopeed-v2.0.0-android-x86_64.apk",
+            "size": 37688120,
+            "url": "https://github.com/GopeedLab/gopeed/releases/download/v2.0.0/Gopeed-v2.0.0-android-x86_64.apk",
+            "sha256": "fb3ce013a14668e60e48e17bf6cda80d0ec130712a0f9c91b42216b4441d3be5"
+          },
+          {
+            "arch": "arm64",
+            "kind": "apk",
+            "name": "Gopeed-v2.0.0-android-arm64-v8a.apk",
+            "size": 36116327,
+            "url": "https://github.com/GopeedLab/gopeed/releases/download/v2.0.0/Gopeed-v2.0.0-android-arm64-v8a.apk",
+            "sha256": "52017248d29c6e0ee8904643431c47dc06ebe69f988e384daee3f9ef90df8292"
+          }
+        ]
+      }
+    },
+    "GyulyVGC/sniffnet": {
+      "mac": {
+        "tag": "v1.6.0",
+        "date": "2026-11-16T09:39:14Z",
+        "page": "https://github.com/GyulyVGC/sniffnet/releases/tag/v1.6.0",
+        "files": [
+          {
+            "arch": "x64",
+            "kind": "dmg",
+            "name": "Sniffnet_macOS_Intel.dmg",
+            "size": 16928753,
+            "url": "https://github.com/GyulyVGC/sniffnet/releases/download/v1.6.0/Sniffnet_macOS_Intel.dmg",
+            "sha256": "aee70b9263594db8477c1429d61eff4f4a89793b42765a03c62c5c193e364802"
+          },
+          {
+            "arch": "any",
+            "kind": "dmg",
+            "name": "Sniffnet_macOS_AppleSilicon.dmg",
+            "size": 16382814,
+            "url": "https://github.com/GyulyVGC/sniffnet/releases/download/v1.6.0/Sniffnet_macOS_AppleSilicon.dmg",
+            "sha256": "abb83f9c186e1f40e30e1760534af6329ec226fd8a4b8b6b9cce12de11a53626"
+          }
+        ]
+      },
+      "win": {
+        "tag": "v1.6.0",
+        "date": "2026-11-16T09:39:14Z",
+        "page": "https://github.com/GyulyVGC/sniffnet/releases/tag/v1.6.0",
+        "files": [
+          {
+            "arch": "x64",
+            "kind": "msi",
+            "name": "Sniffnet_Windows_x64.msi",
+            "size": 18268160,
+            "url": "https://github.com/GyulyVGC/sniffnet/releases/download/v1.6.0/Sniffnet_Windows_x64.msi",
+            "sha256": "37da7e813f75a9881a3a7133d60b7e634ac0c97edf7df66e9fc94022ad4f2f00"
+          },
+          {
+            "arch": "arm64",
+            "kind": "msi",
+            "name": "Sniffnet_Windows_arm64.msi",
+            "size": 17731584,
+            "url": "https://github.com/GyulyVGC/sniffnet/releases/download/v1.6.0/Sniffnet_Windows_arm64.msi",
+            "sha256": "e9deec7d7bf0013bd51cfd4493ef63fc1fe8adbf3a507c6caa7a7c8e997c29e0"
+          },
+          {
+            "arch": "x86",
+            "kind": "msi",
+            "name": "Sniffnet_Windows_x86.msi",
+            "size": 17604608,
+            "url": "https://github.com/GyulyVGC/sniffnet/releases/download/v1.6.0/Sniffnet_Windows_x86.msi",
+            "sha256": "1e031c23d6117e01f633c18551e05d6b863cf5858afe144765af01bfd853a9c7"
+          }
+        ]
+      },
+      "linux": {
+        "tag": "v1.6.0",
+        "date": "2026-11-16T09:39:14Z",
+        "page": "https://github.com/GyulyVGC/sniffnet/releases/tag/v1.6.0",
+        "files": [
+          {
+            "arch": "x86",
+            "kind": "appimage",
+            "name": "Sniffnet_LinuxAppImage_i386.AppImage",
+            "size": 18918776,
+            "url": "https://github.com/GyulyVGC/sniffnet/releases/download/v1.6.0/Sniffnet_LinuxAppImage_i386.AppImage",
+            "sha256": "0114e509822b8fb4f8582bc29b8aeb3765ed7c9ea616af16901db38edd1e25d5"
+          },
+          {
+            "arch": "x64",
+            "kind": "appimage",
+            "name": "Sniffnet_LinuxAppImage_amd64.AppImage",
+            "size": 18721272,
+            "url": "https://github.com/GyulyVGC/sniffnet/releases/download/v1.6.0/Sniffnet_LinuxAppImage_amd64.AppImage",
+            "sha256": "0d03ede587bd60f8d1aa84b007476aa8c88e63dd65c9e437fd70ab6ebc494d65"
+          },
+          {
+            "arch": "arm64",
+            "kind": "appimage",
+            "name": "Sniffnet_LinuxAppImage_arm64.AppImage",
+            "size": 17943048,
+            "url": "https://github.com/GyulyVGC/sniffnet/releases/download/v1.6.0/Sniffnet_LinuxAppImage_arm64.AppImage",
+            "sha256": "d1ca793773cc17e55f935b17e8803e4cbe93156b5338b3efca8c8e1413abbb4e"
+          },
+          {
+            "arch": "x86",
+            "kind": "deb",
+            "name": "Sniffnet_LinuxDEB_i386.deb",
+            "size": 13755168,
+            "url": "https://github.com/GyulyVGC/sniffnet/releases/download/v1.6.0/Sniffnet_LinuxDEB_i386.deb",
+            "sha256": "3d987fcd8dcd2b3676787813d6251344d1ea7cbf4b9cf76985b62b7166f4834a"
+          },
+          {
+            "arch": "x64",
+            "kind": "deb",
+            "name": "Sniffnet_LinuxDEB_amd64.deb",
+            "size": 13523296,
+            "url": "https://github.com/GyulyVGC/sniffnet/releases/download/v1.6.0/Sniffnet_LinuxDEB_amd64.deb",
+            "sha256": "3abc8275f0b31f06c3e6a36cd5ad476f7c66270254c9f80b8358cac57427b350"
+          },
+          {
+            "arch": "arm64",
+            "kind": "deb",
+            "name": "Sniffnet_LinuxDEB_arm64.deb",
+            "size": 12448292,
+            "url": "https://github.com/GyulyVGC/sniffnet/releases/download/v1.6.0/Sniffnet_LinuxDEB_arm64.deb",
+            "sha256": "fcfc7588155733f51ba49bbd6c8aa7fd285e487470a6f2344da021806e1181bd"
+          },
+          {
+            "arch": "x64",
+            "kind": "rpm",
+            "name": "Sniffnet_LinuxRPM_x86_64.rpm",
+            "size": 15854021,
+            "url": "https://github.com/GyulyVGC/sniffnet/releases/download/v1.6.0/Sniffnet_LinuxRPM_x86_64.rpm",
+            "sha256": "18d17389efc42277cdb4ef0c2a4d48817e20ecb4e1fb061eab8ce2346dbd1d4d"
+          },
+          {
+            "arch": "arm64",
+            "kind": "rpm",
+            "name": "Sniffnet_LinuxRPM_aarch64.rpm",
+            "size": 15225471,
+            "url": "https://github.com/GyulyVGC/sniffnet/releases/download/v1.6.0/Sniffnet_LinuxRPM_aarch64.rpm",
+            "sha256": "0105a676270cf9d7af606b4f3c4b02f07dc9d045c37affb237d909486ec06a33"
           }
         ]
       }
@@ -1609,6 +2379,85 @@
         ]
       }
     },
+    "Kong/insomnia": {
+      "mac": {
+        "tag": "core@13.5.0",
+        "date": "2026-11-25T08:35:45Z",
+        "page": "https://github.com/Kong/insomnia/releases/tag/core%4013.5.0",
+        "files": [
+          {
+            "arch": "any",
+            "kind": "dmg",
+            "name": "Insomnia.Core-13.5.0.dmg",
+            "size": 405713650,
+            "url": "https://github.com/Kong/insomnia/releases/download/core%4013.5.0/Insomnia.Core-13.5.0.dmg",
+            "sha256": "bf10dc8e0bd59636938b9122fc957632f74e5a8843b6f511101c9083c3a73337"
+          },
+          {
+            "arch": "any",
+            "kind": "pkg",
+            "name": "inso-macos-15-large-13.5.0.pkg",
+            "size": 97982241,
+            "url": "https://github.com/Kong/insomnia/releases/download/core%4013.5.0/inso-macos-15-large-13.5.0.pkg",
+            "sha256": "582176c4a1adb02bd1aba3cc98755ed2ddb3d04a8e324e676b87679d13f424da"
+          }
+        ]
+      },
+      "win": {
+        "tag": "core@13.5.0",
+        "date": "2026-11-25T08:35:45Z",
+        "page": "https://github.com/Kong/insomnia/releases/tag/core%4013.5.0",
+        "files": [
+          {
+            "arch": "x64",
+            "kind": "exe",
+            "name": "Insomnia.Core-13.5.0.exe",
+            "size": 675316416,
+            "url": "https://github.com/Kong/insomnia/releases/download/core%4013.5.0/Insomnia.Core-13.5.0.exe",
+            "sha256": "492ea782ead45767fdfa33dba02f23ba5dd9f57ccf241eeafa019a49adcd2388"
+          },
+          {
+            "arch": "x64",
+            "kind": "exe",
+            "name": "Insomnia.Core-nsis-13.5.0.exe",
+            "size": 575459512,
+            "url": "https://github.com/Kong/insomnia/releases/download/core%4013.5.0/Insomnia.Core-nsis-13.5.0.exe",
+            "sha256": "3b8280225ba96bb89258385502786801fff055673e890b39b18454d72e81332e"
+          }
+        ]
+      },
+      "linux": {
+        "tag": "core@13.5.0",
+        "date": "2026-11-25T08:35:45Z",
+        "page": "https://github.com/Kong/insomnia/releases/tag/core%4013.5.0",
+        "files": [
+          {
+            "arch": "x64",
+            "kind": "appimage",
+            "name": "Insomnia.Core-13.5.0.AppImage",
+            "size": 677456481,
+            "url": "https://github.com/Kong/insomnia/releases/download/core%4013.5.0/Insomnia.Core-13.5.0.AppImage",
+            "sha256": "c9360782ffdd0a9129ab67a1636189db5d21409c7dcc2410ec33fc9d866137c5"
+          },
+          {
+            "arch": "x64",
+            "kind": "deb",
+            "name": "Insomnia.Core-13.5.0.deb",
+            "size": 486158652,
+            "url": "https://github.com/Kong/insomnia/releases/download/core%4013.5.0/Insomnia.Core-13.5.0.deb",
+            "sha256": "943c77075cd43635468938769718af1ca39595755f5de004d7035542234ce452"
+          },
+          {
+            "arch": "x64",
+            "kind": "rpm",
+            "name": "Insomnia.Core-13.5.0.rpm",
+            "size": 416889349,
+            "url": "https://github.com/Kong/insomnia/releases/download/core%4013.5.0/Insomnia.Core-13.5.0.rpm",
+            "sha256": "accebe2cddebe927b725837437b6dac779440894bbc4828c2f29a99d93625c2f"
+          }
+        ]
+      }
+    },
     "laurent22/joplin": {
       "mac": {
         "tag": "v3.7.24",
@@ -2241,6 +3090,23 @@
         ]
       }
     },
+    "MonitorControl/MonitorControl": {
+      "mac": {
+        "tag": "v4.4.0",
+        "date": "2026-09-15T09:41:29Z",
+        "page": "https://github.com/MonitorControl/MonitorControl/releases/tag/v4.4.0",
+        "files": [
+          {
+            "arch": "any",
+            "kind": "dmg",
+            "name": "MonitorControl.4.4.0.dmg",
+            "size": 20391423,
+            "url": "https://github.com/MonitorControl/MonitorControl/releases/download/v4.4.0/MonitorControl.4.4.0.dmg",
+            "sha256": "e058da598b92f6ca674f4398c0b6fa49b3b5567ccfddccf6c6a5b23c5c625612"
+          }
+        ]
+      }
+    },
     "mpv-player/mpv": {
       "mac": {
         "tag": "v0.42.0",
@@ -2869,6 +3735,132 @@
             "size": 57200680,
             "url": "https://github.com/PintaProject/Pinta/releases/download/3.1.2/Pinta-arm64.exe",
             "sha256": "86e8804f6199aaa83674945b098133a5608a661224fa17df0edc89b984c6203e"
+          }
+        ]
+      }
+    },
+    "readest/readest": {
+      "mac": {
+        "tag": "v0.12.26",
+        "date": "2026-11-26T18:33:38Z",
+        "page": "https://github.com/readest/readest/releases/tag/v0.12.26",
+        "files": [
+          {
+            "arch": "universal",
+            "kind": "dmg",
+            "name": "Readest_0.12.26_universal.dmg",
+            "size": 72439899,
+            "url": "https://github.com/readest/readest/releases/download/v0.12.26/Readest_0.12.26_universal.dmg",
+            "sha256": "18057053f5f4c243ad4dc1417536a4dce840e1ac71119f7f36f468b564c36437"
+          }
+        ]
+      },
+      "win": {
+        "tag": "v0.12.26",
+        "date": "2026-11-26T18:33:38Z",
+        "page": "https://github.com/readest/readest/releases/tag/v0.12.26",
+        "files": [
+          {
+            "arch": "x64",
+            "kind": "exe",
+            "name": "Readest_0.12.26_x64-setup.exe",
+            "size": 63027807,
+            "url": "https://github.com/readest/readest/releases/download/v0.12.26/Readest_0.12.26_x64-setup.exe",
+            "sha256": "589808032b97b8fac7107adbf69d02476d361df220baabd410d530b854aebdb8"
+          },
+          {
+            "arch": "arm64",
+            "kind": "exe",
+            "name": "Readest_0.12.26_arm64-setup.exe",
+            "size": 61923325,
+            "url": "https://github.com/readest/readest/releases/download/v0.12.26/Readest_0.12.26_arm64-setup.exe",
+            "sha256": "29a11be38a7d3e2fff23ed8decb96fbdd9d67499d201a9888e71e814136ef922"
+          },
+          {
+            "arch": "x64",
+            "kind": "exe",
+            "name": "Readest_0.12.26_x64-portable.exe",
+            "size": 98821632,
+            "url": "https://github.com/readest/readest/releases/download/v0.12.26/Readest_0.12.26_x64-portable.exe",
+            "sha256": "b8027d0f5bad087478f6839c4bf3fc82639b7ad5b101eaf219d396201f02c359"
+          },
+          {
+            "arch": "arm64",
+            "kind": "exe",
+            "name": "Readest_0.12.26_arm64-portable.exe",
+            "size": 89328640,
+            "url": "https://github.com/readest/readest/releases/download/v0.12.26/Readest_0.12.26_arm64-portable.exe",
+            "sha256": "4c4bbfef8fe5c98a8e1844ff1383ac73fb0b092861ecd2ad7b4e3c516fcf9ddf"
+          }
+        ]
+      },
+      "linux": {
+        "tag": "v0.12.26",
+        "date": "2026-11-26T18:33:38Z",
+        "page": "https://github.com/readest/readest/releases/tag/v0.12.26",
+        "files": [
+          {
+            "arch": "x64",
+            "kind": "appimage",
+            "name": "Readest_0.12.26_amd64.AppImage",
+            "size": 212385975,
+            "url": "https://github.com/readest/readest/releases/download/v0.12.26/Readest_0.12.26_amd64.AppImage",
+            "sha256": "52e36a5c8c38ed4d37e593a78da6825f3231a55db1fcdbd2564c1107ac86a25a"
+          },
+          {
+            "arch": "arm64",
+            "kind": "appimage",
+            "name": "Readest_0.12.26_aarch64.AppImage",
+            "size": 204311068,
+            "url": "https://github.com/readest/readest/releases/download/v0.12.26/Readest_0.12.26_aarch64.AppImage",
+            "sha256": "b8def68869bbc8c6511e2b3f61338e6ca6951d74e2c8313230b95d1f8b750c35"
+          },
+          {
+            "arch": "arm64",
+            "kind": "deb",
+            "name": "Readest_0.12.26_arm64.deb",
+            "size": 183605926,
+            "url": "https://github.com/readest/readest/releases/download/v0.12.26/Readest_0.12.26_arm64.deb",
+            "sha256": "8bce0340de13638937278d8fac23e677feef59665d6e5ab809b1fa8dbf16665a"
+          },
+          {
+            "arch": "x64",
+            "kind": "deb",
+            "name": "Readest_0.12.26_amd64.deb",
+            "size": 180399550,
+            "url": "https://github.com/readest/readest/releases/download/v0.12.26/Readest_0.12.26_amd64.deb",
+            "sha256": "467d8ff87115dd9b5385da7818e3a3dbaa04c2fd29d8bfc5c2e98cad258fa464"
+          },
+          {
+            "arch": "x64",
+            "kind": "rpm",
+            "name": "Readest-0.12.26-1.x86_64.rpm",
+            "size": 143497639,
+            "url": "https://github.com/readest/readest/releases/download/v0.12.26/Readest-0.12.26-1.x86_64.rpm",
+            "sha256": "7a6b717603f9689a16943ecebb5c983ffb8e5e9c2f01f58ae6303aabce40ca34"
+          },
+          {
+            "arch": "arm64",
+            "kind": "rpm",
+            "name": "Readest-0.12.26-1.aarch64.rpm",
+            "size": 142036713,
+            "url": "https://github.com/readest/readest/releases/download/v0.12.26/Readest-0.12.26-1.aarch64.rpm",
+            "sha256": "ed785ed1312e44f2e4836a001209f97da081f476ce99e0e7c11a15f3c11cd729"
+          }
+        ]
+      },
+      "android": {
+        "tag": "v0.12.26",
+        "date": "2026-11-26T18:33:38Z",
+        "page": "https://github.com/readest/readest/releases/tag/v0.12.26",
+        "files": [
+          {
+            "arch": "arm64",
+            "kind": "apk",
+            "name": "Readest_0.12.26_arm64.apk",
+            "size": 58217484,
+            "url": "https://github.com/readest/readest/releases/download/v0.12.26/Readest_0.12.26_arm64.apk",
+            "sha256": "0f96183468d4704b4598e71e1d51944c6baf027b822669da89b38f7f788dc458"
           }
         ]
       }
@@ -3928,6 +4920,156 @@
         ]
       }
     },
+    "TriliumNext/Trilium": {
+      "mac": {
+        "tag": "v0.108.1",
+        "date": "2026-12-11T18:55:01Z",
+        "page": "https://github.com/TriliumNext/Trilium/releases/tag/v0.108.1",
+        "files": [
+          {
+            "arch": "x64",
+            "kind": "dmg",
+            "name": "TriliumNotes-v0.108.1-macos-x64.dmg",
+            "size": 207858552,
+            "url": "https://github.com/TriliumNext/Trilium/releases/download/v0.108.1/TriliumNotes-v0.108.1-macos-x64.dmg",
+            "sha256": "1418204349dc2f655e18acc1faf78eebb65a59265f8f90a574be606c9844844c"
+          },
+          {
+            "arch": "arm64",
+            "kind": "dmg",
+            "name": "TriliumNotes-v0.108.1-macos-arm64.dmg",
+            "size": 199114699,
+            "url": "https://github.com/TriliumNext/Trilium/releases/download/v0.108.1/TriliumNotes-v0.108.1-macos-arm64.dmg",
+            "sha256": "acd11097066a3ce3944001fbbe9dd8514b1051b11a21fc86c9465f625ee857a6"
+          },
+          {
+            "arch": "x64",
+            "kind": "zip",
+            "name": "TriliumNotes-v0.108.1-macos-x64.zip",
+            "size": 206508965,
+            "url": "https://github.com/TriliumNext/Trilium/releases/download/v0.108.1/TriliumNotes-v0.108.1-macos-x64.zip",
+            "sha256": "81271289dd4b5dc17a49df1baabb9dc108b4da9f51ae222aef0918ac20180a2d"
+          },
+          {
+            "arch": "arm64",
+            "kind": "zip",
+            "name": "TriliumNotes-v0.108.1-macos-arm64.zip",
+            "size": 197660290,
+            "url": "https://github.com/TriliumNext/Trilium/releases/download/v0.108.1/TriliumNotes-v0.108.1-macos-arm64.zip",
+            "sha256": "98ecd084cdb316373512983da0e455174d0fd106d69b2d5ba6f1ed7d6b73459e"
+          }
+        ]
+      },
+      "win": {
+        "tag": "v0.108.1",
+        "date": "2026-12-11T18:55:01Z",
+        "page": "https://github.com/TriliumNext/Trilium/releases/tag/v0.108.1",
+        "files": [
+          {
+            "arch": "x64",
+            "kind": "exe",
+            "name": "TriliumNotes-v0.108.1-windows-x64.exe",
+            "size": 224535200,
+            "url": "https://github.com/TriliumNext/Trilium/releases/download/v0.108.1/TriliumNotes-v0.108.1-windows-x64.exe",
+            "sha256": "e42e2e44f9f38b986c7a9a011c8895e954e3b79bab1ba22b917ff2f0e011bd1b"
+          },
+          {
+            "arch": "arm64",
+            "kind": "exe",
+            "name": "TriliumNotes-v0.108.1-windows-arm64.exe",
+            "size": 221660320,
+            "url": "https://github.com/TriliumNext/Trilium/releases/download/v0.108.1/TriliumNotes-v0.108.1-windows-arm64.exe",
+            "sha256": "3c7566da911ab6abdf1d900627f673de3ac133a8a5d234cb79defb8891c0abd5"
+          },
+          {
+            "arch": "x64",
+            "kind": "zip",
+            "name": "TriliumNotes-v0.108.1-windows-x64.zip",
+            "size": 228835018,
+            "url": "https://github.com/TriliumNext/Trilium/releases/download/v0.108.1/TriliumNotes-v0.108.1-windows-x64.zip",
+            "sha256": "607b7c859898cb903da954e3de1a16bd18f89dc253cd6588e24333b0684b16c3"
+          },
+          {
+            "arch": "arm64",
+            "kind": "zip",
+            "name": "TriliumNotes-v0.108.1-windows-arm64.zip",
+            "size": 226087033,
+            "url": "https://github.com/TriliumNext/Trilium/releases/download/v0.108.1/TriliumNotes-v0.108.1-windows-arm64.zip",
+            "sha256": "c152ca890b76674bb015dd366147e001334e4728ea4127d47e3c13e1d358c946"
+          }
+        ]
+      },
+      "linux": {
+        "tag": "v0.108.1",
+        "date": "2026-12-11T18:55:01Z",
+        "page": "https://github.com/TriliumNext/Trilium/releases/tag/v0.108.1",
+        "files": [
+          {
+            "arch": "arm64",
+            "kind": "appimage",
+            "name": "TriliumNotes-v0.108.1-linux-arm64.AppImage",
+            "size": 193735176,
+            "url": "https://github.com/TriliumNext/Trilium/releases/download/v0.108.1/TriliumNotes-v0.108.1-linux-arm64.AppImage",
+            "sha256": "8ea7fe95b5d2e21dde00e9fe48d5b411cd8737b94dec0ff8e026348850e652c5"
+          },
+          {
+            "arch": "x64",
+            "kind": "appimage",
+            "name": "TriliumNotes-v0.108.1-linux-x64.AppImage",
+            "size": 191265272,
+            "url": "https://github.com/TriliumNext/Trilium/releases/download/v0.108.1/TriliumNotes-v0.108.1-linux-x64.AppImage",
+            "sha256": "00c36d2092d4df71d773b8b96505bd866038ccc849c4dc69256f93492433fecb"
+          },
+          {
+            "arch": "x64",
+            "kind": "deb",
+            "name": "TriliumNotes-v0.108.1-linux-x64.deb",
+            "size": 157219376,
+            "url": "https://github.com/TriliumNext/Trilium/releases/download/v0.108.1/TriliumNotes-v0.108.1-linux-x64.deb",
+            "sha256": "7ea4ebb83f1d894322c6d7252034b94baf93d11ade9f159b894e35efb927e56b"
+          },
+          {
+            "arch": "arm64",
+            "kind": "deb",
+            "name": "TriliumNotes-v0.108.1-linux-arm64.deb",
+            "size": 151978432,
+            "url": "https://github.com/TriliumNext/Trilium/releases/download/v0.108.1/TriliumNotes-v0.108.1-linux-arm64.deb",
+            "sha256": "ad675c02941c6f86a92427826b64d16f2c417acd1383e8804fc787b6ef6cd69e"
+          },
+          {
+            "arch": "x64",
+            "kind": "rpm",
+            "name": "TriliumNotes-v0.108.1-linux-x64.rpm",
+            "size": 170607857,
+            "url": "https://github.com/TriliumNext/Trilium/releases/download/v0.108.1/TriliumNotes-v0.108.1-linux-x64.rpm",
+            "sha256": "69d974fb66516fae5fe9fb86fea09d141302e25d6ba3b5fc0abdb2c46d60a273"
+          },
+          {
+            "arch": "arm64",
+            "kind": "rpm",
+            "name": "TriliumNotes-v0.108.1-linux-arm64.rpm",
+            "size": 163919589,
+            "url": "https://github.com/TriliumNext/Trilium/releases/download/v0.108.1/TriliumNotes-v0.108.1-linux-arm64.rpm",
+            "sha256": "48f697091b6455d8559aa36f50af694e9ce6c6fb91db76103f1bd7df599bd3b0"
+          }
+        ]
+      },
+      "android": {
+        "tag": "v0.108.1",
+        "date": "2026-12-11T18:55:01Z",
+        "page": "https://github.com/TriliumNext/Trilium/releases/tag/v0.108.1",
+        "files": [
+          {
+            "arch": "any",
+            "kind": "apk",
+            "name": "TriliumNotes-v0.108.1-android.apk",
+            "size": 65327087,
+            "url": "https://github.com/TriliumNext/Trilium/releases/download/v0.108.1/TriliumNotes-v0.108.1-android.apk",
+            "sha256": "71496d3b4099b7c10671d4311f3c76d0dccd547fcd193a0b2144c0a5ea6c354b"
+          }
+        ]
+      }
+    },
     "VSCodium/vscodium": {
       "mac": {
         "tag": "1.143.17232",
@@ -4143,7 +5285,7 @@
       "cat": "dev",
       "repo": "dbeaver/dbeaver",
       "lic": "Apache-2.0",
-      "stars": 52672,
+      "stars": 52675,
       "glyph": "code",
       "c": [
         "#4AA8FF",
@@ -4155,6 +5297,196 @@
       "issue": 5,
       "addedAt": "2026-10-26T15:15:07.055Z",
       "checkedAt": "2026-12-12T05:55:29.010Z"
+    },
+    {
+      "id": "ab-download-manager",
+      "name": "Ab Download Manager",
+      "cat": "work",
+      "repo": "amir1376/ab-download-manager",
+      "lic": "Apache-2.0",
+      "stars": 19832,
+      "glyph": "note",
+      "c": [
+        "#4AA8FF",
+        "#0A5BD6"
+      ],
+      "desc": "A Download Manager that speeds up your downloads",
+      "about": "A Download Manager that speeds up your downloads",
+      "os": "mwla",
+      "issue": 41,
+      "addedAt": "2026-12-12T09:21:24.052Z",
+      "checkedAt": "2026-12-12T09:21:24.052Z"
+    },
+    {
+      "id": "activitywatch",
+      "name": "Activitywatch",
+      "cat": "work",
+      "repo": "ActivityWatch/activitywatch",
+      "lic": "MPL-2.0",
+      "stars": 20031,
+      "glyph": "note",
+      "c": [
+        "#4AA8FF",
+        "#0A5BD6"
+      ],
+      "desc": "The best free and open-source automated time tracker. Cross-platform, extensible…",
+      "about": "The best free and open-source automated time tracker. Cross-platform, extensible, privacy-focused.",
+      "os": "mwl",
+      "issue": 40,
+      "addedAt": "2026-12-12T09:21:24.052Z",
+      "checkedAt": "2026-12-12T09:21:24.052Z"
+    },
+    {
+      "id": "readest",
+      "name": "Readest",
+      "cat": "work",
+      "repo": "readest/readest",
+      "lic": "AGPL-3.0",
+      "stars": 27257,
+      "glyph": "note",
+      "c": [
+        "#4AA8FF",
+        "#0A5BD6"
+      ],
+      "desc": "Readest is a modern, feature-rich ebook reader designed for avid readers offering…",
+      "about": "Readest is a modern, feature-rich ebook reader designed for avid readers offering seamless cross-platform access, powerful tools, and an intuitive interface to elevate your reading experience.",
+      "os": "mwla",
+      "issue": 32,
+      "addedAt": "2026-12-12T09:21:24.052Z",
+      "checkedAt": "2026-12-12T09:21:24.052Z"
+    },
+    {
+      "id": "gopeed",
+      "name": "Gopeed",
+      "cat": "work",
+      "repo": "GopeedLab/gopeed",
+      "lic": "GPL-3.0",
+      "stars": 29702,
+      "glyph": "note",
+      "c": [
+        "#4AA8FF",
+        "#0A5BD6"
+      ],
+      "desc": "A fast, modern download manager for HTTP, BitTorrent, Magnet, and ed2k. Cross-platform…",
+      "about": "A fast, modern download manager for HTTP, BitTorrent, Magnet, and ed2k. Cross-platform, built with Golang and Flutter.",
+      "os": "mwla",
+      "issue": 29,
+      "addedAt": "2026-12-12T09:21:24.052Z",
+      "checkedAt": "2026-12-12T09:21:24.052Z"
+    },
+    {
+      "id": "flameshot",
+      "name": "Flameshot",
+      "cat": "work",
+      "repo": "flameshot-org/flameshot",
+      "lic": "GPL-3.0",
+      "stars": 31886,
+      "glyph": "note",
+      "c": [
+        "#4AA8FF",
+        "#0A5BD6"
+      ],
+      "desc": "Powerful yet simple to use screenshot software :desktop_computer: :camera_flash:",
+      "about": "Powerful yet simple to use screenshot software :desktop_computer: :camera_flash:",
+      "os": "mwl",
+      "issue": 22,
+      "addedAt": "2026-12-12T09:21:24.052Z",
+      "checkedAt": "2026-12-12T09:21:24.052Z"
+    },
+    {
+      "id": "monitorcontrol",
+      "name": "MonitorControl",
+      "cat": "work",
+      "repo": "MonitorControl/MonitorControl",
+      "lic": "MIT",
+      "stars": 34990,
+      "glyph": "note",
+      "c": [
+        "#4AA8FF",
+        "#0A5BD6"
+      ],
+      "desc": "🖥 Control your display's brightness & volume on your Mac as if it was a native Apple…",
+      "about": "🖥 Control your display's brightness & volume on your Mac as if it was a native Apple Display. Use Apple Keyboard keys or custom shortcuts. Shows the native macOS OSDs.",
+      "os": "m",
+      "issue": 20,
+      "addedAt": "2026-12-12T09:21:24.052Z",
+      "checkedAt": "2026-12-12T09:21:24.052Z"
+    },
+    {
+      "id": "etcher",
+      "name": "Etcher",
+      "cat": "work",
+      "repo": "balena-io/etcher",
+      "lic": "Apache-2.0",
+      "stars": 34863,
+      "glyph": "note",
+      "c": [
+        "#4AA8FF",
+        "#0A5BD6"
+      ],
+      "desc": "Flash OS images to SD cards & USB drives, safely and easily.",
+      "about": "Flash OS images to SD cards & USB drives, safely and easily.",
+      "os": "mwl",
+      "issue": 19,
+      "addedAt": "2026-12-12T09:21:24.052Z",
+      "checkedAt": "2026-12-12T09:21:24.052Z"
+    },
+    {
+      "id": "trilium",
+      "name": "Trilium",
+      "cat": "work",
+      "repo": "TriliumNext/Trilium",
+      "lic": "AGPL-3.0",
+      "stars": 39422,
+      "glyph": "note",
+      "c": [
+        "#4AA8FF",
+        "#0A5BD6"
+      ],
+      "desc": "Build your personal knowledge base with Trilium Notes",
+      "about": "Build your personal knowledge base with Trilium Notes",
+      "os": "mwl",
+      "issue": 17,
+      "addedAt": "2026-12-12T09:21:24.052Z",
+      "checkedAt": "2026-12-12T09:21:24.052Z"
+    },
+    {
+      "id": "insomnia",
+      "name": "Insomnia",
+      "cat": "dev",
+      "repo": "Kong/insomnia",
+      "lic": "Apache-2.0",
+      "stars": 40225,
+      "glyph": "code",
+      "c": [
+        "#4AA8FF",
+        "#0A5BD6"
+      ],
+      "desc": "The open-source, cross-platform API client for GraphQL, REST, WebSockets, SSE and gRPC…",
+      "about": "The open-source, cross-platform API client for GraphQL, REST, WebSockets, SSE and gRPC. With Cloud, Local and Git storage.",
+      "os": "mwl",
+      "issue": 16,
+      "addedAt": "2026-12-12T09:21:24.052Z",
+      "checkedAt": "2026-12-12T09:21:24.052Z"
+    },
+    {
+      "id": "sniffnet",
+      "name": "Sniffnet",
+      "cat": "privacy",
+      "repo": "GyulyVGC/sniffnet",
+      "lic": "Apache-2.0",
+      "stars": 43827,
+      "glyph": "shield",
+      "c": [
+        "#4AA8FF",
+        "#0A5BD6"
+      ],
+      "desc": "Comfortably monitor your network traffic 🕵️‍♂️",
+      "about": "Comfortably monitor your network traffic 🕵️‍♂️",
+      "os": "mwl",
+      "issue": 14,
+      "addedAt": "2026-12-12T09:21:24.052Z",
+      "checkedAt": "2026-12-12T09:21:24.052Z"
     }
   ],
   "candidates": [],
