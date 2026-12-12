@@ -306,3 +306,5 @@ How the server works:
 ## License
 
 VibeMarket's code and texts are released under the [MIT License](LICENSE). Apps in the catalog and the sandbox belong to their authors and are distributed under their own licenses, which are shown on their cards.
+
+**Disclaimer.** Every app in the catalog, the collections and the sandbox is third-party software made and released by its own authors, not by VibeMarket. VibeMarket, its site, `catalog.json` and `apps.json`, both MCP servers (the npm package and the remote server) and all information and download links they provide are provided “AS IS”, without warranty of any kind, express or implied. VibeMarket and its contributors are not responsible for the security, operation or content of third-party software, or for any damage caused by installing or using it. Check the source code, the author and the license before installing.

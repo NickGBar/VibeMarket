@@ -190,7 +190,7 @@
     "foot.auth": "使用 GitHub 登录是可选的。登录后，星标会通过你的账号更新，所有 GitHub 请求都经过 VibeMarket 服务器，因此你的令牌不会进入浏览器。",
     "foot.trademarks": "Adobe、Google、Microsoft 以及合集中的其他产品和服务名称均为其各自所有者的商标。这些名称仅用于比较：VibeMarket 和合集中的项目与这些公司没有关联。",
     "foot.alts": "付费软件的免费替代品：Photoshop、Notion、1Password 等",
-    "foot.sandbox": "“沙盒”中的应用来自第三方，由作者自行发布。VibeMarket 不审查这些应用，也不对其运行、安全和内容负责。",
+    "foot.disclaimer": "目录、合集和沙盒中的所有应用均为第三方软件，由其作者而非 VibeMarket 开发和发布。VibeMarket 的目录、网站和 MCP 服务器及其提供的信息和下载链接均按“原样”（AS IS）提供，不附带任何形式的保证。VibeMarket 不对第三方软件的安全性、运行和内容负责，也不对安装和使用这些软件造成的后果负责。安装前请检查源代码、作者和许可证。",
     "foot.starsSnapshot": "星标数据来自 GitHub API，截至 {date}。",
     "foot.starsRobot": "星标由 VibeMarket 机器人更新，最近一次更新：{date}。",
     "foot.starsLive": "星标刚刚通过你的 GitHub 账号更新。",

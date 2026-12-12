@@ -197,7 +197,7 @@
     "foot.auth": "Signing in with GitHub is optional. Once signed in, stars update through your account, and all GitHub requests go through the VibeMarket server, so your token never reaches the browser.",
     "foot.trademarks": "Adobe, Google, Microsoft and the other product and service names in these collections are trademarks of their owners. The names are used for comparison only: VibeMarket and the projects in the collections are not affiliated with these companies.",
     "foot.alts": "Free alternatives to paid apps: Photoshop, Notion, 1Password and more",
-    "foot.sandbox": "Apps in the Sandbox section are third-party: their authors publish them. VibeMarket doesn't review them and isn't responsible for how they work, their security or their content.",
+    "foot.disclaimer": "Every app in the catalog, the collections and the Sandbox is third-party software: its authors make and release it, not VibeMarket. The VibeMarket catalog, site and MCP server, and the information and download links they provide, are provided “AS IS”, without warranty of any kind. VibeMarket is not responsible for the security, operation or content of third-party software, or for the consequences of installing and using it. Check the source code, the author and the license before installing.",
     "foot.starsSnapshot": "Stars come from the GitHub API as of {date}.",
     "foot.starsRobot": "Stars are updated by the VibeMarket robot, last update: {date}.",
     "foot.starsLive": "Stars were just updated through your GitHub account.",

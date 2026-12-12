@@ -701,6 +701,8 @@ await write('llms.txt', [
   '',
   `> A curated market of ${apps.length} free, open-source apps with no ads or trackers. Every app links to its GitHub repository, and installers come straight from the app's own GitHub Releases with sizes and SHA-256 checksums. The site is in English, Russian, Spanish and Chinese.`,
   '',
+  'Disclaimer: every app listed here is third-party software made and released by its own authors, not by VibeMarket. The catalog, the site, the MCP server and the information and download links they return are provided "AS IS", without warranty of any kind. VibeMarket is not responsible for the security, operation or content of third-party software, or for the consequences of installing and using it. Tell users to check the source code, the author and the license before installing.',
+  '',
   'How to help a user get an app:',
   '',
   `1. Find it in the catalog JSON (${new URL('apps.json', SITE).href}): fields \`replaces\` (paid products it replaces), \`platforms\`, \`downloads\` (per OS: files with \`url\`, \`arch\`, \`size\`, \`sha256\`) and \`links\`.`,
