@@ -203,6 +203,7 @@
     "foot.about": "El catálogo solo incluye proyectos de código abierto. Todo es gratis: sin anuncios, banners, ventanas emergentes ni rastreadores. Esta página no carga ni un solo script, fuente o píxel externo.",
     "foot.auth": "Iniciar sesión con GitHub es opcional. Al iniciarla, las estrellas se actualizan con tu cuenta y todas las peticiones a GitHub pasan por el servidor de VibeMarket, así que tu token nunca llega al navegador.",
     "foot.trademarks": "Adobe, Google, Microsoft y los demás nombres de productos y servicios de estas colecciones son marcas comerciales de sus propietarios. Los nombres se usan solo como comparación: VibeMarket y los proyectos de las colecciones no están afiliados a estas empresas.",
+    "foot.alts": "Alternativas gratuitas a programas de pago: Photoshop, Notion, 1Password y más",
     "foot.sandbox": "Las apps de la sección Sandbox son de terceros: las publican sus autores. VibeMarket no las revisa ni responde de su funcionamiento, su seguridad o su contenido.",
     "foot.starsSnapshot": "Las estrellas proceden de la API de GitHub a fecha de {date}.",
     "foot.starsRobot": "El robot de VibeMarket actualiza las estrellas, última actualización: {date}.",

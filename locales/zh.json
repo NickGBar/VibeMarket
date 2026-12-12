@@ -189,6 +189,7 @@
     "foot.about": "目录只收录开源项目。一切免费：没有广告、横幅、弹窗和追踪器。此页面不加载任何外部脚本、字体或像素。",
     "foot.auth": "使用 GitHub 登录是可选的。登录后，星标会通过你的账号更新，所有 GitHub 请求都经过 VibeMarket 服务器，因此你的令牌不会进入浏览器。",
     "foot.trademarks": "Adobe、Google、Microsoft 以及合集中的其他产品和服务名称均为其各自所有者的商标。这些名称仅用于比较：VibeMarket 和合集中的项目与这些公司没有关联。",
+    "foot.alts": "付费软件的免费替代品：Photoshop、Notion、1Password 等",
     "foot.sandbox": "“沙盒”中的应用来自第三方，由作者自行发布。VibeMarket 不审查这些应用，也不对其运行、安全和内容负责。",
     "foot.starsSnapshot": "星标数据来自 GitHub API，截至 {date}。",
     "foot.starsRobot": "星标由 VibeMarket 机器人更新，最近一次更新：{date}。",

@@ -415,6 +415,8 @@ a.tile:hover .stack-item { background: var(--hover); }
 }
 .foot-lead { margin: 0; color: var(--fg); font: 600 15px/20px var(--font); }
 .foot p { margin: 0; max-width: 68ch; }
+.foot-link { color: var(--accent); }
+.foot-link:hover { text-decoration: underline; }
 .foot-wrap { padding-left: var(--gl); padding-right: var(--gr); }
 
 /* ---------- Страница приложения ---------- */
@@ -1274,6 +1276,7 @@ select.input option { background: var(--surface); color: var(--fg); }
 <footer class="foot-wrap">
   <div class="foot">
     <p class="foot-lead">VibeMarket · OpenCraft Hub</p>
+    <p id="alt-index-wrap" hidden><a id="alt-index" class="foot-link" href="ru/alternatives/" data-i18n="foot.alts">Бесплатные замены платных программ: Photoshop, Notion, 1Password и другие</a></p>
     <p data-i18n="foot.about">В каталоге только проекты с открытым исходным кодом. Всё бесплатно: без рекламы, баннеров, поп-апов и трекеров. Эта страница не загружает ни одного внешнего скрипта, шрифта или пикселя.</p>
     <p id="auth-note" data-i18n="foot.auth" hidden>Вход через GitHub необязателен. После входа звёзды обновляются через ваш аккаунт, а все запросы к GitHub идут через сервер VibeMarket, поэтому токен не попадает в браузер.</p>
     <p data-i18n="foot.trademarks">Adobe, Photoshop, Lightroom, Illustrator, InDesign, Acrobat, Premiere Pro и After Effects — товарные знаки Adobe. Их названия используются только для сравнения: VibeMarket и ArtCraft не связаны с Adobe.</p>
@@ -1494,6 +1497,7 @@ select.input option { background: var(--surface); color: var(--fg); }
  "foot.about": "В каталоге только проекты с открытым исходным кодом. Всё бесплатно: без рекламы, баннеров, поп-апов и трекеров. Эта страница не загружает ни одного внешнего скрипта, шрифта или пикселя.",
  "foot.auth": "Вход через GitHub необязателен. После входа звёзды обновляются через ваш аккаунт, а все запросы к GitHub идут через сервер VibeMarket, поэтому токен не попадает в браузер.",
  "foot.trademarks": "Adobe, Google, Microsoft и другие названия продуктов и сервисов в подборках — товарные знаки их владельцев. Названия используются только для сравнения: VibeMarket и проекты из подборок с этими компаниями не связаны.",
+ "foot.alts": "Бесплатные замены платных программ: Photoshop, Notion, 1Password и другие",
  "foot.sandbox": "Приложения из раздела «Песочница» сторонние: их публикуют сами авторы. VibeMarket не проверяет их и не несёт ответственности за их работу, безопасность и содержание.",
  "foot.starsSnapshot": "Звёзды взяты из GitHub API {date}.",
  "foot.starsRobot": "Звёзды обновляет робот VibeMarket, последнее обновление: {date}.",
@@ -3763,6 +3767,10 @@ select.input option { background: var(--surface); color: var(--fg); }
 
   // Всё, что зависит от языка: тексты, числа, даты, каталог
   const renderLocale = () => {
+    // Список замен платных программ — отдельные статичные страницы, они есть только на собранном сайте
+    const altIndex = document.getElementById('alt-index');
+    document.getElementById('alt-index-wrap').hidden = !PAGES;
+    if (PAGES) altIndex.href = new URL(`${lang}/alternatives/`, ROOT_URL).pathname;
     document.documentElement.lang = lang;
     langSelect.value = lang;
     setFormatters();

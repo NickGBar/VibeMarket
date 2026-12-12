@@ -81,8 +81,20 @@ jobs:
           SITE_URL: ${{ steps.pages.outputs.base_url }}
           GOOGLE_SITE_VERIFICATION: ${{ vars.GOOGLE_SITE_VERIFICATION }}
           YANDEX_VERIFICATION: ${{ vars.YANDEX_VERIFICATION }}
+      # IndexNow: запоминаем отпечатки страниц сайта, который ещё висит в интернете, чтобы после публикации
+      # сообщить Bing и Яндексу только о новых и изменившихся страницах
+      - name: Отпечатки страниц до публикации
+        run: node scripts/indexnow.mjs snapshot "$RUNNER_TEMP/indexnow-prev.json"
+        env:
+          SITE_URL: ${{ steps.pages.outputs.base_url }}
       - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
         with:
           path: _site
       - id: deploy
         uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
+      # Сайт уже вышел: ошибка уведомления не роняет публикацию, поисковики всё равно найдут страницы по sitemap.xml
+      - name: Сообщить поисковикам (IndexNow)
+        continue-on-error: true
+        run: node scripts/indexnow.mjs submit _site "$RUNNER_TEMP/indexnow-prev.json"
+        env:
+          SITE_URL: ${{ steps.pages.outputs.base_url }}

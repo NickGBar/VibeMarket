@@ -110,6 +110,16 @@ The site is one page, but on GitHub Pages every app also gets its own address in
 
 To get the site indexed faster, add it to Google Search Console and Yandex Webmaster and submit `sitemap.xml`. To verify the site, put the verification HTML file (`google….html`, `yandex_….html`) in the root of the repository and the build copies it to the root of the site. Or put the meta tag codes into the repository variables `GOOGLE_SITE_VERIFICATION` and `YANDEX_VERIFICATION` (**Settings → Secrets and variables → Actions → Variables**), and the build adds them to the home page. Search engines only read `robots.txt` at the root of the domain, so a project site doesn't have one: submit the sitemap by hand.
 
+### Free alternatives to paid apps
+
+People ask search engines and AI assistants things like «a free alternative to Photoshop». Every paid product the catalog replaces (47 so far: Photoshop, Notion, 1Password, Figma, Slack…) gets its own page in every language, for example [`en/alternatives/adobe-photoshop/`](https://nickgbar.github.io/VibeMarket/en/alternatives/adobe-photoshop/): a direct answer with the most popular replacement, a card for each app with direct links to release files, a comparison table and questions and answers with `ItemList` and `FAQPage` markup. The list of all of them is at [`en/alternatives/`](https://nickgbar.github.io/VibeMarket/en/alternatives/), and the market's footer links to it. The pages are static, without the market's script, so search engines and AI assistants see them whole. Each one has an `index.md` next to it, and `llms.txt` lists them. The pages come from the «replaces» lists of the apps, so a new replacement in the catalog gets its page automatically.
+
+### IndexNow: Bing and Yandex find out right away
+
+ChatGPT search relies mostly on Bing, and Alice on Yandex. Both support [IndexNow](https://www.indexnow.org): after every deploy `scripts/indexnow.mjs` tells them which pages are new or changed, so new pages reach AI assistants in days instead of months. No accounts are needed: the key file in the root of the site (`83ea3efa41cb102f21fa0be9c7f98ffa.txt`) proves the notification comes from the owner. The build stores a fingerprint of each page's meaning in `indexnow.json` (text, files and links, not the stars that change every hour), and the deploy compares it with the fingerprints of the site that is still live. A failed notification doesn't stop the deploy.
+
+To get the whole site into Bing, add it in [Bing Webmaster Tools](https://www.bing.com/webmasters): it can import the site from Google Search Console in one click.
+
 ## For AI agents (MCP)
 
 VibeMarket has its own MCP server, `scripts/mcp.mjs`. An AI agent such as Claude Code, Claude Desktop or Cursor can use it to search the catalog, find free replacements for paid products and download the right installer for the computer it runs on.
@@ -238,7 +248,7 @@ The scout runs on Mondays and manually: **Actions → Разведчик VibeMar
 - `GH_TOKEN=$(gh auth token) npm run robot`: a full robot run without writing to GitHub. Only `catalog.json` on disk changes.
 - `npm run stars`: update the star snapshot built into `index.html`. It's used when `catalog.json` is unavailable.
 - `npm run locales`: check translations against the Russian source.
-- `npm test`: robot, scout and both MCP servers (local and remote) tested against a fake GitHub API, no network needed.
+- `npm test`: robot, scout, site build (replacement pages, IndexNow) and both MCP servers, against a fake GitHub API and fake IndexNow, no network needed.
 - `npm run mcp`: start the MCP server from the repository, for example to connect a local copy to an agent.
 - `npm run worker:dev`: start the remote MCP server locally in the Cloudflare runtime.
 - `GH_TOKEN=$(gh auth token) npm run scout`: show what the scout would find right now, without opening issues.
