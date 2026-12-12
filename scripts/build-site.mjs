@@ -240,6 +240,8 @@ await rm(OUT, { recursive: true, force: true });
 await mkdir(OUT, { recursive: true });
 for (const file of ['catalog.json', 'rules.json']) if (existsSync(`${ROOT}${file}`)) await cp(`${ROOT}${file}`, `${OUT}${file}`);
 for (const dir of ['locales', 'screens']) if (existsSync(`${ROOT}${dir}`)) await cp(`${ROOT}${dir}`, `${OUT}${dir}`, { recursive: true });
+// Значок проекта: на него ссылается server.json в MCP Registry
+if (existsSync(`${ROOT}media/icon.png`)) await cp(`${ROOT}media/icon.png`, `${OUT}icon.png`);
 for (const asset of Object.values(ASSETS)) await write(asset.file, asset.body);
 for (const file of await readdir(ROOT)) {
   if (/^(google[0-9a-f]{16}|yandex_[0-9a-f]{16})\.html$/.test(file)) await cp(`${ROOT}${file}`, `${OUT}${file}`);

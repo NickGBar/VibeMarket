@@ -4,7 +4,7 @@
 
 import { pickFile } from './pick-file.mjs';
 
-export const VERSION = '0.3.1';
+export const VERSION = '0.3.2';
 export const DEFAULT_SITE = 'https://nickgbar.github.io/VibeMarket/';
 export const LANGS = ['ru', 'en', 'es', 'zh'];
 export const OS_NAMES = { mac: 'macOS', win: 'Windows', linux: 'Linux', android: 'Android' };

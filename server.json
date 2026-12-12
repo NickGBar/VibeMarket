@@ -3,18 +3,27 @@
   "name": "io.github.NickGBar/vibemarket",
   "title": "VibeMarket",
   "description": "Find free open-source replacements for paid apps and download verified installers (SHA-256)",
+  "icons": [
+    {
+      "src": "https://nickgbar.github.io/VibeMarket/icon.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "256x256"
+      ]
+    }
+  ],
   "repository": {
     "url": "https://github.com/NickGBar/VibeMarket",
     "source": "github"
   },
   "websiteUrl": "https://nickgbar.github.io/VibeMarket/",
-  "version": "0.3.1",
+  "version": "0.3.2",
   "packages": [
     {
       "registryType": "npm",
       "registryBaseUrl": "https://registry.npmjs.org",
       "identifier": "vibemarket-mcp",
-      "version": "0.3.1",
+      "version": "0.3.2",
       "transport": {
         "type": "stdio"
       }
