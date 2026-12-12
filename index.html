@@ -1041,7 +1041,7 @@ select.input option { background: var(--surface); color: var(--fg); }
           <p class="tile-text" data-i18n="mcp.text">Агент найдёт бесплатную замену платной программе, скачает установщик под ваш компьютер и сверит SHA-256. Устанавливаете вы сами.</p>
         </div>
         <div class="t-agent-how">
-          <div class="cmd"><code id="mcp-cmd">claude mcp add vibemarket -- npx -y github:NickGBar/VibeMarket</code><button class="link-btn copy-btn" type="button" id="mcp-copy" data-copy="claude mcp add vibemarket -- npx -y github:NickGBar/VibeMarket" data-i18n="agent.copy">Скопировать</button></div>
+          <div class="cmd"><code id="mcp-cmd">claude mcp add vibemarket -- npx -y vibemarket-mcp</code><button class="link-btn copy-btn" type="button" id="mcp-copy" data-copy="claude mcp add vibemarket -- npx -y vibemarket-mcp" data-i18n="agent.copy">Скопировать</button></div>
           <p class="agent-note" data-i18n="mcp.other">В Claude Desktop, Cursor и других клиентах — та же команда npx в настройках MCP.</p>
           <p class="t-agent-links"><a id="mcp-more" href="https://github.com/NickGBar/VibeMarket#for-ai-agents-mcp" target="_blank" rel="noopener" data-i18n="mcp.more">Как это работает</a><a href="#agents" data-target="agents" data-i18n="mcp.apps">Приложения, с которыми работает агент</a></p>
         </div>
@@ -3394,7 +3394,7 @@ select.input option { background: var(--surface); color: var(--fg); }
   let HOME_REPO = 'NickGBar/VibeMarket';
   // Плитка «Для ИИ-агентов»: команда подключения нашего MCP-сервера и README на языке страницы
   const renderMcpTile = () => {
-    const command = `claude mcp add vibemarket -- npx -y github:${HOME_REPO}`;
+    const command = 'claude mcp add vibemarket -- npx -y vibemarket-mcp';
     document.getElementById('mcp-cmd').textContent = command;
     document.getElementById('mcp-copy').dataset.copy = command;
     document.getElementById('mcp-more').href = `https://github.com/${HOME_REPO}/blob/main/${lang === 'ru' ? 'README.ru.md#для-ии-агентов-mcp' : 'README.md#for-ai-agents-mcp'}`;

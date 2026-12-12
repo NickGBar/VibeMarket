@@ -117,14 +117,16 @@
 Claude Code:
 
 ```
-claude mcp add vibemarket -- npx -y github:NickGBar/VibeMarket
+claude mcp add vibemarket -- npx -y vibemarket-mcp
 ```
 
 Claude Desktop, Cursor и другие клиенты, в разделе `mcpServers` настроек:
 
 ```json
-{ "mcpServers": { "vibemarket": { "command": "npx", "args": ["-y", "github:NickGBar/VibeMarket"] } } }
+{ "mcpServers": { "vibemarket": { "command": "npx", "args": ["-y", "vibemarket-mcp"] } } }
 ```
+
+Сервер опубликован в npm как [`vibemarket-mcp`](https://www.npmjs.com/package/vibemarket-mcp) и в официальном [MCP Registry](https://registry.modelcontextprotocol.io) как `io.github.NickGBar/vibemarket`, поэтому MCP-клиенты с поиском серверов находят его там. Запись для реестра лежит в `server.json`: её версия должна совпадать с `package.json` и сервером, это проверяет `npm test`.
 
 | Инструмент | Что делает |
 |---|---|

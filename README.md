@@ -117,14 +117,16 @@ VibeMarket has its own MCP server, `scripts/mcp.mjs`. An AI agent such as Claude
 Claude Code:
 
 ```
-claude mcp add vibemarket -- npx -y github:NickGBar/VibeMarket
+claude mcp add vibemarket -- npx -y vibemarket-mcp
 ```
 
 Claude Desktop, Cursor and other clients, in the `mcpServers` section of their settings:
 
 ```json
-{ "mcpServers": { "vibemarket": { "command": "npx", "args": ["-y", "github:NickGBar/VibeMarket"] } } }
+{ "mcpServers": { "vibemarket": { "command": "npx", "args": ["-y", "vibemarket-mcp"] } } }
 ```
+
+The server is published on npm as [`vibemarket-mcp`](https://www.npmjs.com/package/vibemarket-mcp) and in the official [MCP Registry](https://registry.modelcontextprotocol.io) as `io.github.NickGBar/vibemarket`, so MCP clients with a server search can find it there. `server.json` holds the registry entry; its version must match `package.json` and the server, and `npm test` checks that.
 
 | Tool | What it does |
 |---|---|

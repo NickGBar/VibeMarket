@@ -68,6 +68,10 @@ const ids = result => (result.structuredContent?.apps || []).map(a => a.id);
 
 console.log('== Протокол');
 const init = await rpc('initialize', { protocolVersion: '2025-06-18', capabilities: {}, clientInfo: { name: 'test', version: '1' } });
+// Версия сервера совпадает с пакетом npm и записью в MCP Registry: реестр сверяет их при публикации
+const pkg = JSON.parse(readFileSync(join(REPO, 'package.json'), 'utf8'));
+const registry = JSON.parse(readFileSync(join(REPO, 'server.json'), 'utf8'));
+check('версия одна в сервере, package.json и server.json', init.result?.serverInfo?.version === pkg.version && registry.version === pkg.version && registry.packages[0].version === pkg.version && registry.packages[0].identifier === pkg.name && registry.name === pkg.mcpName, `${init.result?.serverInfo?.version} ${pkg.version} ${registry.version}`);
 check('initialize: имя сервера и версия протокола', init.result?.serverInfo?.name === 'vibemarket' && init.result.protocolVersion === '2025-06-18' && init.result.capabilities.tools, JSON.stringify(init));
 mcp.stdin.write(`${JSON.stringify({ jsonrpc: '2.0', method: 'notifications/initialized' })}\n`);
 const tools = await rpc('tools/list');

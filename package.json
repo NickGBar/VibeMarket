@@ -1,18 +1,37 @@
 {
-  "name": "vibemarket",
-  "version": "0.1.0",
-  "private": true,
-  "description": "An autonomous market for free, open-source apps",
+  "name": "vibemarket-mcp",
+  "version": "0.2.0",
+  "description": "MCP server for VibeMarket: find free open-source replacements for paid apps and download verified installers",
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "claude",
+    "ai-agent",
+    "open-source",
+    "alternatives",
+    "app-store",
+    "downloads"
+  ],
   "license": "MIT",
   "homepage": "https://nickgbar.github.io/VibeMarket/",
   "repository": {
     "type": "git",
-    "url": "https://github.com/NickGBar/VibeMarket.git"
+    "url": "git+https://github.com/NickGBar/VibeMarket.git"
   },
+  "bugs": {
+    "url": "https://github.com/NickGBar/VibeMarket/issues"
+  },
+  "mcpName": "io.github.NickGBar/vibemarket",
   "type": "module",
   "bin": {
     "vibemarket-mcp": "scripts/mcp.mjs"
   },
+  "files": [
+    "scripts/mcp.mjs",
+    "scripts/downloads.mjs",
+    "scripts/github.mjs"
+  ],
   "scripts": {
     "start": "node --env-file-if-exists=.env server.mjs",
     "stars": "node scripts/update-stars.mjs index.html",

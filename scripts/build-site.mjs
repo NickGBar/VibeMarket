@@ -327,7 +327,7 @@ await write('apps.json', `${JSON.stringify({
 // ---------- Для ИИ-агентов: Markdown-версии страниц и llms.txt ----------
 // Агенты и инструменты чтения веба лучше понимают простой текст, чем вёрстку. У каждой страницы приложения есть
 // index.md рядом: описание, прямые ссылки на файлы релиза с размерами и SHA-256, ссылки на JSON и MCP-сервер.
-const MCP_COMMAND = `claude mcp add vibemarket -- npx -y github:${pkg.repository?.url?.match(/github\.com\/([^/]+\/[^/.]+)/)?.[1] || 'NickGBar/VibeMarket'}`;
+const MCP_COMMAND = `claude mcp add vibemarket -- npx -y ${pkg.name}`;
 const MD = {
   ru: { replaces: 'Заменяет', page: 'Страница', web: 'Веб-версия', site: 'Сайт', files: 'Файлы последнего релиза, прямо из GitHub Releases. Перед установкой сверьте SHA-256.', os: 'Система', version: 'Версия', file: 'Файл', arch: 'Архитектура', size: 'Размер', noFiles: 'Готовых файлов в релизах на GitHub нет: способы установки описаны в репозитории.', shots: 'Скриншоты', agents: 'Для ИИ-агентов', json: 'Весь каталог в JSON', mcp: 'MCP-сервер VibeMarket (поиск, замены, скачивание с проверкой SHA-256)', ownMcp: 'У приложения есть свой MCP-сервер от авторов', third: 'Стороннее приложение из песочницы: VibeMarket его не проверял.', langs: 'Другие языки', free: 'Бесплатно и с открытым кодом' },
   en: { replaces: 'Replaces', page: 'Page', web: 'Web version', site: 'Website', files: 'Files from the latest release, straight from GitHub Releases. Check the SHA-256 before installing.', os: 'System', version: 'Version', file: 'File', arch: 'Architecture', size: 'Size', noFiles: 'There are no ready-made files in the GitHub releases: see the repository for how to install it.', shots: 'Screenshots', agents: 'For AI agents', json: 'The whole catalog as JSON', mcp: 'VibeMarket MCP server (search, replacements, downloads with SHA-256 checks)', ownMcp: 'The app has its own MCP server from its authors', third: 'Third-party app from the sandbox: VibeMarket has not reviewed it.', langs: 'Other languages', free: 'Free and open source' },
@@ -407,6 +407,7 @@ await write('llms.txt', [
   '',
   `- [apps.json](${new URL('apps.json', SITE).href}): every app with texts in four languages, collections, links and download files`,
   `- [Site](${pageURL('en')}): the market itself`,
+  `- [npm package ${pkg.name}](https://www.npmjs.com/package/${pkg.name}), also in the official MCP Registry as \`${pkg.mcpName}\``,
   `- [MCP server](https://github.com/${pkg.repository?.url?.match(/github\.com\/([^/]+\/[^/.]+)/)?.[1] || 'NickGBar/VibeMarket'}#for-ai-agents-mcp): search, free replacements and verified downloads for Claude Code, Claude Desktop and Cursor`,
   '',
   ...COLLECTIONS.flatMap(col => {

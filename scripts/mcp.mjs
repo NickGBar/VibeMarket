@@ -3,7 +3,7 @@
 // подбирать бесплатную замену платным программам и скачивать нужный файл для этого компьютера с проверкой SHA-256.
 // Работает у пользователя на компьютере через stdio, без зависимостей, и читает apps.json с сайта VibeMarket.
 //
-//   claude mcp add vibemarket -- npx -y github:NickGBar/VibeMarket
+//   claude mcp add vibemarket -- npx -y vibemarket-mcp
 //
 // Установщики сервер не запускает: он только скачивает и проверяет файл, установку делает человек.
 //
@@ -20,7 +20,7 @@ import { extname, join, resolve } from 'node:path';
 import { createInterface } from 'node:readline';
 import { pickFile } from './downloads.mjs';
 
-const VERSION = '0.1.0';
+const VERSION = '0.2.0';
 const SITE = (process.env.VIBEMARKET_URL || 'https://nickgbar.github.io/VibeMarket/').replace(/\/?$/, '/');
 const DATA = process.env.VIBEMARKET_DATA || '';
 const ORIGIN = (process.env.VIBEMARKET_DOWNLOAD_ORIGIN || 'https://github.com/').replace(/\/?$/, '/');
