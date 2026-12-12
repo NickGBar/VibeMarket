@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-12T09:21:24.052Z",
+  "updated": "2026-12-12T09:22:33.898Z",
   "home": "NickGBar/VibeMarket",
   "rules": {
     "votesNeeded": 3,
@@ -24,6 +24,7 @@
     "balena-io/etcher": 34863,
     "bitwarden/clients": 14430,
     "blender/blender": 23387,
+    "cjpais/Handy": 42262,
     "Comfy-Org/ComfyUI": 150978,
     "dbeaver/dbeaver": 52675,
     "ente/ente": 31022,
@@ -55,8 +56,10 @@
     "logseq/logseq": 45863,
     "luanti-org/luanti": 13957,
     "mattermost/desktop": 2294,
+    "micro-editor/micro": 30162,
     "mltframework/shotcut": 15927,
     "MonitorControl/MonitorControl": 34990,
+    "moonlight-stream/moonlight-qt": 20156,
     "mpv-player/mpv": 38555,
     "mullvad/mullvadvpn-app": 7866,
     "neovim/neovim": 104301,
@@ -66,9 +69,11 @@
     "ollama/ollama": 189922,
     "OpenTTD/OpenTTD": 8579,
     "organicmaps/organicmaps": 16305,
+    "pear-devs/pear-desktop": 34221,
     "penpot/penpot": 63416,
     "PintaProject/Pinta": 4185,
     "readest/readest": 27257,
+    "rizinorg/cutter": 20388,
     "signalapp/Signal-Desktop": 16786,
     "storytold/designcraft": 5555,
     "storytold/effectcraft": 9781,
@@ -79,7 +84,9 @@
     "storytold/vectorcraft": 12494,
     "super-productivity/super-productivity": 24553,
     "supertuxkart/stk-code": 5524,
+    "sxyazi/yazi": 44085,
     "syncthing/syncthing": 91587,
+    "t8y2/dbx": 33078,
     "tauri-apps/tauri": 113564,
     "TeamNewPipe/NewPipe": 41356,
     "thunderbird/thunderbird-android": 14369,
@@ -88,6 +95,7 @@
     "videolan/vlc": 20787,
     "VSCodium/vscodium": 34472,
     "wesnoth/wesnoth": 7032,
+    "yorukot/superfile": 24228,
     "zed-industries/zed": 96656
   },
   "downloads": {
@@ -876,6 +884,125 @@
             "size": 130656288,
             "url": "https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.1/bit-Bitwarden-2026.11.1-amd64.deb",
             "sha256": "a77faef16477aa9b8cb50df774ee5ac88db9139d02ef4d75eb09a410903bdce5"
+          }
+        ]
+      }
+    },
+    "cjpais/Handy": {
+      "mac": {
+        "tag": "v0.10.3",
+        "date": "2026-12-07T15:52:37Z",
+        "page": "https://github.com/cjpais/Handy/releases/tag/v0.10.3",
+        "files": [
+          {
+            "arch": "x64",
+            "kind": "dmg",
+            "name": "Handy_0.10.3_x64.dmg",
+            "size": 15609035,
+            "url": "https://github.com/cjpais/Handy/releases/download/v0.10.3/Handy_0.10.3_x64.dmg",
+            "sha256": "db423c517001da10947bfebd3ed67e67c5ebc2a23a4f6b90f9081a3eadbb33c6"
+          },
+          {
+            "arch": "arm64",
+            "kind": "dmg",
+            "name": "Handy_0.10.3_aarch64.dmg",
+            "size": 15363329,
+            "url": "https://github.com/cjpais/Handy/releases/download/v0.10.3/Handy_0.10.3_aarch64.dmg",
+            "sha256": "b3309a06ff4ed8b9347761051207827a430181038ba9d2f6f589b09032a25a83"
+          }
+        ]
+      },
+      "win": {
+        "tag": "v0.10.3",
+        "date": "2026-12-07T15:52:37Z",
+        "page": "https://github.com/cjpais/Handy/releases/tag/v0.10.3",
+        "files": [
+          {
+            "arch": "x64",
+            "kind": "exe",
+            "name": "Handy_0.10.3_x64-setup.exe",
+            "size": 17215632,
+            "url": "https://github.com/cjpais/Handy/releases/download/v0.10.3/Handy_0.10.3_x64-setup.exe",
+            "sha256": "aefe94ed92b2caa89813827fbc08e230b2809edda9c381a0f7e576353d7d437a"
+          },
+          {
+            "arch": "arm64",
+            "kind": "exe",
+            "name": "Handy_0.10.3_arm64-setup.exe",
+            "size": 11146440,
+            "url": "https://github.com/cjpais/Handy/releases/download/v0.10.3/Handy_0.10.3_arm64-setup.exe",
+            "sha256": "84093ee2c06b428f49a663e8dd8060a6f9b6e934f07d56b8738d5247ab45a472"
+          },
+          {
+            "arch": "x64",
+            "kind": "msi",
+            "name": "Handy_0.10.3_x64_en-US.msi",
+            "size": 32944128,
+            "url": "https://github.com/cjpais/Handy/releases/download/v0.10.3/Handy_0.10.3_x64_en-US.msi",
+            "sha256": "a030286c3dada543efcb8f311f13bdf55e97b8768576e9b83dab878dd6778310"
+          },
+          {
+            "arch": "arm64",
+            "kind": "msi",
+            "name": "Handy_0.10.3_arm64_en-US.msi",
+            "size": 15810560,
+            "url": "https://github.com/cjpais/Handy/releases/download/v0.10.3/Handy_0.10.3_arm64_en-US.msi",
+            "sha256": "1687540892cbe69abf10dba2964e66ef849561d7bbcdab02eff85d8c330448f4"
+          }
+        ]
+      },
+      "linux": {
+        "tag": "v0.10.3",
+        "date": "2026-12-07T15:52:37Z",
+        "page": "https://github.com/cjpais/Handy/releases/tag/v0.10.3",
+        "files": [
+          {
+            "arch": "x64",
+            "kind": "appimage",
+            "name": "Handy_0.10.3_amd64.AppImage",
+            "size": 113187320,
+            "url": "https://github.com/cjpais/Handy/releases/download/v0.10.3/Handy_0.10.3_amd64.AppImage",
+            "sha256": "4ae28542186adc8e8c2a2cbbc48db6b0b25fce61391a24e44d80a0dac85a7891"
+          },
+          {
+            "arch": "arm64",
+            "kind": "appimage",
+            "name": "Handy_0.10.3_aarch64.AppImage",
+            "size": 110086664,
+            "url": "https://github.com/cjpais/Handy/releases/download/v0.10.3/Handy_0.10.3_aarch64.AppImage",
+            "sha256": "e4772378b198c87e44f04a10ee30436067c69a78b2491b37104fe09dc02e1faf"
+          },
+          {
+            "arch": "x64",
+            "kind": "deb",
+            "name": "Handy_0.10.3_amd64.deb",
+            "size": 34923886,
+            "url": "https://github.com/cjpais/Handy/releases/download/v0.10.3/Handy_0.10.3_amd64.deb",
+            "sha256": "13e50de3a4dd43b91742659d332f3797bf365169444826bc7c0e7fc192c3550e"
+          },
+          {
+            "arch": "arm64",
+            "kind": "deb",
+            "name": "Handy_0.10.3_arm64.deb",
+            "size": 30051446,
+            "url": "https://github.com/cjpais/Handy/releases/download/v0.10.3/Handy_0.10.3_arm64.deb",
+            "sha256": "acc32c72541e4f7647b08ff3558bf4710f23e101f34b48819f3adbc6e8eafb5d"
+          },
+          {
+            "arch": "x64",
+            "kind": "rpm",
+            "name": "Handy-0.10.3-1.x86_64.rpm",
+            "size": 92286501,
+            "url": "https://github.com/cjpais/Handy/releases/download/v0.10.3/Handy-0.10.3-1.x86_64.rpm",
+            "sha256": "3f018419d2efa734f0a9e355c406fa3cd8f8e49a640fd8570611f5f598ce83ee"
+          },
+          {
+            "arch": "arm64",
+            "kind": "rpm",
+            "name": "Handy-0.10.3-1.aarch64.rpm",
+            "size": 77802297,
+            "url": "https://github.com/cjpais/Handy/releases/download/v0.10.3/Handy-0.10.3-1.aarch64.rpm",
+            "sha256": "5594751750fc1bf3066ec05919d973184bab7ae4cb3bccf29578e2590bf21644"
           }
         ]
       }
@@ -3019,6 +3146,93 @@
         ]
       }
     },
+    "micro-editor/micro": {
+      "mac": {
+        "tag": "v2.0.15",
+        "date": "2025-12-31T12:02:53Z",
+        "page": "https://github.com/micro-editor/micro/releases/tag/v2.0.15",
+        "files": [
+          {
+            "arch": "x64",
+            "kind": "tar",
+            "name": "micro-2.0.15-osx.tar.gz",
+            "size": 5195727,
+            "url": "https://github.com/micro-editor/micro/releases/download/v2.0.15/micro-2.0.15-osx.tar.gz",
+            "sha256": "d765b9bdd6478c4f5a3cbd5a93ebe7bab2b9cec30b5350016975cf1045855cee"
+          },
+          {
+            "arch": "arm64",
+            "kind": "tar",
+            "name": "micro-2.0.15-macos-arm64.tar.gz",
+            "size": 4879518,
+            "url": "https://github.com/micro-editor/micro/releases/download/v2.0.15/micro-2.0.15-macos-arm64.tar.gz",
+            "sha256": "2ff285cc49f2ac3f7a6e9110e2dabd3c848b73eed56a8396d627c0af80a34624"
+          }
+        ]
+      },
+      "win": {
+        "tag": "v2.0.15",
+        "date": "2025-12-31T12:02:53Z",
+        "page": "https://github.com/micro-editor/micro/releases/tag/v2.0.15",
+        "files": [
+          {
+            "arch": "x64",
+            "kind": "zip",
+            "name": "micro-2.0.15-win64.zip",
+            "size": 5148356,
+            "url": "https://github.com/micro-editor/micro/releases/download/v2.0.15/micro-2.0.15-win64.zip",
+            "sha256": "90635c53c11aa2a0d997f5e3ed43528877740725500207640b29551cef18479b"
+          },
+          {
+            "arch": "x86",
+            "kind": "zip",
+            "name": "micro-2.0.15-win32.zip",
+            "size": 4900904,
+            "url": "https://github.com/micro-editor/micro/releases/download/v2.0.15/micro-2.0.15-win32.zip",
+            "sha256": "0001be61d9751af4b1f370cc4422dd62894a3285b91d43a50ccf5d6c607f7668"
+          },
+          {
+            "arch": "arm64",
+            "kind": "zip",
+            "name": "micro-2.0.15-win-arm64.zip",
+            "size": 4676177,
+            "url": "https://github.com/micro-editor/micro/releases/download/v2.0.15/micro-2.0.15-win-arm64.zip",
+            "sha256": "c3d5acd5fc05afd65b7dcad3a18e0c08148e4885b4044be8d19e22a8efbf670b"
+          }
+        ]
+      },
+      "linux": {
+        "tag": "v2.0.15",
+        "date": "2025-12-31T12:02:53Z",
+        "page": "https://github.com/micro-editor/micro/releases/tag/v2.0.15",
+        "files": [
+          {
+            "arch": "x64",
+            "kind": "tar",
+            "name": "micro-2.0.15-linux64.tar.gz",
+            "size": 5088851,
+            "url": "https://github.com/micro-editor/micro/releases/download/v2.0.15/micro-2.0.15-linux64.tar.gz",
+            "sha256": "dfa1b6ae53e4e0b063b54224fd2b6b0a3c3159ea09d042a3a8f5cd001844d44c"
+          },
+          {
+            "arch": "x64",
+            "kind": "tar",
+            "name": "micro-2.0.15-linux32.tar.gz",
+            "size": 4769843,
+            "url": "https://github.com/micro-editor/micro/releases/download/v2.0.15/micro-2.0.15-linux32.tar.gz",
+            "sha256": "a105dcf5407760d11dd29c6e014238c655b1db2b0c3f08eb0e83fc986fbda196"
+          },
+          {
+            "arch": "arm64",
+            "kind": "tar",
+            "name": "micro-2.0.15-linux-arm64.tar.gz",
+            "size": 4680364,
+            "url": "https://github.com/micro-editor/micro/releases/download/v2.0.15/micro-2.0.15-linux-arm64.tar.gz",
+            "sha256": "5ca127857bf5500be3879f1a70b27556e737a49da04a1be5334de9e8e8781ad9"
+          }
+        ]
+      }
+    },
     "mltframework/shotcut": {
       "mac": {
         "tag": "v26.11.15",
@@ -3103,6 +3317,53 @@
             "size": 20391423,
             "url": "https://github.com/MonitorControl/MonitorControl/releases/download/v4.4.0/MonitorControl.4.4.0.dmg",
             "sha256": "e058da598b92f6ca674f4398c0b6fa49b3b5567ccfddccf6c6a5b23c5c625612"
+          }
+        ]
+      }
+    },
+    "moonlight-stream/moonlight-qt": {
+      "mac": {
+        "tag": "v6.2.0",
+        "date": "2026-10-04T00:44:48Z",
+        "page": "https://github.com/moonlight-stream/moonlight-qt/releases/tag/v6.2.0",
+        "files": [
+          {
+            "arch": "any",
+            "kind": "dmg",
+            "name": "Moonlight-6.2.0.dmg",
+            "size": 78299984,
+            "url": "https://github.com/moonlight-stream/moonlight-qt/releases/download/v6.2.0/Moonlight-6.2.0.dmg",
+            "sha256": "43617e5210d53968fcfb4a46526d1625a9056c6fe97e731673c31193dae776fc"
+          }
+        ]
+      },
+      "win": {
+        "tag": "v6.2.0",
+        "date": "2026-10-04T00:44:48Z",
+        "page": "https://github.com/moonlight-stream/moonlight-qt/releases/tag/v6.2.0",
+        "files": [
+          {
+            "arch": "x64",
+            "kind": "exe",
+            "name": "MoonlightSetup-6.2.0.exe",
+            "size": 55920336,
+            "url": "https://github.com/moonlight-stream/moonlight-qt/releases/download/v6.2.0/MoonlightSetup-6.2.0.exe",
+            "sha256": "ee2a1b56ec83010f4f8a275bb71892a7dc7a3bc874dfaebe706b74d5d10831bd"
+          }
+        ]
+      },
+      "linux": {
+        "tag": "v6.2.0",
+        "date": "2026-10-04T00:44:48Z",
+        "page": "https://github.com/moonlight-stream/moonlight-qt/releases/tag/v6.2.0",
+        "files": [
+          {
+            "arch": "x64",
+            "kind": "appimage",
+            "name": "Moonlight-6.2.0-x86_64.AppImage",
+            "size": 54032888,
+            "url": "https://github.com/moonlight-stream/moonlight-qt/releases/download/v6.2.0/Moonlight-6.2.0-x86_64.AppImage",
+            "sha256": "787b0dcbd42ae90620e76fb8d77d7c441ba6473a91c2d7fc3a0fc2466f992437"
           }
         ]
       }
@@ -3691,6 +3952,109 @@
         ]
       }
     },
+    "pear-devs/pear-desktop": {
+      "mac": {
+        "tag": "v3.12.1",
+        "date": "2026-11-15T07:44:26Z",
+        "page": "https://github.com/pear-devs/pear-desktop/releases/tag/v3.12.1",
+        "files": [
+          {
+            "arch": "x64",
+            "kind": "dmg",
+            "name": "YouTube-Music-3.12.1.dmg",
+            "size": 130820402,
+            "url": "https://github.com/pear-devs/pear-desktop/releases/download/v3.12.1/YouTube-Music-3.12.1.dmg",
+            "sha256": "573021f8fd8c9fad4c38b65d17de007f6a973ada66aa931a03d8bc028b009ee9"
+          },
+          {
+            "arch": "arm64",
+            "kind": "dmg",
+            "name": "YouTube-Music-3.12.1-arm64.dmg",
+            "size": 127800279,
+            "url": "https://github.com/pear-devs/pear-desktop/releases/download/v3.12.1/YouTube-Music-3.12.1-arm64.dmg",
+            "sha256": "81392bd1e1dfe56befa7373c4b0a31fe8972cc6bb36edc55aa923dde183bce78"
+          }
+        ]
+      },
+      "win": {
+        "tag": "v3.12.1",
+        "date": "2026-11-15T07:44:26Z",
+        "page": "https://github.com/pear-devs/pear-desktop/releases/tag/v3.12.1",
+        "files": [
+          {
+            "arch": "x64",
+            "kind": "exe",
+            "name": "YouTube-Music-3.12.1.exe",
+            "size": 238034360,
+            "url": "https://github.com/pear-devs/pear-desktop/releases/download/v3.12.1/YouTube-Music-3.12.1.exe",
+            "sha256": "ddc87114ff31a7441fc1536e521a342eabcc7cd347ddfb720d899f1e030aa377"
+          },
+          {
+            "arch": "x64",
+            "kind": "exe",
+            "name": "YouTube-Music-Web-Setup-3.12.1.exe",
+            "size": 680935,
+            "url": "https://github.com/pear-devs/pear-desktop/releases/download/v3.12.1/YouTube-Music-Web-Setup-3.12.1.exe",
+            "sha256": "816cff2a45aa2dc21e4f864f1f00abaa11bbaf21b2150338f978c66ce37baca2"
+          }
+        ]
+      },
+      "linux": {
+        "tag": "v3.12.1",
+        "date": "2026-11-15T07:44:26Z",
+        "page": "https://github.com/pear-devs/pear-desktop/releases/tag/v3.12.1",
+        "files": [
+          {
+            "arch": "arm64",
+            "kind": "appimage",
+            "name": "YouTube-Music-3.12.1-arm64.AppImage",
+            "size": 143065546,
+            "url": "https://github.com/pear-devs/pear-desktop/releases/download/v3.12.1/YouTube-Music-3.12.1-arm64.AppImage",
+            "sha256": "0ad8d8727881da7ab722e8911d4ff8647c593078a28020c93b6a0b7b92b3700c"
+          },
+          {
+            "arch": "x64",
+            "kind": "appimage",
+            "name": "YouTube-Music-3.12.1.AppImage",
+            "size": 141781126,
+            "url": "https://github.com/pear-devs/pear-desktop/releases/download/v3.12.1/YouTube-Music-3.12.1.AppImage",
+            "sha256": "d3e09561bde57cc847d5c4adda5b44c65398439f1530fe5fc08229ad126d275e"
+          },
+          {
+            "arch": "x64",
+            "kind": "deb",
+            "name": "youtube-music_3.12.1_amd64.deb",
+            "size": 115439636,
+            "url": "https://github.com/pear-devs/pear-desktop/releases/download/v3.12.1/youtube-music_3.12.1_amd64.deb",
+            "sha256": "be08b48dd9d43c8c468e06890dc84cce2950f93d38b4b854d5ccaf0e4127b2d6"
+          },
+          {
+            "arch": "arm64",
+            "kind": "deb",
+            "name": "youtube-music_3.12.1_arm64.deb",
+            "size": 110773588,
+            "url": "https://github.com/pear-devs/pear-desktop/releases/download/v3.12.1/youtube-music_3.12.1_arm64.deb",
+            "sha256": "3987bad0b7c1b5aedb5f5b7965fd41cd3ea714de6ee6d6b78bd3ebe7d09f82a1"
+          },
+          {
+            "arch": "x64",
+            "kind": "rpm",
+            "name": "youtube-music-3.12.1.x86_64.rpm",
+            "size": 102305620,
+            "url": "https://github.com/pear-devs/pear-desktop/releases/download/v3.12.1/youtube-music-3.12.1.x86_64.rpm",
+            "sha256": "74de7dc6c6ace128a111b76a38b50d01e939b01e54a21296b5df8ff606653c52"
+          },
+          {
+            "arch": "arm64",
+            "kind": "rpm",
+            "name": "youtube-music-3.12.1.aarch64.rpm",
+            "size": 97544064,
+            "url": "https://github.com/pear-devs/pear-desktop/releases/download/v3.12.1/youtube-music-3.12.1.aarch64.rpm",
+            "sha256": "04c198b1600769af18259111a6b6279db4e09652e5633dcfd1a5050239ffb9b9"
+          }
+        ]
+      }
+    },
     "PintaProject/Pinta": {
       "mac": {
         "tag": "3.1.2",
@@ -3861,6 +4225,69 @@
             "size": 58217484,
             "url": "https://github.com/readest/readest/releases/download/v0.12.26/Readest_0.12.26_arm64.apk",
             "sha256": "0f96183468d4704b4598e71e1d51944c6baf027b822669da89b38f7f788dc458"
+          }
+        ]
+      }
+    },
+    "rizinorg/cutter": {
+      "mac": {
+        "tag": "v2.5.0",
+        "date": "2026-06-30T18:37:00Z",
+        "page": "https://github.com/rizinorg/cutter/releases/tag/v2.5.0",
+        "files": [
+          {
+            "arch": "x64",
+            "kind": "dmg",
+            "name": "Cutter-v2.5.0-macOS-x86_64.dmg",
+            "size": 124647134,
+            "url": "https://github.com/rizinorg/cutter/releases/download/v2.5.0/Cutter-v2.5.0-macOS-x86_64.dmg",
+            "sha256": "02a7f1c507239691b151e6cc41a5d33f89d672ec443f12890e31087ad37271a6"
+          },
+          {
+            "arch": "arm64",
+            "kind": "dmg",
+            "name": "Cutter-v2.5.0-macOS-arm64.dmg",
+            "size": 120445928,
+            "url": "https://github.com/rizinorg/cutter/releases/download/v2.5.0/Cutter-v2.5.0-macOS-arm64.dmg",
+            "sha256": "ec08477489cb7f769d4121e5084b09131b02b6a801ac7a2d5896a67e87193452"
+          }
+        ]
+      },
+      "win": {
+        "tag": "v2.5.0",
+        "date": "2026-06-30T18:37:00Z",
+        "page": "https://github.com/rizinorg/cutter/releases/tag/v2.5.0",
+        "files": [
+          {
+            "arch": "x64",
+            "kind": "zip",
+            "name": "Cutter-v2.5.0-Windows-x86_64.zip",
+            "size": 140530846,
+            "url": "https://github.com/rizinorg/cutter/releases/download/v2.5.0/Cutter-v2.5.0-Windows-x86_64.zip",
+            "sha256": "a04154a03a392dbf5886a629938582f7d23a93636fa0611c3e1c34905b197e69"
+          }
+        ]
+      },
+      "linux": {
+        "tag": "v2.5.0",
+        "date": "2026-06-30T18:37:00Z",
+        "page": "https://github.com/rizinorg/cutter/releases/tag/v2.5.0",
+        "files": [
+          {
+            "arch": "x64",
+            "kind": "appimage",
+            "name": "Cutter-v2.5.0-Linux-x86_64.AppImage",
+            "size": 144423416,
+            "url": "https://github.com/rizinorg/cutter/releases/download/v2.5.0/Cutter-v2.5.0-Linux-x86_64.AppImage",
+            "sha256": "b8ad215d7a9e2af9e1f463511229f16e1f4745a0fb541413e5f4787f949ac0cf"
+          },
+          {
+            "arch": "x64",
+            "kind": "appimage",
+            "name": "Cutter-v2.5.0-Linux-Qt5-x86_64.AppImage",
+            "size": 130857464,
+            "url": "https://github.com/rizinorg/cutter/releases/download/v2.5.0/Cutter-v2.5.0-Linux-Qt5-x86_64.AppImage",
+            "sha256": "c796077954b419bd6ac36fafd0a0df36f21c8c90219dbfcfb486b34e0ad4bbc0"
           }
         ]
       }
@@ -4767,6 +5194,101 @@
         ]
       }
     },
+    "sxyazi/yazi": {
+      "mac": {
+        "tag": "v26.9.1",
+        "date": "2026-09-01T08:52:30Z",
+        "page": "https://github.com/sxyazi/yazi/releases/tag/v26.9.1",
+        "files": [
+          {
+            "arch": "x64",
+            "kind": "zip",
+            "name": "yazi-x86_64-apple-darwin.zip",
+            "size": 13895685,
+            "url": "https://github.com/sxyazi/yazi/releases/download/v26.9.1/yazi-x86_64-apple-darwin.zip",
+            "sha256": "36e09036fcc446488d876d139a5e303f2443b82cfb6ac7dfcb43892d6fe6fa20"
+          },
+          {
+            "arch": "arm64",
+            "kind": "zip",
+            "name": "yazi-aarch64-apple-darwin.zip",
+            "size": 12434069,
+            "url": "https://github.com/sxyazi/yazi/releases/download/v26.9.1/yazi-aarch64-apple-darwin.zip",
+            "sha256": "3921182a21cceb0a505e5dac578e1487d48104caa5f114e9f8adf40b5a7289a9"
+          }
+        ]
+      },
+      "win": {
+        "tag": "v26.9.1",
+        "date": "2026-09-01T08:52:30Z",
+        "page": "https://github.com/sxyazi/yazi/releases/tag/v26.9.1",
+        "files": [
+          {
+            "arch": "x64",
+            "kind": "zip",
+            "name": "yazi-x86_64-pc-windows-msvc.zip",
+            "size": 17126329,
+            "url": "https://github.com/sxyazi/yazi/releases/download/v26.9.1/yazi-x86_64-pc-windows-msvc.zip",
+            "sha256": "7c033e5f2de6355fd03d865319053fc97db780275974ed17653c057f5d0f8d21"
+          },
+          {
+            "arch": "arm64",
+            "kind": "zip",
+            "name": "yazi-aarch64-pc-windows-msvc.zip",
+            "size": 16060434,
+            "url": "https://github.com/sxyazi/yazi/releases/download/v26.9.1/yazi-aarch64-pc-windows-msvc.zip",
+            "sha256": "4d50878132db344dc208f84d8db0799f00905aa36dec30f63beb826f7c760b12"
+          }
+        ]
+      },
+      "linux": {
+        "tag": "v26.9.1",
+        "date": "2026-09-01T08:52:30Z",
+        "page": "https://github.com/sxyazi/yazi/releases/tag/v26.9.1",
+        "files": [
+          {
+            "arch": "x64",
+            "kind": "deb",
+            "name": "yazi-x86_64-unknown-linux-gnu.deb",
+            "size": 10476564,
+            "url": "https://github.com/sxyazi/yazi/releases/download/v26.9.1/yazi-x86_64-unknown-linux-gnu.deb",
+            "sha256": "331d6247c0a0fd549f14cd599a928a529b8b22eded1bb1f61a518376c7621b45"
+          },
+          {
+            "arch": "arm64",
+            "kind": "deb",
+            "name": "yazi-aarch64-unknown-linux-gnu.deb",
+            "size": 9254888,
+            "url": "https://github.com/sxyazi/yazi/releases/download/v26.9.1/yazi-aarch64-unknown-linux-gnu.deb",
+            "sha256": "0384a3b7c28ad6aa05ac1bb434dd4e7594051b6be4a1b07d43ca19a86826a315"
+          },
+          {
+            "arch": "x86",
+            "kind": "zip",
+            "name": "yazi-i686-unknown-linux-gnu.zip",
+            "size": 15065075,
+            "url": "https://github.com/sxyazi/yazi/releases/download/v26.9.1/yazi-i686-unknown-linux-gnu.zip",
+            "sha256": "a1f793b6b9e7c37b27d9214b9b319ec791c2d049c718664b5f4986096ab90eee"
+          },
+          {
+            "arch": "x64",
+            "kind": "zip",
+            "name": "yazi-x86_64-unknown-linux-gnu.zip",
+            "size": 14397810,
+            "url": "https://github.com/sxyazi/yazi/releases/download/v26.9.1/yazi-x86_64-unknown-linux-gnu.zip",
+            "sha256": "a02fe91d3304294048c681f010f1100856872a4e98ecf6927328e888d40a6ad2"
+          },
+          {
+            "arch": "arm64",
+            "kind": "zip",
+            "name": "yazi-aarch64-unknown-linux-gnu.zip",
+            "size": 13680649,
+            "url": "https://github.com/sxyazi/yazi/releases/download/v26.9.1/yazi-aarch64-unknown-linux-gnu.zip",
+            "sha256": "02807f08d6b589b65b7516a4e259d83f5995d7a23bb12b3a155141385b370b3a"
+          }
+        ]
+      }
+    },
     "syncthing/syncthing": {
       "mac": {
         "tag": "v2.2.0",
@@ -4874,6 +5396,141 @@
             "size": 13157792,
             "url": "https://github.com/syncthing/syncthing/releases/download/v2.2.0/syncthing-linux-arm64-v2.2.0.tar.gz",
             "sha256": "b318c3e4952685cc339587a5039a704e5f6c74fe39dd734b5623306f83ae4a36"
+          }
+        ]
+      }
+    },
+    "t8y2/dbx": {
+      "mac": {
+        "tag": "v0.6.79",
+        "date": "2026-12-09T21:38:13Z",
+        "page": "https://github.com/t8y2/dbx/releases/tag/v0.6.79",
+        "files": [
+          {
+            "arch": "x64",
+            "kind": "dmg",
+            "name": "DBX_0.6.79-beta.20261209.1_x64.dmg",
+            "size": 56155417,
+            "url": "https://github.com/t8y2/dbx/releases/download/v0.6.79/DBX_0.6.79-beta.20261209.1_x64.dmg",
+            "sha256": "24d4cc6ed47d4a1b418a39aff392c3af3f2d93b011eb0d945e523f6097acf749"
+          },
+          {
+            "arch": "x64",
+            "kind": "dmg",
+            "name": "DBX_0.6.79_x64.dmg",
+            "size": 56155417,
+            "url": "https://github.com/t8y2/dbx/releases/download/v0.6.79/DBX_0.6.79_x64.dmg",
+            "sha256": "24d4cc6ed47d4a1b418a39aff392c3af3f2d93b011eb0d945e523f6097acf749"
+          },
+          {
+            "arch": "arm64",
+            "kind": "dmg",
+            "name": "DBX_0.6.79-beta.20261209.1_arm64.dmg",
+            "size": 50831059,
+            "url": "https://github.com/t8y2/dbx/releases/download/v0.6.79/DBX_0.6.79-beta.20261209.1_arm64.dmg",
+            "sha256": "3b504149006446543a9b0e2742c5c7dfca0938164b6aeabaaf5c6f019cd9e255"
+          },
+          {
+            "arch": "arm64",
+            "kind": "dmg",
+            "name": "DBX_0.6.79_arm64.dmg",
+            "size": 50831059,
+            "url": "https://github.com/t8y2/dbx/releases/download/v0.6.79/DBX_0.6.79_arm64.dmg",
+            "sha256": "3b504149006446543a9b0e2742c5c7dfca0938164b6aeabaaf5c6f019cd9e255"
+          }
+        ]
+      },
+      "win": {
+        "tag": "v0.6.79",
+        "date": "2026-12-09T21:38:13Z",
+        "page": "https://github.com/t8y2/dbx/releases/tag/v0.6.79",
+        "files": [
+          {
+            "arch": "x64",
+            "kind": "exe",
+            "name": "DBX_0.6.79_x64-offline-setup.exe",
+            "size": 338011328,
+            "url": "https://github.com/t8y2/dbx/releases/download/v0.6.79/DBX_0.6.79_x64-offline-setup.exe",
+            "sha256": "8a36999e927471932503beb6499557e2d631293696d319b44c45fbdbed9eb176"
+          },
+          {
+            "arch": "x64",
+            "kind": "exe",
+            "name": "DBX_0.6.79_x64-win7-server2008r2-offline-setup.exe",
+            "size": 193088112,
+            "url": "https://github.com/t8y2/dbx/releases/download/v0.6.79/DBX_0.6.79_x64-win7-server2008r2-offline-setup.exe",
+            "sha256": "dfa58197b96f75b784d959072cdc65594195c241c6a57341a4cf49cfbc80868b"
+          },
+          {
+            "arch": "arm64",
+            "kind": "exe",
+            "name": "DBX_0.6.79-beta.20261209.1_arm64-setup.exe",
+            "size": 36577232,
+            "url": "https://github.com/t8y2/dbx/releases/download/v0.6.79/DBX_0.6.79-beta.20261209.1_arm64-setup.exe",
+            "sha256": "f7926410d0a26a6b826ce8c298d938571901b64f716b3e728d9ecf9ab5e54c66"
+          },
+          {
+            "arch": "arm64",
+            "kind": "exe",
+            "name": "DBX_0.6.79_arm64-setup.exe",
+            "size": 36577232,
+            "url": "https://github.com/t8y2/dbx/releases/download/v0.6.79/DBX_0.6.79_arm64-setup.exe",
+            "sha256": "f7926410d0a26a6b826ce8c298d938571901b64f716b3e728d9ecf9ab5e54c66"
+          }
+        ]
+      },
+      "linux": {
+        "tag": "v0.6.79",
+        "date": "2026-12-09T21:38:13Z",
+        "page": "https://github.com/t8y2/dbx/releases/tag/v0.6.79",
+        "files": [
+          {
+            "arch": "x64",
+            "kind": "appimage",
+            "name": "DBX_0.6.79-beta.20261209.1_amd64.AppImage",
+            "size": 129354232,
+            "url": "https://github.com/t8y2/dbx/releases/download/v0.6.79/DBX_0.6.79-beta.20261209.1_amd64.AppImage",
+            "sha256": "40df955b7d1dd66ebe57c4769b06c88bac6d02e015b4593ede587f54ad7f453d"
+          },
+          {
+            "arch": "x64",
+            "kind": "appimage",
+            "name": "DBX_0.6.79_amd64.AppImage",
+            "size": 129354232,
+            "url": "https://github.com/t8y2/dbx/releases/download/v0.6.79/DBX_0.6.79_amd64.AppImage",
+            "sha256": "40df955b7d1dd66ebe57c4769b06c88bac6d02e015b4593ede587f54ad7f453d"
+          },
+          {
+            "arch": "arm64",
+            "kind": "appimage",
+            "name": "DBX_0.6.79-beta.20261209.1_arm64.AppImage",
+            "size": 125852168,
+            "url": "https://github.com/t8y2/dbx/releases/download/v0.6.79/DBX_0.6.79-beta.20261209.1_arm64.AppImage",
+            "sha256": "6c7976bae6519a53d28e1e3a56eed9c44526dc35af01ce65f9ce4ed709070eb7"
+          },
+          {
+            "arch": "arm64",
+            "kind": "appimage",
+            "name": "DBX_0.6.79_arm64.AppImage",
+            "size": 125852168,
+            "url": "https://github.com/t8y2/dbx/releases/download/v0.6.79/DBX_0.6.79_arm64.AppImage",
+            "sha256": "6c7976bae6519a53d28e1e3a56eed9c44526dc35af01ce65f9ce4ed709070eb7"
+          },
+          {
+            "arch": "x64",
+            "kind": "deb",
+            "name": "DBX_0.6.79-beta.20261209.1_amd64.deb",
+            "size": 55229532,
+            "url": "https://github.com/t8y2/dbx/releases/download/v0.6.79/DBX_0.6.79-beta.20261209.1_amd64.deb",
+            "sha256": "db3526abf1357355a2b323c31c9e5b0cf796d67919c9a62080ee106014ad9cb7"
+          },
+          {
+            "arch": "arm64",
+            "kind": "deb",
+            "name": "DBX_0.6.79-beta.20261209.1_arm64.deb",
+            "size": 53479564,
+            "url": "https://github.com/t8y2/dbx/releases/download/v0.6.79/DBX_0.6.79-beta.20261209.1_arm64.deb",
+            "sha256": "94d5ecac0638e61c8d05ae28f6291dd312338b533b9ddcee3a2286baf66d2d95"
           }
         ]
       }
@@ -5205,6 +5862,77 @@
         ]
       }
     },
+    "yorukot/superfile": {
+      "mac": {
+        "tag": "v1.6.1",
+        "date": "2026-11-20T18:37:40Z",
+        "page": "https://github.com/yorukot/superfile/releases/tag/v1.6.1",
+        "files": [
+          {
+            "arch": "x64",
+            "kind": "tar",
+            "name": "superfile-darwin-v1.6.1-amd64.tar.gz",
+            "size": 15509974,
+            "url": "https://github.com/yorukot/superfile/releases/download/v1.6.1/superfile-darwin-v1.6.1-amd64.tar.gz",
+            "sha256": "506aae6c8fa53c3ddd5816428740cf176fd456d2f67656fdeec92b36a398b673"
+          },
+          {
+            "arch": "arm64",
+            "kind": "tar",
+            "name": "superfile-darwin-v1.6.1-arm64.tar.gz",
+            "size": 14340066,
+            "url": "https://github.com/yorukot/superfile/releases/download/v1.6.1/superfile-darwin-v1.6.1-arm64.tar.gz",
+            "sha256": "4d2e4c028b5cc870d0b3afcef88dd501fcf0d4d982ea3301f687ffd446821cb9"
+          }
+        ]
+      },
+      "win": {
+        "tag": "v1.6.1",
+        "date": "2026-11-20T18:37:40Z",
+        "page": "https://github.com/yorukot/superfile/releases/tag/v1.6.1",
+        "files": [
+          {
+            "arch": "x64",
+            "kind": "zip",
+            "name": "superfile-windows-v1.6.1-amd64.zip",
+            "size": 14683054,
+            "url": "https://github.com/yorukot/superfile/releases/download/v1.6.1/superfile-windows-v1.6.1-amd64.zip",
+            "sha256": "dd7156c51bbbba7a0a0d1fcb10ebf60560762c4917729c40450641e27e2cb7c5"
+          },
+          {
+            "arch": "arm64",
+            "kind": "zip",
+            "name": "superfile-windows-v1.6.1-arm64.zip",
+            "size": 13380717,
+            "url": "https://github.com/yorukot/superfile/releases/download/v1.6.1/superfile-windows-v1.6.1-arm64.zip",
+            "sha256": "55b25919f7adc8bdafbb47e0cdda10b8d285347a8505f6071f359ea190391965"
+          }
+        ]
+      },
+      "linux": {
+        "tag": "v1.6.1",
+        "date": "2026-11-20T18:37:40Z",
+        "page": "https://github.com/yorukot/superfile/releases/tag/v1.6.1",
+        "files": [
+          {
+            "arch": "x64",
+            "kind": "tar",
+            "name": "superfile-linux-v1.6.1-amd64.tar.gz",
+            "size": 14463280,
+            "url": "https://github.com/yorukot/superfile/releases/download/v1.6.1/superfile-linux-v1.6.1-amd64.tar.gz",
+            "sha256": "2ab6872fee8fb2d6d120503f964cc693cf5ce328afedbe3988729593870c570e"
+          },
+          {
+            "arch": "arm64",
+            "kind": "tar",
+            "name": "superfile-linux-v1.6.1-arm64.tar.gz",
+            "size": 13245340,
+            "url": "https://github.com/yorukot/superfile/releases/download/v1.6.1/superfile-linux-v1.6.1-arm64.tar.gz",
+            "sha256": "643d123cc957b23f871cf9fca873e7bf22452640b8dc0fb87d2bd51722ddf5ed"
+          }
+        ]
+      }
+    },
     "zed-industries/zed": {
       "mac": {
         "tag": "v1.32.0",
@@ -5487,6 +6215,158 @@
       "issue": 14,
       "addedAt": "2026-12-12T09:21:24.052Z",
       "checkedAt": "2026-12-12T09:21:24.052Z"
+    },
+    {
+      "id": "moonlight-qt",
+      "name": "Moonlight Qt",
+      "cat": "work",
+      "repo": "moonlight-stream/moonlight-qt",
+      "lic": "GPL-3.0",
+      "stars": 20156,
+      "glyph": "note",
+      "c": [
+        "#4AA8FF",
+        "#0A5BD6"
+      ],
+      "desc": "GameStream client for PCs (Windows, Mac, Linux, and Steam Link)",
+      "about": "GameStream client for PCs (Windows, Mac, Linux, and Steam Link)",
+      "os": "mwl",
+      "issue": 39,
+      "addedAt": "2026-12-12T09:22:33.898Z",
+      "checkedAt": "2026-12-12T09:22:33.898Z"
+    },
+    {
+      "id": "cutter",
+      "name": "Cutter",
+      "cat": "privacy",
+      "repo": "rizinorg/cutter",
+      "lic": "GPL-3.0",
+      "stars": 20388,
+      "glyph": "shield",
+      "c": [
+        "#4AA8FF",
+        "#0A5BD6"
+      ],
+      "desc": "Free and Open Source Reverse Engineering Platform powered by rizin",
+      "about": "Free and Open Source Reverse Engineering Platform powered by rizin",
+      "os": "mwl",
+      "issue": 38,
+      "addedAt": "2026-12-12T09:22:33.898Z",
+      "checkedAt": "2026-12-12T09:22:33.898Z"
+    },
+    {
+      "id": "superfile",
+      "name": "Superfile",
+      "cat": "dev",
+      "repo": "yorukot/superfile",
+      "lic": "MIT",
+      "stars": 24228,
+      "glyph": "code",
+      "c": [
+        "#4AA8FF",
+        "#0A5BD6"
+      ],
+      "desc": "Pretty fancy and modern terminal file manager",
+      "about": "Pretty fancy and modern terminal file manager",
+      "os": "mwl",
+      "issue": 35,
+      "addedAt": "2026-12-12T09:22:33.898Z",
+      "checkedAt": "2026-12-12T09:22:33.898Z"
+    },
+    {
+      "id": "micro",
+      "name": "Micro",
+      "cat": "dev",
+      "repo": "micro-editor/micro",
+      "lic": "MIT",
+      "stars": 30162,
+      "glyph": "code",
+      "c": [
+        "#4AA8FF",
+        "#0A5BD6"
+      ],
+      "desc": "A modern and intuitive terminal-based text editor",
+      "about": "A modern and intuitive terminal-based text editor",
+      "os": "mwl",
+      "issue": 24,
+      "addedAt": "2026-12-12T09:22:33.898Z",
+      "checkedAt": "2026-12-12T09:22:33.898Z"
+    },
+    {
+      "id": "dbx",
+      "name": "Dbx",
+      "cat": "dev",
+      "repo": "t8y2/dbx",
+      "lic": "Apache-2.0",
+      "stars": 33078,
+      "glyph": "code",
+      "c": [
+        "#4AA8FF",
+        "#0A5BD6"
+      ],
+      "desc": "25 MB lightweight cross-platform database client for 100+ databases, including MySQL…",
+      "about": "25 MB lightweight cross-platform database client for 100+ databases, including MySQL, PostgreSQL, SQLite, Redis, MongoDB, DuckDB, SQL Server, and Dameng. Built-in AI, MCP Server, CLI, desktop and Docker. | 轻量级跨平台数据库管理工具，支持 MySQL、PostgreSQL、SQLite、Redis、MongoDB、达梦等 100+ 数据库，提供桌面端、Docker、CLI、内置 AI 助手和 MCP。",
+      "os": "mwl",
+      "issue": 23,
+      "addedAt": "2026-12-12T09:22:33.898Z",
+      "checkedAt": "2026-12-12T09:22:33.898Z"
+    },
+    {
+      "id": "pear",
+      "name": "Pear",
+      "cat": "media",
+      "repo": "pear-devs/pear-desktop",
+      "lic": "MIT",
+      "stars": 34221,
+      "glyph": "play",
+      "c": [
+        "#4AA8FF",
+        "#0A5BD6"
+      ],
+      "desc": "Pear 🍐 is extension for music player",
+      "about": "Pear 🍐 is extension for music player",
+      "os": "mwl",
+      "issue": 21,
+      "addedAt": "2026-12-12T09:22:33.898Z",
+      "checkedAt": "2026-12-12T09:22:33.898Z"
+    },
+    {
+      "id": "handy",
+      "name": "Handy",
+      "cat": "work",
+      "repo": "cjpais/Handy",
+      "lic": "MIT",
+      "stars": 42262,
+      "glyph": "note",
+      "c": [
+        "#4AA8FF",
+        "#0A5BD6"
+      ],
+      "desc": "A free, open source, and extensible speech-to-text application that works completely…",
+      "about": "A free, open source, and extensible speech-to-text application that works completely offline.",
+      "os": "mwl",
+      "issue": 18,
+      "addedAt": "2026-12-12T09:22:33.898Z",
+      "checkedAt": "2026-12-12T09:22:33.898Z"
+    },
+    {
+      "id": "yazi",
+      "name": "Yazi",
+      "cat": "dev",
+      "repo": "sxyazi/yazi",
+      "lic": "MIT",
+      "stars": 44085,
+      "glyph": "code",
+      "c": [
+        "#4AA8FF",
+        "#0A5BD6"
+      ],
+      "desc": "💥 Blazing fast terminal file manager written in Rust, based on async I/O.",
+      "about": "💥 Blazing fast terminal file manager written in Rust, based on async I/O.",
+      "os": "mwl",
+      "issue": 13,
+      "addedAt": "2026-12-12T09:22:33.898Z",
+      "checkedAt": "2026-12-12T09:22:33.898Z"
     }
   ],
   "candidates": [],
