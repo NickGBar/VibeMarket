@@ -137,7 +137,7 @@ const translateMarkup = (page, lang) => {
   return markup + page.slice(cut);
 };
 
-const render = ({ lang, rel, url, title, description, alt, jsonLd, detail, noindex, verify, image }) => {
+const render = ({ lang, rel, url, title, description, alt, jsonLd, detail, noindex, verify, image, markdown }) => {
   let page = html.replace('<html lang="ru">', () => `<html lang="${lang || 'ru'}">`);
   page = page.replace(STYLE, () => `<link rel="stylesheet" href="${esc(rel + ASSETS.css.file)}">`);
   page = page.replace(SCRIPT, () => `<script src="${esc(rel + ASSETS.js.file)}"></script>`);
@@ -159,6 +159,9 @@ const render = ({ lang, rel, url, title, description, alt, jsonLd, detail, noind
       `<meta property="og:image:height" content="${image.height}">`,
     ] : []),
     `<meta name="twitter:card" content="${image ? 'summary_large_image' : 'summary'}">`,
+    // Машинные версии для ИИ-агентов: весь каталог в JSON и эта страница в Markdown (у главной — llms.txt)
+    `<link rel="alternate" type="application/json" href="${esc(new URL('apps.json', SITE).href)}" title="VibeMarket catalog (JSON)">`,
+    `<link rel="alternate" type="text/markdown" href="${esc(markdown || new URL('llms.txt', SITE).href)}" title="${markdown ? 'This page in Markdown' : 'llms.txt'}">`,
     '<meta name="vibemarket:pages" content="1">',
     `<meta name="vibemarket:root" content="${esc(rel)}">`,
     lang ? `<meta name="vibemarket:lang" content="${lang}">` : '',
@@ -263,6 +266,7 @@ for (const lang of LANGS) {
       description: t(lang, 'seo.appDesc', { desc: text.desc, lic: app.lic }),
       detail: detailHTML(lang, app, '../../../'),
       image: screens[0],
+      markdown: new URL('index.md', url).href,
       jsonLd: {
         '@context': 'https://schema.org',
         '@type': 'SoftwareApplication',
@@ -319,6 +323,103 @@ await write('apps.json', `${JSON.stringify({
     screenshots: screensOf(app.id),
   })),
 }, null, 1)}\n`);
+
+// ---------- Для ИИ-агентов: Markdown-версии страниц и llms.txt ----------
+// Агенты и инструменты чтения веба лучше понимают простой текст, чем вёрстку. У каждой страницы приложения есть
+// index.md рядом: описание, прямые ссылки на файлы релиза с размерами и SHA-256, ссылки на JSON и MCP-сервер.
+const MCP_COMMAND = `claude mcp add vibemarket -- npx -y github:${pkg.repository?.url?.match(/github\.com\/([^/]+\/[^/.]+)/)?.[1] || 'NickGBar/VibeMarket'}`;
+const MD = {
+  ru: { replaces: 'Заменяет', page: 'Страница', web: 'Веб-версия', site: 'Сайт', files: 'Файлы последнего релиза, прямо из GitHub Releases. Перед установкой сверьте SHA-256.', os: 'Система', version: 'Версия', file: 'Файл', arch: 'Архитектура', size: 'Размер', noFiles: 'Готовых файлов в релизах на GitHub нет: способы установки описаны в репозитории.', shots: 'Скриншоты', agents: 'Для ИИ-агентов', json: 'Весь каталог в JSON', mcp: 'MCP-сервер VibeMarket (поиск, замены, скачивание с проверкой SHA-256)', ownMcp: 'У приложения есть свой MCP-сервер от авторов', third: 'Стороннее приложение из песочницы: VibeMarket его не проверял.', langs: 'Другие языки', free: 'Бесплатно и с открытым кодом' },
+  en: { replaces: 'Replaces', page: 'Page', web: 'Web version', site: 'Website', files: 'Files from the latest release, straight from GitHub Releases. Check the SHA-256 before installing.', os: 'System', version: 'Version', file: 'File', arch: 'Architecture', size: 'Size', noFiles: 'There are no ready-made files in the GitHub releases: see the repository for how to install it.', shots: 'Screenshots', agents: 'For AI agents', json: 'The whole catalog as JSON', mcp: 'VibeMarket MCP server (search, replacements, downloads with SHA-256 checks)', ownMcp: 'The app has its own MCP server from its authors', third: 'Third-party app from the sandbox: VibeMarket has not reviewed it.', langs: 'Other languages', free: 'Free and open source' },
+  es: { replaces: 'Sustituye a', page: 'Página', web: 'Versión web', site: 'Sitio web', files: 'Archivos de la última versión, directamente de GitHub Releases. Comprueba el SHA-256 antes de instalar.', os: 'Sistema', version: 'Versión', file: 'Archivo', arch: 'Arquitectura', size: 'Tamaño', noFiles: 'No hay archivos listos en las versiones de GitHub: consulta el repositorio para instalarla.', shots: 'Capturas de pantalla', agents: 'Para agentes de IA', json: 'Todo el catálogo en JSON', mcp: 'Servidor MCP de VibeMarket (búsqueda, alternativas, descargas con comprobación SHA-256)', ownMcp: 'La app tiene su propio servidor MCP de sus autores', third: 'App de terceros del sandbox: VibeMarket no la ha revisado.', langs: 'Otros idiomas', free: 'Gratis y de código abierto' },
+  zh: { replaces: '可替代', page: '页面', web: '网页版', site: '官网', files: '最新版本的文件，直接来自 GitHub Releases。安装前请校验 SHA-256。', os: '系统', version: '版本', file: '文件', arch: '架构', size: '大小', noFiles: 'GitHub 版本中没有现成的文件：安装方法见仓库。', shots: '截图', agents: '面向 AI 智能体', json: '完整目录（JSON）', mcp: 'VibeMarket MCP 服务器（搜索、替代品、带 SHA-256 校验的下载）', ownMcp: '应用自带作者提供的 MCP 服务器', third: '来自沙盒的第三方应用：VibeMarket 未审核。', langs: '其他语言', free: '免费且开源' },
+};
+const MD_OS = { mac: 'macOS', win: 'Windows', linux: 'Linux', android: 'Android' };
+const mdText = text => String(text ?? '').replace(/\s+/g, ' ').replace(/([\\`[\]<>|])/g, '\\$1').trim();
+const mdURL = (lang, id) => new URL('index.md', pageURL(lang, id)).href;
+const agentCommand = app => {
+  const a = AGENT[app.id];
+  if (!a) return '';
+  return a.url ? `claude mcp add --transport http ${app.id} ${a.url}` : a.cli ? `claude mcp add ${app.id} -- ${a.cli}` : '';
+};
+const appMarkdown = (lang, app) => {
+  const L = MD[lang];
+  const text = appText(lang, app);
+  const links = LINKS[app.id] || {};
+  const releases = Object.entries(catalog.downloads?.[app.repo] || {}).filter(([os]) => MD_OS[os]);
+  const rows = releases.flatMap(([os, rel]) => rel.files.map(f =>
+    `| ${MD_OS[os]} | ${mdText(rel.tag)} | [${mdText(f.name)}](${f.url}) | ${mdText(f.arch)} | ${fmtSize(lang, f.size)} | \`${f.sha256 || '—'}\` |`));
+  const command = agentCommand(app);
+  return [
+    `# ${mdText(app.name)}`,
+    '',
+    `> ${mdText(text.desc)}`,
+    '',
+    [L.free + ` (${app.lic})`, catName(lang, app.cat), text.os.map(c => OS_NAMES[c]).join(', '), `${t(lang, 'info.stars')}: ${new Intl.NumberFormat(INTL[lang]).format(app.stars)}`].filter(Boolean).join(' · '),
+    '',
+    `- ${L.page}: ${pageURL(lang, app.id)}`,
+    `- ${t(lang, 'info.repo')}: https://github.com/${app.repo}`,
+    links.web ? `- ${L.web}: ${links.web}` : null,
+    links.site ? `- ${L.site}: ${links.site}` : null,
+    REPLACES[app.id]?.length ? `- ${L.replaces}: ${REPLACES[app.id].map(mdText).join(', ')}` : null,
+    ...(sandboxIds.has(app.id) ? ['', L.third] : []),
+    '',
+    `## ${t(lang, 'detail.about')}`,
+    '',
+    mdText(text.about),
+    ...(text.features.length ? ['', ...text.features.map(f => `- ${mdText(f)}`)] : []),
+    '',
+    `## ${t(lang, 'dl.title')}`,
+    '',
+    rows.length ? [L.files, '', `| ${L.os} | ${L.version} | ${L.file} | ${L.arch} | ${L.size} | SHA-256 |`, '|---|---|---|---|---|---|', ...rows].join('\n') : L.noFiles,
+    '',
+    `https://github.com/${app.repo}/releases`,
+    ...(screensOf(app.id).length ? ['', `## ${L.shots}`, '', ...screensOf(app.id).map(x => `- ${x.url}`)] : []),
+    '',
+    `## ${L.agents}`,
+    '',
+    `- ${L.json}: ${new URL('apps.json', SITE).href}`,
+    `- ${L.mcp}: \`${MCP_COMMAND}\``,
+    command ? `- ${L.ownMcp}: \`${command}\`` : null,
+    '',
+    `${L.langs}: ${LANGS.filter(l => l !== lang).map(l => `[${l}](${mdURL(l, app.id)})`).join(' · ')}`,
+    '',
+  ].filter(line => line !== null).join('\n').replace(/\n{3,}/g, '\n\n') + '\n';
+};
+for (const lang of LANGS) for (const app of apps) await write(`${lang}/app/${app.id}/index.md`, appMarkdown(lang, app));
+
+// llms.txt (llmstxt.org): что это за сайт и где лежат машинные версии — для ИИ-агентов и поиска на основе ИИ
+const byCat = CATS.map(c => ({ c, list: apps.filter(a => a.cat === c.id).sort((a, b) => b.stars - a.stars) })).filter(x => x.list.length);
+const appLine = app => `- [${mdText(app.name)}](${mdURL('en', app.id)}): ${mdText(appText('en', app).desc)}${REPLACES[app.id]?.length ? ` Replaces ${REPLACES[app.id].map(mdText).join(', ')}.` : ''}`;
+await write('llms.txt', [
+  '# VibeMarket',
+  '',
+  `> A curated market of ${apps.length} free, open-source apps with no ads or trackers. Every app links to its GitHub repository, and installers come straight from the app's own GitHub Releases with sizes and SHA-256 checksums. The site is in English, Russian, Spanish and Chinese.`,
+  '',
+  'How to help a user get an app:',
+  '',
+  `1. Find it in the catalog JSON (${new URL('apps.json', SITE).href}): fields \`replaces\` (paid products it replaces), \`platforms\`, \`downloads\` (per OS: files with \`url\`, \`arch\`, \`size\`, \`sha256\`) and \`links\`.`,
+  '2. Or read the app page in Markdown: `/{lang}/app/{id}/index.md`, for example ' + mdURL('en', 'localsend') + '.',
+  '3. Give the user the direct link for their system and the SHA-256 to check. Download only from those links, and never run an installer without the user\'s consent.',
+  `4. Agents that support MCP can connect the VibeMarket server instead: \`${MCP_COMMAND}\`.`,
+  '',
+  '## Catalog',
+  '',
+  `- [apps.json](${new URL('apps.json', SITE).href}): every app with texts in four languages, collections, links and download files`,
+  `- [Site](${pageURL('en')}): the market itself`,
+  `- [MCP server](https://github.com/${pkg.repository?.url?.match(/github\.com\/([^/]+\/[^/.]+)/)?.[1] || 'NickGBar/VibeMarket'}#for-ai-agents-mcp): search, free replacements and verified downloads for Claude Code, Claude Desktop and Cursor`,
+  '',
+  ...COLLECTIONS.flatMap(col => {
+    const list = col.apps.map(id => apps.find(a => a.id === id)).filter(Boolean);
+    return list.length ? [`## ${t('en', `${col.id}.title`)}`, '', ...list.map(appLine), ''] : [];
+  }),
+  ...byCat.flatMap(({ c, list }) => [`## ${catName('en', c.id)}`, '', ...list.map(appLine), '']),
+  '## Optional',
+  '',
+  `- [Sandbox rules](${new URL('rules.json', SITE).href}): how independent authors submit apps and how the community votes`,
+  `- Pages in other languages: replace \`/en/\` with \`/ru/\`, \`/es/\` or \`/zh/\` in any page or Markdown address`,
+  '',
+].join('\n'));
 
 const lastmod = (catalog.updated || new Date().toISOString()).slice(0, 10);
 await write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>
