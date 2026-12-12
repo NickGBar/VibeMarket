@@ -361,7 +361,7 @@ const PRODUCTS = (() => {
 })();
 const BRAND = /<a class="brand"[\s\S]*?<\/a>/.exec(html)[0];
 const numberIn = (lang, n) => new Intl.NumberFormat(INTL[lang]).format(n);
-const sentence = text => (/[.!?。！？]$/.test(text.trim()) ? text.trim() : `${text.trim()}.`);
+const sentence = text => (/[.!?…。！？]$/.test(text.trim()) ? text.trim() : `${text.trim()}.`);
 const listIn = (lang, items) => new Intl.ListFormat(INTL[lang], { type: 'conjunction' }).format(items);
 // Похожие замены: продукты, чьи приложения из тех же категорий
 const relatedProducts = product => {

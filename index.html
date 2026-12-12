@@ -2520,8 +2520,9 @@ select.input option { background: var(--surface); color: var(--fg); }
   // Подборка: бесплатные замены сервисам по подписке — Notion, Figma, Miro, Zoom, Slack, 1Password, Dropbox, Evernote,
   // Todoist, Microsoft 365, Creative Cloud, Acrobat Pro и ChatGPT Plus
   const SUBS_PICKS = ['appflowy', 'penpot', 'excalidraw', 'jitsi', 'mattermost', 'bitwarden', 'syncthing', 'joplin', 'superprod', 'libreoffice', 'photocraft', 'pdfcraft', 'jan'];
-  // Что приложение заменяет. Страница это пока не показывает: список уходит в apps.json, и по нему
-  // MCP-сервер (scripts/mcp.mjs) отвечает на вопросы вроде «чем заменить Notion»
+  // Что приложение заменяет. Витрина это пока не показывает: список уходит в apps.json, по нему MCP-серверы отвечают
+  // на вопросы вроде «чем заменить Notion», а сборка делает страницы «Бесплатная замена …» (ru/alternatives/notion/).
+  // Здесь же находки разведчика из catalog.json — по id. Только продукты, которые приложение заменяет по сути.
   const REPLACES = {
     photocraft: ['Adobe Photoshop'], lightcraft: ['Adobe Lightroom'], vectorcraft: ['Adobe Illustrator'], designcraft: ['Adobe InDesign'],
     pdfcraft: ['Adobe Acrobat'], filmcraft: ['Adobe Premiere Pro'], effectcraft: ['Adobe After Effects'],
@@ -2535,6 +2536,16 @@ select.input option { background: var(--surface); color: var(--fg); }
     notepadpp: ['Notepad'], shotcut: ['Clipchamp'], vscodium: ['Visual Studio Code'], superprod: ['Todoist', 'Microsoft To Do'],
     jan: ['ChatGPT', 'Microsoft Copilot'], appflowy: ['Notion'], penpot: ['Figma'], excalidraw: ['Miro'],
     bitwarden: ['1Password', 'LastPass'], keepassxc: ['1Password', 'LastPass'],
+    zed: ['Sublime Text', 'Cursor'], godot: ['Unity', 'GameMaker'], lazygit: ['GitKraken', 'Tower'],
+    blender: ['Autodesk Maya', 'Autodesk 3ds Max', 'Cinema 4D'], logseq: ['Roam Research', 'Obsidian'], anki: ['Quizlet'],
+    obs: ['Camtasia', 'Bandicam'], jellyfin: ['Plex', 'Emby'], vlc: ['Windows Media Player', 'QuickTime Player'],
+    mpv: ['Windows Media Player', 'QuickTime Player'], handbrake: ['Wondershare UniConverter'], signal: ['WhatsApp'],
+    localsend: ['AirDrop', 'Quick Share'], ollama: ['ChatGPT'], gpt4all: ['ChatGPT'], sdwebui: ['Midjourney'], comfyui: ['Midjourney'],
+    whispercpp: ['Otter.ai'], handy: ['Dragon NaturallySpeaking', 'Wispr Flow'], luanti: ['Minecraft'], openttd: ['Transport Tycoon'],
+    'moonlight-qt': ['Parsec'],
+    dbeaver: ['DataGrip', 'Navicat'], dbx: ['TablePlus', 'Navicat'], insomnia: ['Postman'], cutter: ['IDA Pro'],
+    'ab-download-manager': ['Internet Download Manager'], gopeed: ['Internet Download Manager'], activitywatch: ['RescueTime'],
+    flameshot: ['Snagit', 'CleanShot X'], trilium: ['Evernote', 'Obsidian'], sniffnet: ['GlassWire'],
   };
   const renderPicks = () => {
     const shelf = (id, list) => {
