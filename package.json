@@ -1,6 +1,6 @@
 {
   "name": "vibemarket-mcp",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "description": "MCP server for VibeMarket: find free open-source replacements for paid apps and download verified installers",
   "keywords": [
     "mcp",
@@ -29,6 +29,8 @@
   },
   "files": [
     "scripts/mcp.mjs",
+    "scripts/mcp-core.mjs",
+    "scripts/pick-file.mjs",
     "scripts/downloads.mjs",
     "scripts/github.mjs"
   ],
@@ -39,8 +41,10 @@
     "locales": "node scripts/check-locales.mjs",
     "scout": "node scripts/scout.mjs --dry-run",
     "site": "node scripts/build-site.mjs _site",
-    "test": "node test/robot/run.mjs && node test/mcp/run.mjs",
-    "mcp": "node scripts/mcp.mjs"
+    "test": "node test/robot/run.mjs && node test/mcp/run.mjs && node test/mcp/remote.mjs",
+    "mcp": "node scripts/mcp.mjs",
+    "worker:dev": "npx -y wrangler@4 dev -c worker/wrangler.jsonc",
+    "worker:deploy": "npx -y wrangler@4 deploy -c worker/wrangler.jsonc"
   },
   "engines": {
     "node": ">=22.9"

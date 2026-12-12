@@ -84,7 +84,7 @@
     "mcp.eyebrow": "面向 AI 智能体",
     "mcp.title": "将 VibeMarket 连接到 Claude Code",
     "mcp.text": "智能体会为付费软件找到免费替代品，下载适合你电脑的安装包并校验 SHA-256。安装由你自己完成。",
-    "mcp.other": "在 Claude Desktop、Cursor 等客户端中，在 MCP 设置里使用同样的 npx 命令。",
+    "mcp.other": "在 Claude Desktop 和 Cursor 中，在 MCP 设置里使用同样的 npx 命令。在 claude.ai 和 ChatGPT 中，添加连接器，地址为 https://vibemarket-mcp.nickgbar.workers.dev/mcp",
     "mcp.more": "工作原理",
     "mcp.apps": "可与智能体协作的应用",
     "mine.title": "我的星标",

@@ -1,0 +1,13 @@
+// Удалённый MCP-сервер VibeMarket в Cloudflare Workers (бесплатный тариф: 100 000 запросов в сутки).
+//   npm run worker:dev      локально на http://localhost:8787
+//   npm run worker:deploy   выкатить на https://vibemarket-mcp.<ваш-поддомен>.workers.dev
+{
+  "name": "vibemarket-mcp",
+  "main": "index.mjs",
+  "compatibility_date": "2026-11-01",
+  "workers_dev": true,
+  "vars": {
+    "VIBEMARKET_URL": "https://nickgbar.github.io/VibeMarket/"
+  },
+  "observability": { "enabled": true }
+}

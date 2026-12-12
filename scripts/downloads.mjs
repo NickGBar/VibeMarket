@@ -8,6 +8,9 @@
 
 import { ghAll, graphqlRepos } from './github.mjs';
 
+// Выбор файла для компьютера живёт отдельно: его без GitHub API берут оба MCP-сервера, локальный и в Cloudflare
+export { ARCH_TIERS, pickFile } from './pick-file.mjs';
+
 const EXT = /\.(dmg|pkg|exe|msi|msix|msixbundle|appx|appimage|deb|rpm|flatpak|run|apk|zip|7z|tar\.gz|tgz|tar\.xz|txz|tar\.bz2|tar\.zst)$/;
 const KIND = { tgz: 'tar', 'tar.gz': 'tar', 'tar.xz': 'tar', txz: 'tar', 'tar.bz2': 'tar', 'tar.zst': 'tar', msixbundle: 'msix', appx: 'msix' };
 const OWN_OS = { dmg: 'mac', pkg: 'mac', exe: 'win', msi: 'win', msix: 'win', appimage: 'linux', deb: 'linux', rpm: 'linux', flatpak: 'linux', run: 'linux', apk: 'android' };
@@ -135,22 +138,4 @@ export async function fetchReleases(slugs, { count = 10, tags = {}, prerelease =
     out.set(slug, releases);
   }
   return out;
-}
-
-// Какой файл подходит компьютеру: те же уровни, что на странице (ARCH_TIERS в index.html).
-// Внутри уровня сборки равны и выигрывает лучший файл по порядку робота: установщик раньше архива.
-export const ARCH_TIERS = {
-  mac: { arm64: [['arm64', 'universal', 'any'], ['x64']], x64: [['x64', 'universal', 'any']], unknown: [['universal', 'any', 'arm64'], ['x64']] },
-  win: { arm64: [['arm64'], ['x64', 'any'], ['x86']], x64: [['x64', 'any'], ['x86']], x86: [['x86', 'any']], unknown: [['x64', 'any'], ['x86']] },
-  linux: { arm64: [['arm64', 'any']], x64: [['x64', 'any']], unknown: [['x64', 'any']] },
-  android: { unknown: [['universal', 'any', 'arm64']] },
-};
-
-export function pickFile(release, os, arch) {
-  const tiers = ARCH_TIERS[os]?.[arch] || ARCH_TIERS[os]?.unknown || [];
-  for (const tier of tiers) {
-    const file = release?.files?.find(f => tier.includes(f.arch));
-    if (file) return file;
-  }
-  return null;
 }

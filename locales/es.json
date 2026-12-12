@@ -86,7 +86,7 @@
     "mcp.eyebrow": "Para agentes de IA",
     "mcp.title": "Conecta VibeMarket a Claude Code",
     "mcp.text": "El agente encuentra una alternativa gratuita a un programa de pago, descarga el instalador para tu equipo y comprueba su SHA-256. La instalación la haces tú.",
-    "mcp.other": "En Claude Desktop, Cursor y otros clientes, usa el mismo comando npx en los ajustes de MCP.",
+    "mcp.other": "En Claude Desktop y Cursor, usa el mismo comando npx en los ajustes de MCP. En claude.ai y ChatGPT, añade un conector con la dirección https://vibemarket-mcp.nickgbar.workers.dev/mcp",
     "mcp.more": "Cómo funciona",
     "mcp.apps": "Apps que funcionan con agentes",
     "mine.title": "Tus estrellas",

@@ -805,7 +805,7 @@ button.pill-link:disabled { opacity: 0.5; cursor: progress; }
 .cmd { display: flex; align-items: center; gap: 12px; max-width: 72ch; padding: 10px 14px; border-radius: 12px; background: var(--surface); }
 .cmd code { flex: 1; min-width: 0; overflow-x: auto; white-space: nowrap; font: 13px/20px var(--font-mono); scrollbar-width: none; }
 .cmd .copy-btn { flex: none; font-size: 13px; font-weight: 600; }
-.agent-note { margin: 0; max-width: 72ch; color: var(--fg-2); font-size: 13px; line-height: 20px; }
+.agent-note { margin: 0; max-width: 72ch; color: var(--fg-2); font-size: 13px; line-height: 20px; overflow-wrap: anywhere; }
 .agent-note a, .agent-block .d-text a { color: var(--accent); }
 .agent-note a:hover, .agent-block .d-text a:hover { text-decoration: underline; }
 .agent-note svg, .agent-block .d-text svg { width: 12px; height: 12px; margin-left: 2px; vertical-align: -1px; fill: none; stroke: currentColor; stroke-width: 2.6; stroke-linecap: round; stroke-linejoin: round; }
@@ -1042,7 +1042,7 @@ select.input option { background: var(--surface); color: var(--fg); }
         </div>
         <div class="t-agent-how">
           <div class="cmd"><code id="mcp-cmd">claude mcp add vibemarket -- npx -y vibemarket-mcp</code><button class="link-btn copy-btn" type="button" id="mcp-copy" data-copy="claude mcp add vibemarket -- npx -y vibemarket-mcp" data-i18n="agent.copy">Скопировать</button></div>
-          <p class="agent-note" data-i18n="mcp.other">В Claude Desktop, Cursor и других клиентах — та же команда npx в настройках MCP.</p>
+          <p class="agent-note" data-i18n="mcp.other">В Claude Desktop и Cursor — та же команда npx в настройках MCP. В claude.ai и ChatGPT — коннектор по адресу https://vibemarket-mcp.nickgbar.workers.dev/mcp</p>
           <p class="t-agent-links"><a id="mcp-more" href="https://github.com/NickGBar/VibeMarket#for-ai-agents-mcp" target="_blank" rel="noopener" data-i18n="mcp.more">Как это работает</a><a href="#agents" data-target="agents" data-i18n="mcp.apps">Приложения, с которыми работает агент</a></p>
         </div>
       </article>
@@ -1371,7 +1371,7 @@ select.input option { background: var(--surface); color: var(--fg); }
  "mcp.eyebrow": "Для ИИ-агентов",
  "mcp.title": "Подключите VibeMarket к Claude Code",
  "mcp.text": "Агент найдёт бесплатную замену платной программе, скачает установщик под ваш компьютер и сверит SHA-256. Устанавливаете вы сами.",
- "mcp.other": "В Claude Desktop, Cursor и других клиентах — та же команда npx в настройках MCP.",
+ "mcp.other": "В Claude Desktop и Cursor — та же команда npx в настройках MCP. В claude.ai и ChatGPT — коннектор по адресу https://vibemarket-mcp.nickgbar.workers.dev/mcp",
  "mcp.more": "Как это работает",
  "mcp.apps": "Приложения, с которыми работает агент",
  "mine.title": "Ваши звёзды",
